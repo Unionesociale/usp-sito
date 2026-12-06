@@ -1,6 +1,12 @@
 {
- "aggiornato": "2026-12-05T22:20:16.592Z",
+ "aggiornato": "2026-12-06T03:58:25.814Z",
  "notizie": [
+  {
+   "titolo": "Gaza apre gli occhi a molti, il nuovo autoritarismo vuole chiuderli",
+   "link": "https://ilmanifesto.it/gaza-apre-gli-occhi-a-molti-il-nuovo-autoritarismo-vuole-chiuderli",
+   "fonte": "il manifesto",
+   "data": "2026-12-05T23:01:28.000Z"
+  },
   {
    "titolo": "Gaza, dopo le nuove inondazioni i municipi dichiarano l’intera Striscia zona disastrata",
    "link": "https://www.lindipendente.online/2026/12/05/gaza-dopo-le-nuove-inondazioni-i-municipi-dichiarano-lintera-striscia-zona-disastrata/?utm_source=rss&utm_medium=rss&utm_campaign=gaza-dopo-le-nuove-inondazioni-i-municipi-dichiarano-lintera-striscia-zona-disastrata",
@@ -1194,15 +1200,15 @@
    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/10/23/attacco-a-truppe-israeliane-in-cisgiordania-durato-20-minuti-cinque-feriti_d8f7762b-9f87-43ff-98b8-7870fa0f934f.html",
    "fonte": "ANSA",
    "data": "2026-10-23T07:27:14.000Z"
-  },
-  {
-   "titolo": "Farnesina, attiviste italiane fermate in Cisgiordania, chiesti chiarimenti",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/10/22/farnesina-attiviste-italiane-fermate-in-cisgiordania-chiesti-chiarimenti_48c30b23-c451-44d4-b79a-cb7091a55e3e.html",
-   "fonte": "ANSA",
-   "data": "2026-10-22T17:37:05.000Z"
   }
  ],
  "mobilitazioni": [
+  {
+   "titolo": "Torino, la linea 7 cambia percorso domenica: deviazione per una manifestazione in centro",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb1hDZWpaWWgySm1oX2NFeFIxTUM2MkIxcEdRckFJN0l3T016SzVYNFpnbmR0VGFpeWpSRHBGTDRnQ2xWV1JmR2ZqX21JMEktLXEzRHpmSGktb3k4Qjk3NldRcVl3NmFiVXMwNzhST0k2SHhQS2VwVGRZX1dNVmllb1ZxSUJ3ZGMxaVAyazd6NkIxd0dsYlZnYzJ1NFp6VklEVWZoUVRXX1dQdHdXTTI1N2ppSEhuelkta1VNS0JJM21IUkJXamNqSFQ4bjFEVlpXazZJRDhB?oc=5",
+   "fonte": "Torino Cronaca",
+   "data": "2026-12-05T21:40:00.000Z"
+  },
   {
    "titolo": "Roma, corteo pro-Pal in sottopasso Termini intona \"Bella ciao\"",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLV9SVEhzdC1TQXFFcElKSE41bDVURERtV3hGcW9USWRadVNlRnlxM0tsc0tpYnBtQ0F2alA0amQ3T2QtQ0hHRHo4Z0RLZlZnMlFkWGp0WFVldllJVXZhREpXVDd1QXZKN3duVjRzUXNRckZZeERFdm41MkFXR240Q251aW43N3dWemlUTWdwT1VZeWtaUlBJcU93eVJYZ3M0TjlyZHV4X2JwRnljUG02Nw?oc=5",
@@ -1231,7 +1237,7 @@
    "titolo": "Stellantis blinda Filosa, ma a Mirafiori è allarme rosso: 400 giovani a rischio e presidio",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMVBZUUlSMGdOOExhdDdBRjROcDA2VG9jUDE5TkxiaE9MRVhBZmxLZ0tYOWx4UjJkN1lTaE9ESTNvWTBPZ01EN1hBeXpzRy05cmdRNjdNQXF1WWlIb21fRGgxUUFwcllaWXZlaVlqbk9aRHp4ZkpXYmlINlhLeUxOX3JFZC1aeGNSajhWV0hOTV9rYTJzTHdFZVBMXzdCVTRHZERnLTh3eC11RDVNM0daNG9jQjQzSEp1ODB6MTZtTW1PRjI3SnFQRjV6YjhXSnRLbXAxQW1DSWY?oc=5",
    "fonte": "Torino Cronaca",
-   "data": "2026-12-05T17:10:01.000Z"
+   "data": "2026-12-05T17:10:00.000Z"
   },
   {
    "titolo": "A Roma la protesta dei lavoratori della Sanità: \"Legge di Bilancio insufficiente\". 20mila in corteo",
@@ -1256,6 +1262,12 @@
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdW8xSDhyZng2Z1BMMm1faXlnSW5VcHowUWJmbDg1d1prNEg4c3NHUzZjTW9kSlFTTzd4ZjU3WDhDU0lCMjdxUHlvc0FQNVFGUVlpMjFvZnFKR1F3dHhTem1Sb2pFWnItc2xFUVRZUU0tNWpsLVhiZEVUaURPTUpkYzhQLVppRTBGREtmcTdQRGRXSzVWc3k5cXJ6cFZmYzItSS02ZzhVNURuM1duNGNUamZVZmJpYVNINHg3SEhhOGZYdWw4U2lldUhLR1BqU0ROVlRR?oc=5",
    "fonte": "L'Adige",
    "data": "2026-12-05T15:35:51.000Z"
+  },
+  {
+   "titolo": "“La terra chiamò”: manifestazione in Piazza del Popolo a Roma dopo il fallimento della conferenza sul clima Cop31",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeEEzWHc5RjAxTl9pbTVtTmlROTJYRGMxN2M3X1R5STQ0RnRETkFiR3RDS0RrOGI1N3VlRWdleWdVa0Q3OW9MaFVObXY3WHBaY1Y2Snp5Vk1kbjZvdWJKWHRkN2JzQ01kZGw2LVlkMXJUcktwY3RyaDgyZ2IzWl81WF9ZOHNDNVRwY0V5aVVnQjZWUWM0TjBGeEVnRFVlZ3BWNVY5S2M5V01ycTVnY3hMeEh2VWllZFpEZm9QMmZBSElsV2pOSm9GV1FoeFhnRDBqLWxPSzI2MGgxSXpMY0NXRkNn?oc=5",
+   "fonte": "Radio Onda d`Urto",
+   "data": "2026-12-05T15:33:00.000Z"
   },
   {
    "titolo": "Gaza, Trento si mobilita: in corteo oltre 40 associazioni e sindacati",
@@ -1393,7 +1405,7 @@
    "titolo": "Manifestazione a Torino, cambiano bus e tram: chiude anche un accesso al parcheggio Castello",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbm5IQzB1aFlpSkxKdlRxdk9xQllGTFpETWFoOFhoOVpZNDhnWVFvRnRpckpEb2g3YXFRQU9TaTVvVTZycVJ1ald1TE1hTmhyQ0VTSEJUb2pMQW1Dc1o3RmVmU0J6b1pLc1l3bVhLUmNHLTl6Q2tabVdSeG5tVFFTWHlNYmRjMzBjSjZ6SkJIMFhsNzc4X2tTUjlmLWNpb0I0bUFZSF9kbHhvOVNOYzlyN1Y0ZFM0WEpDYkRKbUZnN1VlcVB0Zi1uV0RJSWlSM0Fycmg0QldiLVpRR3M?oc=5",
    "fonte": "Torino Cronaca",
-   "data": "2026-12-05T07:42:28.000Z"
+   "data": "2026-12-05T07:40:01.000Z"
   },
   {
    "titolo": "Sanità, in migliaia al corteo di medici e studenti a Roma contro la Manovra",
@@ -1424,6 +1436,12 @@
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQemY1Y3VaSUoxVWdKMFpWWWNoZ1VUaUdlZmtHOVBYQ25vQUtnbDJJV0JkUlFaUk54d3lOMjZoU1B4S29aUF9oYXh4TFhCUEhvS2pyY3RtWVVDZV9HSjctMHhYblNsSS1aY00yMHlSOVJpNzR1NFFjMlpoYmZFUE5aT0h5bF9kNS1oc08tUTlVcE52LVpDVWNoS0VBcElYdHdvZ19BdVNlaDlqeG5BMkVwN29sX0JYaG9ybE9aWDktaHlmS0xzN2o0VnpxdWV1VTdvX0tVZUdSdTVKUVp6NXc?oc=5",
    "fonte": "Novaradio Città Futura",
    "data": "2026-12-04T20:04:16.000Z"
+  },
+  {
+   "titolo": "Il mondo della sanità in corteo, 'salviamo quella pubblica'",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPb1d6RGZXN2ZWdFJnZzUzdGZIajNuZmMtRzdSeE91VFBpVmFiZ1BYZlRrT0N3cF9FalROUUNLN0pWeGZNc3FjZ3ZsbGdKRzFXXzA2ZkRFYW9FdGlZUUdDNXd3NjdON0MxNzlhQ0pqbVBJX2pmNHZYendycEhLaVh0WWJtVWs4c1hpNjhaU3Zxc3JsOGFVSWwtZWdkWndtVVRjX0pLMzNfekZZRUFzeGd1NGVfdlR1X1ZzTlI1eE1MQ2EzWHRqYjdFVVpXUkNFMm5tdjlzSmJGVHVqMkZjcWlZTWN2cV9LcVVKM29qY1hVT0gyWjhrdnV1V2o5YkRwUGhl0gGGAkFVX3lxTE5tM1U3ZWVqYU8zdU1pS0JibUFhQ0FmVHEySkc5RlJJOUlDZUFRb3QzMS1TWDQ0WVQ2Zm1lbW51YXBuanJlNU14VzEtbWlHRFhxaG9ST1Z2S3dydTdXNkdia2pwMk8wdFFvblNUY290LXRjT01jZktaRFBhZDN4UzJNWVU1TFc5V3NjYzl0QThsN3hRaGZSNTBpSzlHMG4zMzRKZUJDRkdCbmpCeUtWMnVkZEQ0TVU0TGpFYUt2UldSSEtfZnN1RFZHaG5Hd0tVR0xqLVhuNEpESzRRVkp6cE5kcEFLVEItdEhneEpCUXJmN2NBZXVQMDA3TDZXNGpfdUJTVjNUNVE?oc=5",
+   "fonte": "ANSA",
+   "data": "2026-12-04T18:43:00.000Z"
   },
   {
    "titolo": "Scontri al corteo, giovane arrestato con le nuove norme del pacchetto sicurezza. E i compagni si barricano fuori dalla Questura",
@@ -1664,306 +1682,9 @@
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZXA0TmpIajVqSkxTd2t1NENpTU5ERVBwUWFub1hOSzR5OG5uQ0N3N0QzUVNTdWE3RWZxSmMyM2RubW1NVlJpb09rUzZVMDZteUdqZ1ltbk5BN0RQUFpIdGNRUGdQZGlQeFp0R1pFTTkzOUZsTjRjRThzY0pXbmlnYmZRbEtXbkd2Qm1CYWg3VHVvSlJFdkRTZ3A4V0ZJZUxab2pORVFrWDhnRnpxWjJOay1Za1lyRnhhaU1kZExkUVU?oc=5",
    "fonte": "Radio Gold News",
    "data": "2026-12-04T10:34:00.000Z"
-  },
-  {
-   "titolo": "Sciopero generale dei sindacati di base. Corteo a Firenze da Santissima Annunziata",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOU4tTFJobk5sN2hrN3lXbTJlX3ZVeEUtUE5FSjFtRThCSG1abTFzWDZFWnFhWlRlbUp6V29sbE04Rk5hdXlvelRiRjhoRDl0TkZpYWFjOHRKOWx2U0RrVFozdC0xaGFjRkNGeU90TkZ2Wk9nZVBzM3JVRTAyeVptQXl1RDIyVjVfcHdodERtUjQ0Tng5TG5FUkIzdGxZT2duZ05WY0xfNXREczg5WUE?oc=5",
-   "fonte": "Controradio.it",
-   "data": "2026-12-04T10:33:39.000Z"
-  },
-  {
-   "titolo": "“Meno dividendi più investimenti”. Presidio dei lavoratori Iren davanti al Comune di Torino",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVG5JNkNVNXB0SDJ6VEpRa1NzLXVDLVJyRnFwSHVJdVVvOVVBNUJickgzTE9JZGNKUEJna241Q05leXo2Q1FOSi1jdXhfcmhqbHRkYW9GRGpLdk84MnZvNnJGRkJ0MEduTlVSUXJUMkJoMFVmbVZDa0pXQWhNY0lvODViV0dHSjRpZ2RGSQ?oc=5",
-   "fonte": "La Stampa",
-   "data": "2026-12-04T10:29:00.000Z"
-  },
-  {
-   "titolo": "Firenze, lo sciopero del 4 dicembre | Tutte le informazioni su bus, tram, treni regionali, scuole e corteo",
-   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPYllCaFVFYnoxMXdtTHVRRTZYaTAwbWYxV0d3QTNLdVNYN3BCdnhSVWNKWUJBaVFRdmRiN3RRemZJSUExQ2F4T0J6WWV3VnZJRTVBNEtzcWhITENVdVpGTlhSN3RwNklaZUtOOGhGby1SaWF1ZFFERFpENUROSV9TVUNVblA3YjdFOGtyVWtCS0F1bGJvX1Zaa3BDaVNmbVdxaFJiV25tT01YVG9hdzZWckZVZXczb0I5endDOTV3am9lUzNRX0taX3ZPNW9CdEx6cTNEYV9reURqMnVpOTlRNXhHSnZTVHRjeTFaZzg2aV96SEtfbzZpalphbzB2U1p4RzBVVHlfWElhRURsdlVQVEpXNng3V1hscUxkOGdGOXh5NmQxc3JoVVpDOGt1b2NqUXfSAbcCQVVfeXFMTkxJRjhicVBiemFGMDcwazdFcHp2VkVGSVJHZXNyYlh0TTdRUDB4MXZqRHVLb0FELUdlczZ5Mk5FbzQtTDZzeF9Samh4eEd5ZlVmNHBxZ0J0RWh1VmlfOU84REU1VmQwZEZwVmtYd3hERVJEc1dvUURudEdpMXVYUmxvQmJZcE15dGxSQlRMYlVSY1dMemtHZVYyTXZ0UDBraVpUd19NT1IzazJJNDFuTFZEajhlRXdGUEZtcEFaQWM3b1pvZ3lZUTczNVZfWGtJZ2pnS21JclNvbmlXdkFtNWVDVFBidk1MZ1J1U3hjUWVnQ2tuckVnUDJIQzZBMnVLeW9IZEk0NzM0QjdNNHZVZXRXM1RRSmN5UHl0M0x2U3oxcGV3WFd5ajVQUjFERXNJNUxPcUwySG8?oc=5",
-   "fonte": "Corriere Fiorentino",
-   "data": "2026-12-04T10:22:00.000Z"
   }
  ],
  "eventi": [
-  {
-   "id": "pl-13515",
-   "fonte": "PeaceLink",
-   "titolo": "Un Sudario di Corpi Vivi Contro il Complesso Militare Accademico Industriale",
-   "tipo": "manifestazione",
-   "inizio": "2026-11-21",
-   "luogo": "Cameri, Strada Statale Bellinzago, Località Aeroporto, NO",
-   "citta": "NO",
-   "regione": "Piemonte",
-   "coord": [
-    45.53188,
-    8.65798
-   ],
-   "link": "https://www.peacelink.it/calendario/event.php?id=13515",
-   "online": false
-  },
-  {
-   "id": "gn-SEE1Ymtwbj9vYz01",
-   "fonte": "Giornali · ToscanaOggi",
-   "titolo": "\"Terre di presepi\", il corteo nel centro di Firenze",
-   "tipo": "Dai giornali",
-   "inizio": "2026-11-21",
-   "dataIncerta": true,
-   "pubblicato": "2026-11-21T08:00:00.000Z",
-   "luogo": "Firenze",
-   "citta": "Firenze",
-   "regione": "Toscana",
-   "coord": [
-    43.7698,
-    11.25564
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaEh0TGtGZVMtcnpKajhWNmpwTXJzdjk5alhwT0JJbzNEYVZhTFpTVUhyOFlOTkotNVR2ZkFMNkVxYV81aHpLQ3VKS0MzUC1RXzNuVDdoTHltdDhlUjFqX1B0OG5NRmdXTTFPOHhndTNnak1oN3dnZmVaLWlkeHA5bkpn?oc=5",
-   "altriArticoli": 15
-  },
-  {
-   "id": "gn-VkRVMUUb2M9NQ",
-   "fonte": "Giornali · MilanoToday",
-   "titolo": "Data center in Lombardia, centinaia in corteo a Milano: \"Stop alla colonizzazione digitale\"",
-   "tipo": "Dai giornali",
-   "inizio": "2026-11-21",
-   "dataIncerta": true,
-   "pubblicato": "2026-11-21T08:00:00.000Z",
-   "luogo": "Milano",
-   "citta": "Milano",
-   "regione": "Lombardia",
-   "coord": [
-    45.46419,
-    9.18963
-   ],
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIbGgxendUaHZjWTlFZjNjcEJCRndwdzlUNDlGME5BdmFwN21saW5pVHZFZ1hjZXFzcWtCeGMyWWprX0dsWUJNeXNGaE5GQm9DV3pEa1ltZjZYU3Q2WUJ0SklMS0h0aHlMcEdZajlYanlZODVDU1E?oc=5",
-   "altriArticoli": 13
-  },
-  {
-   "id": "gn-TjBjd1FRP29jPTU",
-   "fonte": "Giornali · L'Arena",
-   "titolo": "«Verona non dimentica». Un migliaio di persone al corteo organizzato da Hellas Army",
-   "tipo": "Dai giornali",
-   "inizio": "2026-11-21",
-   "dataIncerta": true,
-   "pubblicato": "2026-11-21T08:00:00.000Z",
-   "luogo": "Verona",
-   "citta": "Verona",
-   "regione": "Veneto",
-   "coord": [
-    45.4425,
-    10.98574
-   ],
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQWtsTVBXSGJudDRXSEVNZ2FfSDZNRzBOaExQaTZkRklSNXBWMko1RWFCRWxERkwyQzQ4S1ZMbS1KaVdFUXFkS2tQb215ZURvclk0NGlqNTJqV0VvcnRvNTR4S0tCTGpMa3VUdFFsb0NkVkFUZUxtZWEzTncxVVBBaUt5UGtKcF80TnJTQ0h0NzN0bEY3eDdSVDRKMEJWMHNOeW5wZWtEWWE2OVJIbGVxXzlnTWxUMEJ2bVpBcVBjWU9NM3hFb0QtMHVGeldXNDQ5VTVqaU130gHbAUFVX3lxTE5HTHNXRnpjOElwal9Nd0lKRWtxYTBGT2V0V0hCVGJ6elQ1bWRuYXlod2NJOEFmWWxsSDNreW0zZVRoM2J6bG1RazNiOEx0RWxmS2FRYTlkd1h0QTFnY0xZY211bi0tdDd6TGtvQk00M3hGeUlNdUtPTnVEcVdSdXFheTJSMXdTRElkTGxaVENYdjVKdzNVamxuZjdXaWlNMjhxWG9QaTk1RjNWQmRSazhVUktaZm1wa2d6R2RJeGJJbW40SHN3emlOaHQ4VzB6SVZLMHlVZUVkN0cwQQ?oc=5",
-   "altriArticoli": 1
-  },
-  {
-   "id": "gn-U2xWcU5BP29jPTU",
-   "fonte": "Giornali · Corriere Roma",
-   "titolo": "Ostia, al liceo Faraday caos durante l'occupazione. La preside: «Io aggredita». Gli studenti: «Falso, ci ha aizzato contro il cane»",
-   "tipo": "Dai giornali",
-   "inizio": "2026-11-21",
-   "dataIncerta": true,
-   "pubblicato": "2026-11-21T08:00:00.000Z",
-   "luogo": "Roma",
-   "citta": "Roma",
-   "regione": "Lazio",
-   "coord": [
-    41.89332,
-    12.48293
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPWGZhOGp6Rkprejc1WURJclNfNXJqak9oZWJCUkxLMi1NNlNBNms3TjBFbFE4bE9JeVRKaTZSa3JiNWNjWkhwZnpTMUtoM0hQbVhvRGd6QmRyc2dYeGpiMUNLZ3l5SmRJX1ZGS1ZLc1ZQV2pZRHFicjJ2MlduQkdaMHZ3UXY0d2lNeVdGRVk3Tm9KclA3NnNNWTZlZUI5ZWxsNW5Zb2p1YWpELWQtdVI5ZER6eVF5bEhaSS1ERXBzS1hkdkVEYU5vazFYbjMwWHJnRFh1dnpIT1dFSzNQMTBGNDhRbDF5Znp1aU9hS1RnME1lLXBnRFNrUWJRc3pmWWtQQWxqVEFCdDJ5b1B2VVhnWjhoQzlrdTFJSFB4RVRzM1lDeEYxaE9TNFliQVoyLXNPaHdRRktGVlV0cUU3NlUzeGRn0gHHAkFVX3lxTE82bWdzNUdSaXV4OUNxeEJuNENrWHMzTmY2d2s4Ui1nRjg2MGpOV3A1QXR4MDFHTHlTS0xXNlN4aTRFLVpySTc3c1JqaXFNYkNVOHdXNWgtX3FrcmVabkpPX3RjekVMSzFYWTVoMEtnajlvbmdYWU5pMVRQMEl4RmllS09PTlY1dWg4bnVLMzFpNUlrejY3SXZKa05HZWdkUDhHRXRCR2dpYWdQbHBKQ0ZhUWE3dzByWEtSa184YjNTOFVxQVFNZEFIelVENXA0N2RKQTNDZXJveHQzYm40RFlnVElVaXlZNmZTSnZob1J6OVR0SUkyeDFWeUVNak02WkU3aWxTdVo3NjlsQTdZbnljNExwN2ljR1QwbUlGMXlWWFROVHpqRWtsMWkwT2NsR1R4aGFKOERGNGxDWjI4aWdBQVRCSlVqNA?oc=5",
-   "altriArticoli": 19
-  },
-  {
-   "id": "gn-MjlSU2tFP29jPTU",
-   "fonte": "Giornali · La Guida",
-   "titolo": "Conclusa oggi l'occupazione del Liceo \"Pellico - Peano\" di Cuneo",
-   "tipo": "Dai giornali",
-   "inizio": "2026-11-21",
-   "dataIncerta": false,
-   "pubblicato": "2026-11-21T08:00:00.000Z",
-   "luogo": "Cuneo",
-   "citta": "Cuneo",
-   "regione": "Piemonte",
-   "coord": [
-    44.45807,
-    7.55814
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEdQbndaOWZWbmU4ZEc4SlJETEd0VDlsRXRXdUdqUGpfc2tJYTRqeU5uQkF0R0pGSVJMRms3Q0FyaHYwMEJ0d2JZdzQyVUFReTl0NE4zTVRNamtUZFpPdHdXaTlPWl8yZlc2YU5IMVVHX0FwUEE1bnBFY2ZGUVAzX1ZkQmt5N29RSkE?oc=5"
-  },
-  {
-   "id": "gn-WGVXUjFkdz9vYz01",
-   "fonte": "Giornali · L'Eco del Chisone",
-   "titolo": "Il corteo “Non una di meno!” a Pinerolo.",
-   "tipo": "Dai giornali",
-   "inizio": "2026-11-21",
-   "dataIncerta": true,
-   "pubblicato": "2026-11-21T08:00:00.000Z",
-   "luogo": "Pinerolo",
-   "citta": "Pinerolo",
-   "regione": "Piemonte",
-   "coord": [
-    44.88731,
-    7.33195
-   ],
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYkNjVUladVI4NUVUbEVQWXNwRGd0SGVlZXJTaWxRMVhtS1Btc2xweWtIaU5JcENmQXBMVUZXQmVPWkE5ZF9tb2VPSkdUMF9lMVdxTFFrQ1BCQTZiNGVJMjJyeERvdDQ1ZDRiQVc3a3VRR3BLOExZRVlWQWpNY2twRTlXeWR1dw?oc=5"
-  },
-  {
-   "id": "gn-WlZnMlVRP29jPTU",
-   "fonte": "Giornali · GenovaToday",
-   "titolo": "Chi si ferma (e chi no) per lo sciopero generale di domani: bus a rischio, cortei a Genova e treni coinvolti solo dalla sera",
-   "tipo": "Dai giornali",
-   "inizio": "2026-11-21",
-   "dataIncerta": false,
-   "pubblicato": "2026-11-20T08:00:00.000Z",
-   "luogo": "Genova",
-   "citta": "Genova",
-   "regione": "Liguria",
-   "coord": [
-    44.40726,
-    8.93386
-   ],
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQlJ0emdFRGxBdS0zMTNZckVMZTQwN2VHS1NQRmNIWC16eGJEWGR3Sm5mS0FIdllhbnVrWTltNHk1bWFUbHNzWGlTSFQ5MzVpN3NDS19hZGY0UEp0S3BfQjFfU2pzNjFmaGhhZ3U3Q2ozd1Q1ZXR3Q0JsV3haSVBfNVJuVEc2VzdWX2xraUpYMGJUUnNrTlJzTTY1ZVg2UQ?oc=5"
-  },
-  {
-   "id": "pl-13555",
-   "fonte": "PeaceLink",
-   "titolo": "Donne e Pace",
-   "tipo": "dibattito",
-   "inizio": "2026-11-21T10:00",
-   "luogo": "Viareggio, Via G. Garibaldi, 171, LU",
-   "citta": "LU",
-   "regione": "Toscana",
-   "coord": [
-    43.8686,
-    10.25461
-   ],
-   "link": "https://www.peacelink.it/calendario/event.php?id=13555",
-   "online": false
-  },
-  {
-   "id": "aip-1746558",
-   "fonte": "Amicizia Italo-Palestinese",
-   "titolo": "Firenze: Iniziativa sulla sionistizzazione della società e degli Stati",
-   "tipo": "",
-   "inizio": "2026-11-21T10:00",
-   "luogo": "Firenze",
-   "citta": "Firenze",
-   "regione": "Toscana",
-   "coord": [
-    43.7698,
-    11.25564
-   ],
-   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1746558/-/firenze-iniziativa-sulla-sionistizzazione-della-societa-e-degli-stati"
-  },
-  {
-   "id": "pl-13549",
-   "fonte": "PeaceLink",
-   "titolo": "Buon Compleanno Alex: Pace, Ambiente, Impegno Politico",
-   "tipo": "conferenza",
-   "inizio": "2026-11-21T15:00",
-   "luogo": "Milano, Corso Garibaldi 27, MI",
-   "citta": "MI",
-   "regione": "Lombardia",
-   "coord": [
-    45.47299,
-    9.18337
-   ],
-   "link": "https://www.peacelink.it/calendario/event.php?id=13549",
-   "online": false
-  },
-  {
-   "id": "pl-13541",
-   "fonte": "PeaceLink",
-   "titolo": "Il Mondo Salvato dai Ragazzini?",
-   "tipo": "assemblea",
-   "inizio": "2026-11-21T15:30",
-   "luogo": "Roma, Via Caravita 7, RM",
-   "citta": "RM",
-   "regione": "Lazio",
-   "coord": [
-    41.89922,
-    12.48013
-   ],
-   "link": "https://www.peacelink.it/calendario/event.php?id=13541",
-   "online": false
-  },
-  {
-   "id": "pl-13556",
-   "fonte": "PeaceLink",
-   "titolo": "Diritti al Contrario: Proiezione del film 'La Rete della Kefiah'",
-   "tipo": "proiezione",
-   "inizio": "2026-11-21T17:00",
-   "luogo": "Sassari, Piazza dei Cappuccini, 3, SS",
-   "citta": "SS",
-   "regione": "Sardegna",
-   "coord": [
-    40.73084,
-    8.56582
-   ],
-   "link": "https://www.peacelink.it/calendario/event.php?id=13556",
-   "online": false
-  },
-  {
-   "id": "pl-13542",
-   "fonte": "PeaceLink",
-   "titolo": "Presentazione del Secondo Numero di HUB",
-   "tipo": "presentazione",
-   "inizio": "2026-11-21T18:00",
-   "luogo": "Vicopisano, Circolo Arci Ortaccio, PI",
-   "citta": "PI",
-   "regione": "Toscana",
-   "coord": [
-    43.7003,
-    10.58428
-   ],
-   "link": "https://www.peacelink.it/calendario/event.php?id=13542",
-   "online": false
-  },
-  {
-   "id": "aip-1746907",
-   "fonte": "Amicizia Italo-Palestinese",
-   "titolo": "Firenze: serata di restituzione viaggio in Palestina",
-   "tipo": "",
-   "inizio": "2026-11-21T18:00",
-   "luogo": "Firenze",
-   "citta": "Firenze",
-   "regione": "Toscana",
-   "coord": [
-    43.7698,
-    11.25564
-   ],
-   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1746907/-/firenze-serata-di-restituzione-viaggio-in-palestina"
-  },
-  {
-   "id": "aip-1745850",
-   "fonte": "Amicizia Italo-Palestinese",
-   "titolo": "Prato: Danza e musica alla scoperta della cultura palestinese e libanese",
-   "tipo": "",
-   "inizio": "2026-11-21T18:00",
-   "luogo": "Prato",
-   "citta": "Prato",
-   "regione": "Toscana",
-   "coord": [
-    43.93572,
-    11.09415
-   ],
-   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1745850/-/prato-danza-e-musica-alla-scoperta-della-cultura-palestinese-e-libanese"
-  },
-  {
-   "id": "aip-1746784",
-   "fonte": "Amicizia Italo-Palestinese",
-   "titolo": "Tavarnuzze (FI): Racconti dal progetto \"Music & Resilience\" nei campi profughi palestinesi in Libano",
-   "tipo": "",
-   "inizio": "2026-11-21T21:00",
-   "luogo": "Tavarnuzze (FI)",
-   "citta": "Tavarnuzze (FI)",
-   "regione": "Toscana",
-   "coord": [
-    43.71017,
-    11.21886
-   ],
-   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1746784/-/tavarnuzze-fi-racconti-dal-progetto-music-resilience-nei-campi-profughi-palestinesi-in-libano"
-  },
   {
    "id": "gn-YUVJM1l3P29jPTU",
    "fonte": "Giornali · Il Torinese",
@@ -1980,7 +1701,7 @@
     7.68249
    ],
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONzdaMFYzMWNQTndhRnVaN0NWaDBDcFhBeUZ2UVV4bmRzNnIwRF9oZ3k3SkJaTmJncnk4dUtoYTZLMWVRSjA1LVVvdDBZNkl4Q2I1RXg1aldHMDA2bGxhNzl3X0NCMExXN0ZUQ3l6MnpFZXNtQnpLZERnOU0xLUVEQnByNjh2QUdvQzVqeWVBMDNSY1NPWU5TNU4zRklOMGxQOHJBY2xPbWVoN0lhaEI3Yw?oc=5",
-   "altriArticoli": 37
+   "altriArticoli": 38
   },
   {
    "id": "gn-RmxDUVEb2M9NQ",
@@ -2036,6 +1757,41 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQW9aZ2ZmM0hMYnlrdUtHSFhXcHpuaHd1bnl5aXRUVVdoalNOWHRydi01TWVncEtrVlFvc011WUlhT3gtd2VMcDVkWHZCTnJRYlJsOVZONzg2M2tUaWJHNm5QOGVOZXJ0RzRzU1hGaDFobnlVODRGSzhfQ3V3NjhVQXVVRmVTMlNKenN6c2hZWjk1bTRVcl9HWWpESjVaMTV1SUFxQThqcDFtYWp2dEMxVjJxUlbSAboBQVVfeXFMUDlrcG5CdWZmOXBvVXVMOWEwMVZhdHR4UXNHTDFNT0NqSG5HTGpFb0dJWldPWHA3YkR6Zm83Z3NBSGYwZHZJNWpVX0NMQzlobkY0bTFucjctaGtaTmVWZi14NGNISEFXS09VTGV1TTdKY2pfUjk3V1dnamh5bWdFNUdxWHpQd2FZS1lnU0VucFB6SHlyVEFLNm1GRThyVnlPVmQweV91Rk1kN3N3Vm9WclY2bDU4RkVQXzhB?oc=5"
   },
   {
+   "id": "gn-VURSblNVMD9vYz01",
+   "fonte": "Giornali · Mattino di Verona",
+   "titolo": "Sciopero generale, Verona si ferma e scende in piazza: 5mila al corteo contro la manovra",
+   "tipo": "Dai giornali",
+   "inizio": "2026-11-22",
+   "dataIncerta": true,
+   "pubblicato": "2026-11-22T08:00:00.000Z",
+   "luogo": "Verona",
+   "citta": "Verona",
+   "regione": "Veneto",
+   "coord": [
+    45.4425,
+    10.98574
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaVZSSk03M050VzBRdHpUYlNqbDk5Q1ZaWF9FQThrQTQ5Q1FIdGZLWlhCbWJIX0h5LWJyTEVHNXZiUFVrazM3cHZ0cDlFUWFtaC1jWEZxSW9IMWxacFA5R0hIUkZQUm5KeFBvOWRWbkpMRjZuYmhJTk9tUzM2T0tfMlo5YXJ3OWJuWGYySVhSTWlXcFQ5UjNDNWVoaFA5dl82bjdOMnJla0dXUkRLNTh6V1ZDSmlsWVdXNUpWYUlQUDRnSU0?oc=5"
+  },
+  {
+   "id": "gn-blJLWkhNP29jPTU",
+   "fonte": "Giornali · Gruppo d'Intervento Giuridico",
+   "titolo": "Roma, presidio nazionale contro la proposta di legge “sparatutto”.",
+   "tipo": "Dai giornali",
+   "inizio": "2026-11-22",
+   "dataIncerta": true,
+   "pubblicato": "2026-11-22T00:05:00.000Z",
+   "luogo": "Roma",
+   "citta": "Roma",
+   "regione": "Lazio",
+   "coord": [
+    41.89332,
+    12.48293
+   ],
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMXBoNjJfNTdHV2x6Nlp2blpSVDRMa05TQWYzYXFMOTRYWmNKTmt0a01NT2dSVUk2cDRjMTFZZF93TkdTd0RkaUNGODlsUFZUbEk3Sjh2Q2ttc0l4ZXh3T2w2OEs1eVU0OUVPSHB6bFpSYzF6X25STUtfdHNFS0tNU1duNFJtbGVCeWhkM0c2RzVBZGhEVnJlRG9aT1dpUmctVGttRlFvLXJDZmNMMnJIUThxTnRKZHM?oc=5",
+   "altriArticoli": 16
+  },
+  {
    "id": "gn-UU5scHBVUT9vYz01",
    "fonte": "Giornali · Torino Top News",
    "titolo": "Torino, domenica la Trans March attraversa il centro: percorso e orari del corteo",
@@ -2085,6 +1841,24 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FTy04N1ZSZFhMOTVDVUtybEJNaHpUTU0yZmk0Y1NpQ2FCb18xaHZ0dFFQem1iaWNaaWtKdS11SjZfU2hTQ0ctQ3JLeU8tLWdWbjV1dGpvX2x4elpZeFdzbGJoMmMtWkhzZURoa0ZOQQ?oc=5"
   },
   {
+   "id": "gn-YWFGTllVUT9vYz01",
+   "fonte": "Giornali · Cgil Firenze",
+   "titolo": "Vertenza Almax Scandicci, sciopero e presidio a Firenze",
+   "tipo": "Dai giornali",
+   "inizio": "2026-11-23",
+   "dataIncerta": true,
+   "pubblicato": "2026-11-23T16:19:40.000Z",
+   "luogo": "Firenze",
+   "citta": "Firenze",
+   "regione": "Toscana",
+   "coord": [
+    43.7698,
+    11.25564
+   ],
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTEFMTXN0RHJscFc2RTN3ZC1tTGFNVjBXSXo0cl9lT2UyZXBKanJmMVRhazBfa3JFSFQ2N0M3NXFobWN2Y0NSSF9yRC15RG04OXZMbTJJeXVpQ2JXZHF4T0ppOEdfMjlFcHEyTk9BMkkyVlpNSk5QcEdxZk9yTnVfUXBIemIyV0lUdTNaaFNYUQ?oc=5",
+   "altriArticoli": 14
+  },
+  {
    "id": "gn-WTNSeGVrVT9vYz01",
    "fonte": "Giornali · Torino Cronaca",
    "titolo": "Torino, oggi in Rettorato il prof che ha criticato l’occupazione: libertà di parola a senso unico?",
@@ -2100,6 +1874,24 @@
     7.68249
    ],
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSm1OR3FwYnBqVEF3amhGNzEwRUE3RWk4MmJVN0lCTzlTeHdnRHpOUmlTRGQ0alYzRWkwODNtQnJvdFJqTzBQTVhjNF9acWVWUm1fR1puN0FWcGV2YV85Y1ZmREhnN2EyNWV0LVJoR3NaUGFXdEFYTVNLYkEtQVJxOFFjRWJweFFXS3UtLUpRVWdWWWRRcHc0WjQwU0NveXRSb0xzcXJWTFFRUXlHQ2NKTGZyV1l0SVFwSVJCZDFNazZ2RlAwZmI3SXI2Zi1qNHJxamRBVmpTamtzRzdTdTRNWkpuY3RxekU?oc=5"
+  },
+  {
+   "id": "gn-TlpaWGMb2M9NQ",
+   "fonte": "Giornali · MilanoToday",
+   "titolo": "Occupati altri licei a Milano: \"Non vogliamo essere l'ultima ruota del carro\"",
+   "tipo": "Dai giornali",
+   "inizio": "2026-11-23",
+   "dataIncerta": true,
+   "pubblicato": "2026-11-23T08:00:00.000Z",
+   "luogo": "Milano",
+   "citta": "Milano",
+   "regione": "Lombardia",
+   "coord": [
+    45.46419,
+    9.18963
+   ],
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yRTd4RG54QVdsa1BjUEpra0ZhdElFVTA0dTk0ekNJNG40X09CbUQySGNtblZPbUF3ekNIWmE2UHNxWldJUG5IaUlRMTU0MzQ3M3llUnpfakxnOGhmUjktakJCSjdubDYxOGNUaE1HVlhmWmNZZXc?oc=5",
+   "altriArticoli": 15
   },
   {
    "id": "aip-1746908",
@@ -2441,8 +2233,7 @@
     45.58425,
     8.546
    ],
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQODM3cUp5emtaWXJXQ3RvRjc5SHBDMUY3bkxqMzUwcnI2cV9NRDJPc2xyZmRzX3A0RTdEczlRX2RKcGx6OVlWR1hwTVI4TjNIdm9fZWh0NmdYalRkYnBHUzM5NFR4NmY3U1hTMlViTURheGxEUWNvNkRTbjlYamFydm5TVmxEVlRNbW1qbnE5ZXVGMkJkT3pjSTZjMTZzOFR5RFMyOWpKNDFzR2hFcXc?oc=5",
-   "altriArticoli": 1
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQODM3cUp5emtaWXJXQ3RvRjc5SHBDMUY3bkxqMzUwcnI2cV9NRDJPc2xyZmRzX3A0RTdEczlRX2RKcGx6OVlWR1hwTVI4TjNIdm9fZWh0NmdYalRkYnBHUzM5NFR4NmY3U1hTMlViTURheGxEUWNvNkRTbjlYamFydm5TVmxEVlRNbW1qbnE5ZXVGMkJkT3pjSTZjMTZzOFR5RFMyOWpKNDFzR2hFcXc?oc=5"
   },
   {
    "id": "gn-cDVWekZuP29jPTU",
@@ -2606,22 +2397,6 @@
    "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1746783/-/viareggio-lu-resistenza-e-repressione-a-sostegno-dei-prigionieri-palestinesi-in-italia"
   },
   {
-   "id": "pl-13566",
-   "fonte": "PeaceLink",
-   "titolo": "Relitto di Stato",
-   "tipo": "proiezione",
-   "inizio": "2026-11-28T17:30",
-   "luogo": "San Benedetto del Tronto, Museo del Mare, viale Colombo 94, AP",
-   "citta": "AP",
-   "regione": "Marche",
-   "coord": [
-    42.95768,
-    13.88231
-   ],
-   "link": "https://www.peacelink.it/calendario/event.php?id=13566",
-   "online": false
-  },
-  {
    "id": "pl-13453",
    "fonte": "PeaceLink",
    "titolo": "Narrazioni di pace con Vittorio Agnoletto",
@@ -2635,6 +2410,22 @@
     9.15689
    ],
    "link": "https://www.peacelink.it/calendario/event.php?id=13453",
+   "online": false
+  },
+  {
+   "id": "pl-13566",
+   "fonte": "PeaceLink",
+   "titolo": "Relitto di Stato",
+   "tipo": "proiezione",
+   "inizio": "2026-11-28T17:30",
+   "luogo": "San Benedetto del Tronto, Museo del Mare, viale Colombo 94, AP",
+   "citta": "AP",
+   "regione": "Marche",
+   "coord": [
+    42.95768,
+    13.88231
+   ],
+   "link": "https://www.peacelink.it/calendario/event.php?id=13566",
    "online": false
   },
   {
@@ -2668,23 +2459,6 @@
    ],
    "link": "https://www.peacelink.it/calendario/event.php?id=13581",
    "online": false
-  },
-  {
-   "id": "gn-VkV3WXcb2M9NQ",
-   "fonte": "Giornali · La Sentinella del Canavese",
-   "titolo": "Imprese e occupazione, in Piemonte crescita a velocità diverse",
-   "tipo": "Dai giornali",
-   "inizio": "2026-11-29",
-   "dataIncerta": true,
-   "pubblicato": "2026-11-29T05:42:00.000Z",
-   "luogo": "Piemonte, Italia",
-   "citta": "",
-   "regione": "Piemonte",
-   "coord": [
-    45.06074,
-    7.92355
-   ],
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY1pHM1ZOekhaZjRyY2pDN0RtRF9LMjZIOWdLRDhuY3RweGd3WVhfY3RpTE44b1FrRkE1Q0Z2bDdHQnBwdEczN3Z6c3FNODBPYm9wY1hRbzROckVYQkVSY1ZPNHpCbU1EdTdOTDVlNkZ4MUVTR1E4VENuMkszZ0hMa21lM1JWX1hlMVdMcGNMRVYwMUJfdmI0OWViTWotdHR2OEhUMkFGdEJDbUxVMUxkdzI3V05wWVc5eXlIOVEwYw?oc=5"
   },
   {
    "id": "pl-13578",
@@ -2907,8 +2681,7 @@
     43.45865,
     11.13892
    ],
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTWtmdnF4VFFjMUZ2Tld0V0wzS29zbVM5eUlqTWxEMUhCbmJ1MGNnZzdFanRVSWxBS2dFX3FCVl9Kb1RwWTg0OFVmeTkydTNLZUk5U05PVDRSUEJQdlpRaDRfUW9mUTUzRkJlV2JHd2FsYlkzYzdMVi15MXZ3c0JPMnhvUjRwM3NuV3lFa1k2Ri1mQjNYZC1BeUxhWlVfdVJYaXp1T2RucjlOR0xsVVFzM0ZCaXlBWnBRX0dkX1BlaDhPRjdJTWVma3p3?oc=5",
-   "altriArticoli": 1
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTWtmdnF4VFFjMUZ2Tld0V0wzS29zbVM5eUlqTWxEMUhCbmJ1MGNnZzdFanRVSWxBS2dFX3FCVl9Kb1RwWTg0OFVmeTkydTNLZUk5U05PVDRSUEJQdlpRaDRfUW9mUTUzRkJlV2JHd2FsYlkzYzdMVi15MXZ3c0JPMnhvUjRwM3NuV3lFa1k2Ri1mQjNYZC1BeUxhWlVfdVJYaXp1T2RucjlOR0xsVVFzM0ZCaXlBWnBRX0dkX1BlaDhPRjdJTWVma3p3?oc=5"
   },
   {
    "id": "gn-VlVOU1dFRT9vYz01",
@@ -2928,6 +2701,23 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdFdDazc5NkNWb2hEZGIzb25NeTFGdnRCMG13bldCNGlGR2thUnExdTV2SjJaOEpxVTZtMU80WWVBOGNGMHVIdkhpcVkweWlGYmVxTlJVZVZhWXUyVXZNdzJJQm5UdlZ0ZDNNeHQtbElaSm9jQjFaRm1zRHB5b21RdWtOM2VpYkFiRXVhbHlURFA1Z1l3Y1RXUGJLa1VILThqS3l4emNWUGx0MTg2TTF6LVh5ZGRnVUNSWEE?oc=5"
   },
   {
+   "id": "gn-WE5CT0Eb2M9NQ",
+   "fonte": "Giornali · Borderline24.com",
+   "titolo": "Sanità privata, lavoratori pronti a incrociare le braccia: previsto presidio a Bari",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-01",
+   "dataIncerta": true,
+   "pubblicato": "2026-12-01T13:03:00.000Z",
+   "luogo": "Bari",
+   "citta": "Bari",
+   "regione": "Puglia",
+   "coord": [
+    41.12578,
+    16.86203
+   ],
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdFlNR2oyUFNwSGdDTWZEekF3SFExdUZ6cU9nWkJRZ1lISzdGYjN6TVBkZ3RaWnh3QmtQZnhNbi03b1kzMnVqcEF0bWZVOXk2NVdUaWplRU83ZThVam9LZ2ZCVUdpNjh1SDBWZVcyd3kwQ2ZMdG5hcVhQUXVkdFRCX0lqa2EwandCaWRlM3o4c1FxdEVXeUFVaG9mSUhkcFE3NVNReGlQdTA2aXZkQ1F5SUcyQXVSSUtmQmQ0YXNBOA?oc=5"
+  },
+  {
    "id": "gn-cE5ha2cb2M9NQ",
    "fonte": "Giornali · La Provincia Unica Tv",
    "titolo": "Occupazione femminile: Sondrio è seconda in Italia",
@@ -2944,40 +2734,6 @@
    ],
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT0pDa21Hem1fMkF0SmxUSGVnZTd2SnRGYWFYNm94WG1RNWlhaTU4ZDlCXzdhWGtRdDVIVzZWU2IzV0dYMWtRbXVreC1WcXRnbUk0Q1FVQ1dENzF4MXdNZGhUdVlQVXBvNEY3ZnFQUjctSkh3a3MzbkR6b0xWdUJvMlNtaTFscVJUTHFRTjRycVZSTmVWN2pvbjhDa2RRRUxEek1RVHppWWZsSWlUd2ZJYnpNakg?oc=5",
    "altriArticoli": 1
-  },
-  {
-   "id": "gn-RTVkVEkzP29jPTU",
-   "fonte": "Giornali · La Provincia di Cremona",
-   "titolo": "Cerchi occupazione? Ecco le opportunità della settimana",
-   "tipo": "Dai giornali",
-   "inizio": "2026-12-01",
-   "dataIncerta": true,
-   "pubblicato": "2026-12-01T09:47:22.000Z",
-   "luogo": "Cremona",
-   "citta": "Cremona",
-   "regione": "Lombardia",
-   "coord": [
-    45.22086,
-    10.03704
-   ],
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGJxdlFZNTZhNkNWZ1pyYkFtOGF5RmE4bWd2ZFMxVjU5NzcyejNCcG8xdy1fSkRGLTJCVjZDUFAyOVdvdDl0U3RDcko4MEo2T3c2djNRcFdBcUJGNlVHcTN4WW9Qb1NlTFRJckNCVjZZOWp2eURtTHlpR0tnV3lkWEZ6T3Z4REtTVkdtOEY5Zm5uQnRqaUg5RkU0NWFKdEg5cG9EMEJ0X0E5dTI3?oc=5"
-  },
-  {
-   "id": "gn-NFRVVkpSZz9vYz01",
-   "fonte": "Giornali · il manifesto",
-   "titolo": "Pisa, liceo “blindato” dalla polizia per non dar corso ad una occupazione",
-   "tipo": "Dai giornali",
-   "inizio": "2026-12-01",
-   "dataIncerta": true,
-   "pubblicato": "2026-11-30T23:02:43.000Z",
-   "luogo": "Pisa",
-   "citta": "Pisa",
-   "regione": "Toscana",
-   "coord": [
-    43.47147,
-    10.67979
-   ],
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0FEUFBvemVERENtamtFV0xfMEFEVk52MjdOVnZ4ZzA3U3FEZmczQi1kdks1cFFIUUkyOXJtT3JUVmt0UXZoa1pEcXo1b0RlT1hLR3lTajVDSnFFbkZobm9sQkNRMXVKdXh3OWVqbmRQbmY0YVN4SDFjNDZnMmE1dTQ5Z0hiOF9KbXBQNHNVM3REMHY4TUVJRg?oc=5"
   },
   {
    "id": "aip-1747153",
@@ -3394,23 +3150,6 @@
    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPZzc4ZzdVRkVWc01UR0M3c29xaDhCU1JOcDVZTnN0dEcxV1Vkby12WFhXcEwzTU9rWFlqV0JnTF9IQTZ4TWpabFJQaW8wbzJTLTdHRkV0ODNFWjF2aFh2Wk9FLWFwazJZMll0MHk2SnhzNmU1dHZzdEduZm0yRjU5MzdtYXFWUU5KUGlFSTctSzd1M1l1RDRFbThuZHpydHd2d09TcGI0M0JQcE9EV0FTNFZDX3FEblkyT3hudnRPWjZHc0pOalhWTXpMOUpXY215QXZDS3I4TVVuRWRfYkZCdm5VTHNnQmVPdVg0cXV5OW1MblhzWjBSQmI3ZGRCTmdpZkVlbGJEb1VrOVFiVFHSAZMCQVVfeXFMTklNUFFDRWc3akM4WnpLWWNnQWJDc2tTOU5yUUVaV0RWSnhMTzQ0RTluakRLb0tieVVrNjJKT3dzd1ZPTndvX2p6N2xOVlp1WGNGaDJfRU1Sa1BzS2NUZFB2YURMR3pfcW1Hclh0Y1Q2NlBCdmRkcFVmNEU5c1hpckVuNmZkMG4zOHUzTUdkd2tHWTZWall4QnY4SFZnYThyVnJSVjExbWJlQXdWZkRqYTFpWjlIUGVMTkJyMS1PRW5sZllDUVBvaW1XZ3VONHZCOV94STlISVMzVjF6S0JRVjhZdGY4YVNrejFyM0RyTXlYNjQwVE5TTEQyUlhCcVotemFyc29QRHNqdl9rZ3dWOTdXNHM?oc=5"
   },
   {
-   "id": "gn-bG9URWRhP29jPTU",
-   "fonte": "Giornali · Comune di Rieti",
-   "titolo": "Comune di Rieti, patrimonio immobiliare comunale. Conclusa la manifestazione di interesse per l’assegnazione degli immobili alle associazioni. A gennaio il bando.",
-   "tipo": "Dai giornali",
-   "inizio": "2026-12-04",
-   "dataIncerta": true,
-   "pubblicato": "2026-12-04T14:41:00.000Z",
-   "luogo": "Rieti",
-   "citta": "Rieti",
-   "regione": "Lazio",
-   "coord": [
-    42.41474,
-    12.88589
-   ],
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPczNKUmxjenhBYnQ3YS1KRndGOWc4X1RhRWJqNVdSQXpoYXpVR2VFWW15d1Qyc1c0NnQ3MzQ2eXJuLXp4aHB6U0Y0dGk3bjFIaU9ydzFXR282N09uYXpjU3JqZUUwdWU3S2xkVTdGM250SXB3MXFXWng4dUFQd2x2NEtIbDUwaThuUmJIVm5wWlQ2YnNIWjJhQjktR1FzaVpacmxXQzI0eEFDanVGSEFQc3l6U2hzLS1aVGEwRS1pYmxEVUh0TVY2ZFZtbV9Bak5seFFWbG14azNBbHJnVTlTcHN4NjlPcG02TTg3WnowaWpRSTRTQWJuUmRPTWdTVGpjX3BzNjdaOUNhdDRLR1hYY3NMcFloTEda?oc=5"
-  },
-  {
    "id": "gn-TUV3eExYYz9vYz01",
    "fonte": "Giornali · RguNotizie",
    "titolo": "L’Umbria ha finalmente un presidio di Fs Security: operative tre squadre a Foligno",
@@ -3514,22 +3253,6 @@
    "online": false
   },
   {
-   "id": "pl-13586",
-   "fonte": "PeaceLink",
-   "titolo": "Mi chiamo Handalino",
-   "tipo": "presentazione",
-   "inizio": "2026-12-04T18:30",
-   "luogo": "Monteroni di Lecce, Via Lopez, 7, LE",
-   "citta": "LE",
-   "regione": "Puglia",
-   "coord": [
-    40.32725,
-    18.09535
-   ],
-   "link": "https://www.peacelink.it/calendario/event.php?id=13586",
-   "online": false
-  },
-  {
    "id": "pl-13598",
    "fonte": "PeaceLink",
    "titolo": "Ritornano i romanzi gialli di Piero Grima con \"L’ultimo Bluff\" a Lecce",
@@ -3543,6 +3266,22 @@
     18.17497
    ],
    "link": "https://www.peacelink.it/calendario/event.php?id=13598",
+   "online": false
+  },
+  {
+   "id": "pl-13586",
+   "fonte": "PeaceLink",
+   "titolo": "Mi chiamo Handalino",
+   "tipo": "presentazione",
+   "inizio": "2026-12-04T18:30",
+   "luogo": "Monteroni di Lecce, Via Lopez, 7, LE",
+   "citta": "LE",
+   "regione": "Puglia",
+   "coord": [
+    40.32725,
+    18.09535
+   ],
+   "link": "https://www.peacelink.it/calendario/event.php?id=13586",
    "online": false
   },
   {
@@ -3704,6 +3443,23 @@
     12.48293
    ],
    "link": "https://www.invictapalestina.org/archives/55281"
+  },
+  {
+   "id": "gn-SlJEaEIb2M9NQ",
+   "fonte": "Giornali · Torino Cronaca",
+   "titolo": "Torino, la linea 7 cambia percorso domenica: deviazione per una manifestazione in centro",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-06",
+   "dataIncerta": false,
+   "pubblicato": "2026-12-05T21:40:00.000Z",
+   "luogo": "Torino",
+   "citta": "Torino",
+   "regione": "Piemonte",
+   "coord": [
+    45.06776,
+    7.68249
+   ],
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb1hDZWpaWWgySm1oX2NFeFIxTUM2MkIxcEdRckFJN0l3T016SzVYNFpnbmR0VGFpeWpSRHBGTDRnQ2xWV1JmR2ZqX21JMEktLXEzRHpmSGktb3k4Qjk3NldRcVl3NmFiVXMwNzhST0k2SHhQS2VwVGRZX1dNVmllb1ZxSUJ3ZGMxaVAyazd6NkIxd0dsYlZnYzJ1NFp6VklEVWZoUVRXX1dQdHdXTTI1N2ppSEhuelkta1VNS0JJM21IUkJXamNqSFQ4bjFEVlpXazZJRDhB?oc=5"
   },
   {
    "id": "pl-13608",
@@ -4094,7 +3850,7 @@
    "fonte": "Amicizia Italo-Palestinese",
    "titolo": "Ribolla (GR): \"Olivicoltori perla Palestina\" - contro l'agrivoltaico sionista",
    "tipo": "",
-   "inizio": "2026-12-19T23:20",
+   "inizio": "2026-12-19T04:58",
    "luogo": "Ribolla (GR)",
    "citta": "Ribolla (GR)",
    "regione": "Toscana",
