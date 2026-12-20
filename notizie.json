@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-20T00:59:21.438Z",
+ "aggiornato": "2026-12-20T06:21:29.258Z",
  "notizie": [
   {
    "titolo": "Netanyahu-Eisenkot, il gioco si fa duro",
@@ -1204,6 +1204,12 @@
  ],
  "mobilitazioni": [
   {
+   "titolo": "Tel Aviv, il corteo di Netanyahu contro il nuovo governo finisce in scontri: 43 agenti feriti, 45 arresti",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWEc1VzZUd29CNDN2eHRWYXpSSWoyLVJvdHJsWC1zMEFBRmRXWUp4MVctSUpSdkVHZjRwdDA5dXQyTTVnbGZwaUpsd01oNkVyYnlYM1NGX19Fbm1zNE00Z1otNm0ycHR2aGZKVHhGRVJNc1lsQ2xVLUVCMHpTSHdad21sZVRuaEVKLXVianNISGhucnQ3bjdhUi0tUUxZbU1LMWdFZ2kxcmxQMHppVHZYRlNhVDFZSkJ3OGlvY1JqbTlGUEZ1VlJjdld4Qll4RGREM3E4NTh3?oc=5",
+   "fonte": "Notizie Geopolitiche",
+   "data": "2026-12-20T06:00:00.000Z"
+  },
+  {
    "titolo": "Adrano, dopo le tensioni in Comune, manifestazione il 26 dicembre in piazza Umberto",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM1JuTERjeUxaT2VoSXRrQ0IyY1lNZ1p6R2NaRFRSTGlfdGRaTkdLektianFFZWU3Tm9MSU92d0tXbVRvZUhNblFtNmFYaFF1SVp5NXlXWWp0bGZleHRBVlhZcWFET2c0dmExMlBKVEFDZmloVWppWUZ6TkUwelJ3UG9aNVdFYWpSUEYta1FYeXpLQTNKaXUzWWJZempMeEhJTVlEYVpGZw?oc=5",
    "fonte": "Etna News 24",
@@ -1244,6 +1250,12 @@
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQem11UDhZQmVVa05NcEZreHpUYlh0S2MzNTZock0xdFZrUHEzVXR4LUhEa2o5OUV6VkRaYThMTFRCWkNsR0J6MmdWOUw3Y1k5WVJ0Nk9ZNEMtVE93ZU5ROVgyZFByUnlPbk42SDY2WkR6NGstREQ2UG1JMElxREU5QkJQcDFYSFdhZmNPMjhnTFFGZjJuQ1gyM1lnOWxoNF9OakNjaklPanM3OGpVTGo1UUVvZXJKaDh2ZDFHNWsybTAwQ0ZZU3dWc0VKZHlhczg?oc=5",
    "fonte": "La Provincia Unica Tv",
    "data": "2026-12-19T17:51:46.000Z"
+  },
+  {
+   "titolo": "Nuovo presidio alla ex Cavarzerani, preoccupazione per la riduzione di capienza",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQek8xYmdjVS1jbHBzRnNGZWtYRU5MNjNyejJPenJrQ0xpUjZJN0RrbmdtUklLb0hta2kxaERac2ZHTzJDc2ExTkRzU3M1bTdHVGIwdllSc3ljcGdJQkREdlNsRF9ta3ZNY1l5bXhpYXZaSTRwU1F4dVZMVDVTN3V3QVl3cTJnTTZteDZuazZ5bHMyV21mTmc1eGtOWnFkT1FUNmp4UUl0WXlibEpNVEd2U3pxX3NfTTBDbHJkdWxyQTJEMnFMb1duTVg0WnpBaXkxTkpQT1hucVlodDdCTmF2THkwb3lUVEthVnBHcUtQWmNtMmpJTTN2OWhWaFjSAYICQVVfeXFMTnNKTU1vMFJKd2w2S0RrTjcwaG9tZlJKT0NHZ055Mkd1SzQ1UVV4TG1SQXFQMTlJSXpjMVJ3VWdLRTZpa0VmUlAyOThodjdfOUtmM0VBNzgzdHZDU2RwZVg0Y1VDbDBoQmRZV1kwbndiUXYteVMyc2NtZWhVSUtONUJSMjB0R1U0V0VrUFZsLWY1eFBhRkRNRHhJU3ZES0ZZTlR1Z2xlYkpJMVRNeWtmRVVpa0thMW5teURWSGh0U1hIMUVVMXl3YzlnSnJPcXRIdnN1anJwUlZXQXJ6b1ExTHhCOHhoZHdlN2xoallTRV9MaWhmWjNvY3dMOFVIVl9kcE1R?oc=5",
+   "fonte": "RaiNews",
+   "data": "2026-12-19T17:10:00.000Z"
   },
   {
    "titolo": "Presidio per la Pace domenica in piazza Saffi",
@@ -1670,18 +1682,6 @@
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNX3J6SUdFOTR2cEhkc3lYLTl6TkxKemtPdlJ2Z0dYMXpvTUZWZEpBMWZ6cGNFUk9zN3Q3ZC0yaENucERSTzNNd1VmUlQ3UFFSV1dmazFJUm43bzZQQTFqRW1iVThEaTliVkZ0d2U1aTNkOFRldmpOV3NWS243ZjBHMjBNa1pBekM5RkxkV3JibWh5REV4WnJuRkRTUWJBaHB6VlhUMkpMbnBWQk1ueEg2SUx2ZFh4QTh2eXl0dHhDdW1KeHBOdm9BNzNKMTUzYm5uYWNLU1ZTbGFDX1VnTTdUNzBvbklpeGpZ?oc=5",
    "fonte": "Agenzia Dire",
    "data": "2026-12-18T15:16:57.000Z"
-  },
-  {
-   "titolo": "Domani Presidio di denuncia e solidarietà davanti all'ex Caserma \"Cavarzerani\" di Udine promosso dalla Rete Dasi",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPREpQS2otRnNCSzV2YTljU201eGZpQ1M4SHluR09Pa3JVVWdVRmI0TEJ0Q2N3d0JLdktIUTZIendTUGxuNVp5WTg5UWRlbkU3a2JrX1dSYllTbU10SGFZbExfenFHazhUVHlJU0VoSXRvTzRQa1ZGQkpFWHVNSjB0c1VKbk1nZnVzcVNDUWtiQ1E1Z1E4Rm5BdFVYaEo3Rk9lY0xSODUwdDhTUDVCZkZlSlFjOHBhQWtzdnZzR1VwMkJ2TzNWeC1RcEFlUnpGNmFaS2FlWVhxY2lYd0hJbXJUZFNRcVdVZ3psNDJYMw?oc=5",
-   "fonte": "Friuli Sera",
-   "data": "2026-12-18T15:14:19.000Z"
-  },
-  {
-   "titolo": "VERTENZA GAMBRO VANTIVE, LA PREOCCUPAZIONE DEI SINDACATI TERRITORIALI: “MANCANO ANCORA CERTEZZE SU INVESTIMENTI E OCCUPAZIONE”",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSlJvd1FRVHRTOEZZQkpPcmdxZ1N1Sjc2d29vWHhUOFl6QlEzWGxGSmZGTHNoNWtMZzlqMkp3aEpRTmdnT20yUWU1ZWE5VXpiWlRkeUY5X0F3U0E2azRnVWc0dzJwNlp6VVB5Q2FnckZfeUljcnpkXzlOZXZRX3VfLVRETF9zSzhWRElTOEZBVk50dXR5UG1LSGZGZFBzVXNEcTJjdE9zaGtKNjFEQUlpdy1fbkJyZnExMTRWVDlpYVVBLVFGNDR5Z0l5WU9xd0JyZGdGNERveUtzRlMzMGhqUHJuQQ?oc=5",
-   "fonte": "CGIL Modena",
-   "data": "2026-12-18T15:00:31.000Z"
   }
  ],
  "eventi": [
@@ -1782,24 +1782,6 @@
    "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1746562/-/serpiolle-fi-cena-solidale-per-il-progetto-fili-di-pace-in-palestina"
   },
   {
-   "id": "gn-VFI2YUdjP29jPTU",
-   "fonte": "Giornali · Tecnica della Scuola",
-   "titolo": "Tar del Piemonte riammette in classe tre studenti sospesi dal Consiglio d'Istituto. Avevano partecipato all'occupazione della scuola",
-   "tipo": "Dai giornali",
-   "inizio": "2026-12-07",
-   "dataIncerta": true,
-   "pubblicato": "2026-12-07T16:01:01.000Z",
-   "luogo": "Piemonte, Italia",
-   "citta": "",
-   "regione": "Piemonte",
-   "coord": [
-    45.06074,
-    7.92355
-   ],
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMlhleE16LW95X1I5M1RjanBRS0t5UzlJRm1ObEtFZkI2WDRKOXNTMlpnczV1VWR2TUsxckd5azZMYVVud2NzOFYzV1hTVW5MazBsS21LY2hwSGVfR1dYT00zcF9udWFIdzB1RmVKaWMxZjdKOXRXWTNqZ0txcGxSVTZuOWh1dDJvZFZISmx4dzIxTFdQNF9rZEp0b19oUGtYdEFCbEFHd001VXBDem0wSjlnZHNNRk1VOXZ3UU5KNEJIS1l5M1luX3IxSWRVZTZRTHR5akFsejRpYWJEU0RKWmplZFdZUldaY1NFbHNOWlJfOTR6aGc?oc=5",
-   "altriArticoli": 3
-  },
-  {
    "id": "gn-UXkxUUxVYz9vYz01",
    "fonte": "Giornali · Il Foglio",
    "titolo": "I No Tav tornano in piazza in Val di Susa. Sequestrati 110 razzi alla vigilia del corteo",
@@ -1850,7 +1832,7 @@
     16.33306
    ],
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPd0Y0OHR4b3lYcmRCTnFjaDVXTEV0ZVZhbl9NS3NYU0VQZDlxSnRTN0poeFRUZTlwREJ4amRpX2E2RVdZdmxYV250UWotYnlMSTIwWGw2bmc1OXk3aGV6RTJmMkZfZGw0UURJb3NkVkZrMGs4MmVid01WOXdRb2c0SjVoVHZmTTZrMkFkY2I3eVpucTFRc2ttdWlIeHo0akRWZGpUWEJzY2NOdzN6cjlVOFduMVhVSmJUNHpnY2hPWmYyaGhxR1dFVGJINy1Wa2dDUEJEUkptZ2MwZ2NMaUJTYWJjd3BqVDdhdUdFb1FR0gHzAUFVX3lxTFBhaFUzX2hhQmxmMlZrSVFGOFJtWmpYYVJ4RVhsSndnRHpSSzZMT3F6VjFXMWVIcEtHbDlkOWFyWnlmMl9JWnZFdkhRRnZLaDlWREZjMU1ZZVFtY1hvRnJYY1NwVjFoR3lhaDNFaGdFbVgwYUZBSUtVekEtdm1rRTNqb19XLUtzeW1WT0JHZXo5MDNIcUNWNzJzNUlqZlpMNDFSMWtRWXpqU3dIbFp4NjhUNnp5Zi02SlpvNVRTNTM4WVR2UmJIaXFPRjVSblJGajY2YUc3QVVMby1IS0pMZjg1Zy1ZYWdKME4xUlpWdGl4S0NvZw?oc=5",
-   "altriArticoli": 9
+   "altriArticoli": 10
   },
   {
    "id": "pl-13596",
@@ -2062,7 +2044,7 @@
     12.48293
    ],
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc3BRcUtiMm5yZ2h1S0hQZ3hWcjlwSi1RSUVkU2x6Vmg2bXUzLWphYXZUMktYZDQxazBSNkpIWE5WaF9VU0JpVVhnSDFaYUZpdWdDZVktbkVoQmlFWGFCdEtEMGkzblZFSm5XMUd0VXpTRVZlbGtVTnRoZncyOUJQYkpSUGxhRTA1czhzQXVSWEo2cDA3WVRUcUxPMms?oc=5",
-   "altriArticoli": 32
+   "altriArticoli": 31
   },
   {
    "id": "gn-amhyV2cb2M9NQ",
@@ -2375,7 +2357,7 @@
     10.42587
    ],
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOai1vZ2tEMWFIU0FSMENSb0o4eXVZTG5mNFV0U0V0bDdKQkFYa1R3Q3lURzVUdkZHb3pMOFd0c0tzZ3JkSThaY19nX0x3LW43NEhZVS15T0NBa2ExWUw4MkVzMmtnMksxU3RmQy1IUHVjcVJOVXl2bjB2UjVHeHRsMkV4NUg0d3BpMlpqZmplbUYxcVNlcThDOE5kUkhoT3N0eE13QlVUTHlQU0ZNU2d3NnNIQ25CQmliUXpWaHBMWklwSWg1a2FrZzZkLWdrMGwwZ0FtblFhcmpPdWF0QlNHTDA0d25FQThmakNtUDZRd9IB9AFBVV95cUxPMFdMXzUwejRidHRSdUVfajltNVY0SmFxaVdUUFo1S1haNm1sYkhoWXVLZHJnTnZEOVRQNm9MQklKamhLRDM4WUR6Q0JyaFVoMjBBNWlTVDVrVzNYZFZiMHVtUmwwdFRwLVNCbEZPM0hkX01KTlZtTWhreWtQWlpJbkJTNzRaWGs3UkdUd2NxUmtLQzJNYkFtN1h3ZHU5eE1wQzYtTmw1QWZFbzhVeUN6LWxFcFlueE1tdHZnYTB0c05ZTjdHcUNIaG1ZM2l2VmlONVNQLW9pTlRidDhtOTRWdXp5Ty1mbnloMUdzSUFkenpzeFBU?oc=5",
-   "altriArticoli": 4
+   "altriArticoli": 3
   },
   {
    "id": "aip-1748513",
@@ -2409,7 +2391,7 @@
   },
   {
    "id": "gn-ek5qWXcb2M9NQ",
-   "fonte": "Giornali · Cisl Scuola",
+   "fonte": "Giornali · CISL Scuola",
    "titolo": "I temi della scuola alla manifestazione della CISL del 12 dicembre all'Auditorium Conciliazione di Roma",
    "tipo": "Dai giornali",
    "inizio": "2026-12-12",
@@ -2559,7 +2541,7 @@
     8.93386
    ],
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZVMtVlZUZ2xGYVNfQUN2NEF3VTQyMHdHMTFjY2hyazBtaUJZQW9KcU9GdEx5LUl2LTBISGR1Z3ZEYXo5STdfYzY1XzRNUUZkcV9zUlFKVkd1WHhWcXRJd2xEeW5hY1dIYjlXZGFRRHRUM3NmU0k4R2dzWEtlRnpoWVBaY29jTG9HM0ZXWUk4WDcwanF2cWRZdnFEbHRpZVc3TUlyRUkwSUtXM2tCS29XOUViNE9PbHp5LWZmSVBaYVlfcVBhQnBRalNWS1dlT3dxd1l0emo1aHJLa0ZkY0poblROMzg5VGl0UzVxOEtPN3NNcTdRSUHSAfsBQVVfeXFMTUViTHk2Y2ZWMW1WWU4xVi1oM3hUbnk3VGw3c0UxSEEtSnJINjFMV2hVcUpBQUZNLWYyUzBBT1JPTFFvOExsWHd0M1VYV1B5dC04MVkwRHJsVmkxRGtBTEhubllMenF4UzNndHlrMnVVLWtQNDdOYWx6Zjcxc2dIWmFoanFqVzlrLVB3RUJORnBCN25SLVNPdUhsUzRxelRVY0NQdUwweVNaODRxUGkyeGN6U1FTaUxIWUpRTll0a2dWRGhsYzlnN0tNMnd4OU1obHJiV09kZTkwb0ZFenpRYjB1enRKNkxkazh6R1dXSHdMVHVaUDN3OFQ3dk0?oc=5",
-   "altriArticoli": 3
+   "altriArticoli": 2
   },
   {
    "id": "gn-V05IV1Eb2M9NQ",
@@ -2577,6 +2559,24 @@
     16.28687
    ],
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbE90azRUa2FHODdkWDVYc3FQeGN4a1BOanR2UlhRWWlXVzFQSXVBWndRcG0xSXFGRUpsb0VlR2lqckZWZ0VFLTZGSmNkV3h5T2hicm9nS0I3TlRia0tsZVl4SlByR3RfNVpDeXlBVXRQVzR2X2RHY19UNEhIMklVNHRlR0JoWU9qaVNCd2prMHZtSlNQbUtGNHVQeEFiN1NaaHJ4QXBRcUdCUW1xOWplcGF1dU03M2FucXlmQVhQaFRlaDVkZEhsQUVPR1hLRDRuSExZVWhvc1RZWWVLSlIyU3FPOUtjNFE1SHfSAegBQVVfeXFMUEdKNE03bFVNeU9XZTZNSHI0SFpQdG9qMXEyaFpWVmxQM3hocFhPUEN2TjlybXpVVkljTUJGcXJDbGVrRzYyMHpqMkJDWklTZG51M2h2QTlOODd3enpLc2RiVHpadERiSjc0dFdwMnR6WWpQc1Z5NWVSWTVMQU1iQmMweDZyNWRfU0NXQ1h3TW5hbW11Q0piejY4U1M3OFFacnJFRFhiUi1mczRTQmxBZk4tNWU5Rko1NXYzMDMxdWhyUlN6R1Y2NlBSQnZzVDJGTDFWaVVNVkEwamhVZU9icGp6X1kxZWNHWQ?oc=5"
+  },
+  {
+   "id": "gn-RVpKV1dFP29jPTU",
+   "fonte": "Giornali · La Fedeltà",
+   "titolo": "Gruppo Chiola, 50 anni di storia in Piemonte: crescono occupazione, formazione ed energia rinnovabile",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-13",
+   "dataIncerta": true,
+   "pubblicato": "2026-12-13T11:30:00.000Z",
+   "luogo": "Piemonte, Italia",
+   "citta": "",
+   "regione": "Piemonte",
+   "coord": [
+    45.06074,
+    7.92355
+   ],
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT0JSRXdsd2JXRXVta2VybXpkVFM0eE1taGZ0aWtlQWpPbm13SHlvTHlhTFBzSzNyc3Zxa0dEMm9nMkhMZ2hhMHR5RFdidThhX0tIZmVLLWNrdkxVQkZTb1BKaXNOS2hLdGs4MzFtek1pb29ObFR4aTlFU3prWlRYeFh5aUhXYzFrcXJKRWdPdnhrbmpNYXNvZ3g1V2J1TEFuSmxpb2R4TVJGczBjZ21HWFJHQzRDb2tDbUNNNTNUUENMY0w4VGZIVTJPWXZJbEVWd2ZwY1lJZ1VTNk5iOUlROEZJWWE?oc=5",
+   "altriArticoli": 2
   },
   {
    "id": "gn-WnNZa0Ub2M9NQ",
@@ -2738,7 +2738,7 @@
     11.25564
    ],
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMGMtLW51cFY2MGFDTmxycmltUEFSdXVxYkVpTFpPNUlQTVlfNDdTMGV0SDAtV29mUWpCdjRKMXJTb0ROME9ZUy1saDEtbkMxY2VkMWtwQWtpQm5OUW81a04xSFdMY19NZk5EWGVYRDYtSHVvQk4xUU1iMVlPeFh1UFhfMm9oMnU5QU5QNFVyUy1uU3RvVEt1aXQ4clpXb19SNEQzVUxrTG5zcldZa3p4YlJHVko1c0x1RTNseXNuWVA4SEVsTy1FZ1JOdUdhN3Ji?oc=5",
-   "altriArticoli": 7
+   "altriArticoli": 6
   },
   {
    "id": "gn-NXhhakk0P29jPTU",
@@ -2781,7 +2781,7 @@
    "tipo": "Dai giornali",
    "inizio": "2026-12-15",
    "dataIncerta": true,
-   "pubblicato": "2026-12-15T10:33:23.000Z",
+   "pubblicato": "2026-12-15T10:33:15.000Z",
    "luogo": "Umbria, Italia",
    "citta": "",
    "regione": "Umbria",
@@ -2837,6 +2837,23 @@
    ],
    "link": "https://www.peacelink.it/calendario/event.php?id=13630",
    "online": false
+  },
+  {
+   "id": "gn-WTFOWFpVOD9vYz01",
+   "fonte": "Giornali · L'Adige",
+   "titolo": "Omofobia, presidio a Trento dopo l'aggressione ai due ragazzi: in piazza anche una delle vittime",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-16",
+   "dataIncerta": true,
+   "pubblicato": "2026-12-16T19:04:02.000Z",
+   "luogo": "Trento",
+   "citta": "Trento",
+   "regione": "Trentino-Alto Adige",
+   "coord": [
+    46.10295,
+    11.12974
+   ],
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWDI1T3NyTHFKUW9vUF9weEVpNmxhZXdta3p0NXc3cmRjMUpHeF95cERxVUdEamllVE83RGhDRlU0ckgxZnVISnRzWjFSVGszRmtRdGhFal93SWtiY2pGZ2lHdEdFeEZDZXVrMGEyaDhCSW1ieVJ1VUk0VDc4Tm0tblR2cFZXakF1aXpuMUZHcHJzblZuRm0wZTAxdnF5N2tlRm5tVnpZSVJhNnU3OTRlNmEzMDBqMlRJbG50NUVzMkJHazJ0Qkt5Y1NXZU8?oc=5"
   },
   {
    "id": "gn-SnlYM0ZpP29jPTU",
@@ -3104,23 +3121,6 @@
    ],
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUFRuQXdmVkpaNWEwV19mQ2dSTTh4WkxUeUhIeTZlMVJTczRteWpVMzJITnZNNUVHbGMyaW1pbWFMUnN0bE1taDBZSWZGZkFRbGxuUHBydm9UT2h4TnpoX0x6M0otS0p4RlJSUzd1UXN1dFpsSUJ4VzdhdjVtYVc0NjFzWmo2dWYtVTk1YjU1MTlRYXhTenBzblhrNU1lSVZqd3g2dHp6U24tbmpmNjgzM3dyQ0t1VTdycUxiSQ?oc=5",
    "altriArticoli": 1
-  },
-  {
-   "id": "gn-SEp1UVEb2M9NQ",
-   "fonte": "Giornali · CGIL Modena",
-   "titolo": "VERTENZA GAMBRO VANTIVE, LA PREOCCUPAZIONE DEI SINDACATI TERRITORIALI: “MANCANO ANCORA CERTEZZE SU INVESTIMENTI E OCCUPAZIONE”",
-   "tipo": "Dai giornali",
-   "inizio": "2026-12-18",
-   "dataIncerta": true,
-   "pubblicato": "2026-12-18T15:00:31.000Z",
-   "luogo": "Modena",
-   "citta": "Modena",
-   "regione": "Emilia-Romagna",
-   "coord": [
-    44.53847,
-    10.93596
-   ],
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSlJvd1FRVHRTOEZZQkpPcmdxZ1N1Sjc2d29vWHhUOFl6QlEzWGxGSmZGTHNoNWtMZzlqMkp3aEpRTmdnT20yUWU1ZWE5VXpiWlRkeUY5X0F3U0E2azRnVWc0dzJwNlp6VVB5Q2FnckZfeUljcnpkXzlOZXZRX3VfLVRETF9zSzhWRElTOEZBVk50dXR5UG1LSGZGZFBzVXNEcTJjdE9zaGtKNjFEQUlpdy1fbkJyZnExMTRWVDlpYVVBLVFGNDR5Z0l5WU9xd0JyZGdGNERveUtzRlMzMGhqUHJuQQ?oc=5"
   },
   {
    "id": "gn-WFJDUkcwND9vYz01",
