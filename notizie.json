@@ -1,6 +1,18 @@
 {
- "aggiornato": "2026-12-23T22:57:42.975Z",
+ "aggiornato": "2026-12-24T03:16:29.387Z",
  "notizie": [
+  {
+   "titolo": "Partorire tra raid e sfollamenti: a Gaza nascere è il primo atto di sopravvivenza",
+   "link": "https://ilmanifesto.it/partorire-tra-raid-e-sfollamenti-a-gaza-nascere-e-il-primo-atto-di-sopravvivenza",
+   "fonte": "il manifesto",
+   "data": "2026-12-23T23:01:39.000Z"
+  },
+  {
+   "titolo": "All’Ue bastano le promesse: nuovi fondi a Israele",
+   "link": "https://ilmanifesto.it/alle-ue-bastano-le-promesse-nuovi-fondi-a-israele",
+   "fonte": "il manifesto",
+   "data": "2026-12-23T23:00:29.000Z"
+  },
   {
    "titolo": "Tajani lancia fase 2 di Food for Gaza, 'andrò nella Striscia per consegnare aiuti'",
    "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/23/tajani-lancia-fase-2-di-food-for-gaza-andro-nella-striscia-per_8101d258-de2e-476c-99c4-6f82b26b0911.html",
@@ -1188,18 +1200,6 @@
    "link": "https://ilmanifesto.it/la-raccolta-delle-olive-strumento-di-pulizia-etnica",
    "fonte": "il manifesto",
    "data": "2026-11-10T23:02:20.000Z"
-  },
-  {
-   "titolo": "La svolta di Londra è durata due mesi: appalti a società coinvolte nella colonizzazione di Israele",
-   "link": "https://ilmanifesto.it/la-svolta-di-londra-e-durata-due-mesi-appalti-a-societa-coinvolte-nella-colonizzazione-di-israele",
-   "fonte": "il manifesto",
-   "data": "2026-11-10T23:01:26.000Z"
-  },
-  {
-   "titolo": "Il parroco di Gaza, 'con le piogge tende distrutte e aiuti insufficienti'",
-   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/10/il-parroco-di-gaza-con-le-piogge-tende-distrutte-e-aiuti-insufficienti_1727e4ed-2ced-41fe-b434-fc80fe39485b.html",
-   "fonte": "ANSA",
-   "data": "2026-11-10T14:09:35.000Z"
   }
  ],
  "mobilitazioni": [
@@ -1207,7 +1207,7 @@
    "titolo": "Rinvio manifestazione \"Christmas Village",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSEZPWGVEbEd5UHZqc1Q4bERqQUZMZ0Q1MnBkbmpnRFhqVmtUWmR5ckRHY092dlBIVHNsVC1lNmNycUJjVXF5cUhrY1Fkc1dqUDNKYTRXWHBjNVlKVmY5U1U3dUtxT0JfUjhOM2lkMktmOTItRkxaczlaRmtEQS1LRnNsR2N4SFE?oc=5",
    "fonte": "Comune di Mottola",
-   "data": "2026-12-23T19:54:22.000Z"
+   "data": "2026-12-23T22:38:35.000Z"
   },
   {
    "titolo": "Stellantis, lavoratori e interinali in piazza a Roma: il 18 dicembre il presidio, metalmeccanici davanti al Parlamento",
@@ -1292,6 +1292,12 @@
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOY2pHLXNXMG54bExaLUMtRTNZenZ0bC1JYmktWU55X0xWRDRrSENxekZVQjNiZy1kWnFHWWU2TGZfd3lIc2pzMEFZRWVucU00bzhvclpKOFFKQnpnUXRQM0RxbnhubHVtZkQydmIwY05QYjhIeVR6TnBCMWxoczBhM3NuZVBQcXI4ZlhlaE9WRHNaYmpqNGRMMWVWNGlHSTl1eTRPS0hVbFR6WF9lQThERzlVZTZzdWhOUzY0QUR0RzEtM0lOLXVGSFVqbXp5SXVySFF1NmhxamJzWURk?oc=5",
    "fonte": "Corriere di Novara",
    "data": "2026-12-23T11:45:31.000Z"
+  },
+  {
+   "titolo": "Sciopero ex Carrefour in Sardegna: 350 lavoratori in presidio, braccia incrociate anche a Quartu e San Sperate",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGFFVzlnLWVNZExjTV8yMlRjSmtIcF82THBzRTI1dnRPTXpDbjVvcGg3c1ZxMWJxQ3NYTk5sV3VNMEFHZ2c2UlJuLUpKT1ZSbGMydnRhei1BTS1La2JRVUh4NDdXMW1TSmxwMkxpUzJuamVNTEtDV2JEWjkxbnFnTmV4NU14UEZsUVZlZg?oc=5",
+   "fonte": "CagliariToday",
+   "data": "2026-12-23T10:59:09.000Z"
   },
   {
    "titolo": "Natale caldo per i supermercati: oggi sciopero e presidio Carrefour, domani tocca a Borello [FOTO]",
@@ -1676,41 +1682,17 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNnhILVk0WFZna3J5UHFVSUphZ1AtYVZmSURWOEYteWtuNTFQZFNadVkxNzYxVEVnakdzVFljZW53SFRpM1VjNE1zOFlmVHRBMTdBMWhjSkNqMjN0WWtjbWNrZmpRWW1pc01OaWtQbzVucjZ4WXdXS3pUd3pjMVAxZ0VNaDFKY01MUG5NYjh2ZFcwcGhrQmNtbWEyMUY?oc=5",
    "fonte": "Altreconomia",
    "data": "2026-12-21T12:09:28.000Z"
-  },
-  {
-   "titolo": "Israele, violenze e insulti agli arabi nelle manifestazioni chiamate da Netanyahu contro Eisenkot. Golan: \"No all'Intifada di Bibi\". A Gaza intanto si continua a morire",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZnZUTFQ1N3dNeVNMRU13VFQ0ZlhTZjczODBiYWpkN0ZtRU9heDFIb0pNNUlnb0d3T2lZWmpFR0hWdGpQRDdPN0FOc2xfZHAtRk9qRGw0Y0lDSVl3R28yb3dnSUUyQ2xTTllTMDh2eFFnT2pRbkNpcGFsUmxLblFnRWVyMFdxWlRWWFRxeHBUUTFwS09fRlctZ2hldkxyRWRlN0VhaTl3dTc2SlVWc2FEZGJxY1FYLW9QQm9aX1poY1hYTTIyNWRWaFNsOA?oc=5",
-   "fonte": "L'Espresso",
-   "data": "2026-12-21T11:46:10.000Z"
   }
  ],
  "eventi": [
   {
-   "id": "gn-QlgzVjBkdz9vYz01",
-   "fonte": "Giornali · RaiNews",
-   "titolo": "Cgil verso la manifestazione di Cosenza",
+   "id": "gn-VXhQTW1zP29jPTU",
+   "fonte": "Giornali · RomaToday",
+   "titolo": "Gite annullate e lavori socialmente utili, dopo le occupazioni a Roma scattano i provvedimenti dei presidi",
    "tipo": "Dai giornali",
-   "inizio": "2026-12-09",
+   "inizio": "2026-12-10",
    "dataIncerta": true,
-   "pubblicato": "2026-12-09T13:56:00.000Z",
-   "luogo": "Cosenza",
-   "citta": "Cosenza",
-   "regione": "Calabria",
-   "coord": [
-    39.59669,
-    16.33306
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYnBHTmtnZHJKVkxKYWZnWmZVeUp4ZEd1N3hVcmhoVVlDVkhyTDdkZEVxQ1I5cXFVX1BmSzRLMG55NFdDX1Y2SnAyRk81OGZzM3ZkUHlWdm9CZXVIWDJCZVBEdzNRZmJsM3FURk03c0Nzdmt3SzF6M0hPSktEMUFob3pDamhEVUlTX1BDMXlvWGtKRWNRUTdnNjBwalB5cWtNV1p2RWh0cVp5eVR2TEUzcmEzWWk0TG03SjlFN080R2FOd0FZdjFOYTl30gHPAUFVX3lxTE85dUxlbVpMRnExNWRFX0M5RC1NWWpoSlpxWFlUUDdmVzAzeHJiUUU1ekRDOERaZkdyZmFuclJTbzFEcmtHRGgxMzFxWmdNQzNNaDhVQ01Qc3RJemJicEVVNjdWTnFyN0ktRG5OMlA2WGFaVWsxYndCNTZBbnJhZE1EYkdaRi1tOG9XMnFkdk9kcEdPaG5kODV4Vkt2ZVhVQTNzc3FIRTZMLWhwNENZSmFqMDVhUlhJUmc2UG9yY2E1cWFvVEtXNEdYRjlBX3V0dw?oc=5",
-   "altriArticoli": 9
-  },
-  {
-   "id": "gn-RXA2TjFCQj9vYz01",
-   "fonte": "Giornali · Autonomie Locali Italiane",
-   "titolo": "La Terra chiamò, ventimila in piazza a Roma. Gualtieri nella manifestazione: «Le città possono fare tanto",
-   "tipo": "Dai giornali",
-   "inizio": "2026-12-09",
-   "dataIncerta": true,
-   "pubblicato": "2026-12-09T11:55:47.000Z",
+   "pubblicato": "2026-12-10T08:00:00.000Z",
    "luogo": "Roma",
    "citta": "Roma",
    "regione": "Lazio",
@@ -1718,122 +1700,8 @@
     41.89332,
     12.48293
    ],
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVU5uTF9uQi1adE03UXM4cGpLOU5tbGd2ZldQdUFUR0s0Rml4UnQ1QjBkMVpURDBWanVBZ2lYemhTSzExVzl5NUk0VUhmUEdoV29wRlZaVnNTV1l6VW1icFhsVjN3Z0I0anRKcnpPX0dmYXVEd2FRRXVTaWRGblJTVnNmWGljbGtjM1FyS2lFa2V2X3A2STV1SmVuUzBibWh5d3BlUy1OeFpCbDl1Nm1KMzZqSHpZQTNRZThEX0N4Y1hyUTM3Q2pjTHQ0WWNoNEp6N1BB?oc=5",
-   "altriArticoli": 34
-  },
-  {
-   "id": "gn-b3dkV04xP29jPTU",
-   "fonte": "Giornali · La Provincia di Cremona",
-   "titolo": "Cerchi occupazione? Ecco le opportunità della settimana",
-   "tipo": "Dai giornali",
-   "inizio": "2026-12-09",
-   "dataIncerta": true,
-   "pubblicato": "2026-12-09T08:00:00.000Z",
-   "luogo": "Cremona",
-   "citta": "Cremona",
-   "regione": "Lombardia",
-   "coord": [
-    45.22086,
-    10.03704
-   ],
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWGdpREpWYlVNSmRUcGttVURFUkRCSU1pUzRfRmdNcTZVNVlBWFlVa3J2VTZXSzNrNzUtM29tS01LbkNYWFMtWnZ4dFRRRUlwa3NPYUZhdUhqTzFYYWlCLVdSWFphVHNCUXdwQ0hQZ191NjhGcVdwY3F5LTFmTVZPS09YSG5Lc0dUQVBwMmFETzdWSlNFeDJydzdBM3YyaElETk5XMWtWa2owdWN1?oc=5",
-   "altriArticoli": 2
-  },
-  {
-   "id": "gn-Ykc5NFYwRT9vYz01",
-   "fonte": "Giornali · Fim Cisl",
-   "titolo": "MARELLI: annunciati 249 esuberi per riorganizzazione aziendale chiusura dello stabilimento di Venaria. Stellantis reinternalizza siti sospensioni. Servono garanzie su occupazione e investimenti",
-   "tipo": "Dai giornali",
-   "inizio": "2026-12-09",
-   "dataIncerta": true,
-   "pubblicato": "2026-12-09T08:00:00.000Z",
-   "luogo": "Venaria",
-   "citta": "Venaria",
-   "regione": "Piemonte",
-   "coord": [
-    45.13481,
-    7.62687
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPZ1BGYUt4SV8wRHdFT2pZT09BTjQtZVd5Nl83eEJERC10SmlHTWFwYXV5cmdXQ0pQaDYwVVF6QW5DTVRHMV9CMEtsWTY4TTJrR3dpRTdTY3lWSjV3ZEo4Sm9ibUpKN1FDOURjSGVhd1ByaWxpbTlfTmdmRXBHaTczSG5NOTBXaE1tYVhLRnVMajJ5ODBkZV92eENtTWszejRZdjU4czVuTDlQdURPdXdPSTJ4RW8wb2tkRHZpMjZKRXJ1clNNRmZUa0ZMRFYyVGNPQnVGdG5HeHN3NDR2N2gtMDJITDdjeDlOTFplTXNHXzdfalpMV3V4akZNUlNlcXpBVUVPa292UHZleElGRnFoTVUzQzJtMEJLRHp5Q1cwRElhMFdzY2VWZi1MZkU4LWpKd2FPNFZDVWNZQ0hGYktZYTd2UzBZbG94V0E?oc=5"
-  },
-  {
-   "id": "pl-13472",
-   "fonte": "PeaceLink",
-   "titolo": "Cosmovisioni e pratiche indigene in Brasile. La r-esistenza dei popoli nei loro territori",
-   "tipo": "evento",
-   "inizio": "2026-12-09T08:30",
-   "luogo": "Verona, via San Francesco, 22, VR",
-   "citta": "VR",
-   "regione": "Veneto",
-   "coord": [
-    45.4365,
-    11.00322
-   ],
-   "link": "https://www.peacelink.it/calendario/event.php?id=13472",
-   "online": false
-  },
-  {
-   "id": "pl-13599",
-   "fonte": "PeaceLink",
-   "titolo": "Disarmare il futuro",
-   "tipo": "incontro",
-   "inizio": "2026-12-09T18:00",
-   "luogo": "Genova, via Balleydier 60, GE",
-   "citta": "GE",
-   "regione": "Liguria",
-   "coord": [
-    44.40884,
-    8.90292
-   ],
-   "link": "https://www.peacelink.it/calendario/event.php?id=13599",
-   "online": false
-  },
-  {
-   "id": "pl-13553",
-   "fonte": "PeaceLink",
-   "titolo": "\"Un momento di verità: La fede in tempo di genocidio\" di Kairos Palestina",
-   "tipo": "presentazione",
-   "inizio": "2026-12-09T18:00",
-   "luogo": "Molfetta, Pontificio Seminario Regionale Pugliese \"Pio XI\", BA",
-   "citta": "BA",
-   "regione": "Puglia",
-   "coord": [
-    41.19846,
-    16.60585
-   ],
-   "link": "https://www.peacelink.it/calendario/event.php?id=13553",
-   "online": false
-  },
-  {
-   "id": "pl-13610",
-   "fonte": "PeaceLink",
-   "titolo": "Disarmare il Futuro: Economia, Tecnologia e Movimenti per un Mondo di Pace",
-   "tipo": "incontro",
-   "inizio": "2026-12-09T18:00",
-   "luogo": "Genova, Via Balleyder, 60, GE",
-   "citta": "GE",
-   "regione": "Liguria",
-   "coord": [
-    44.40883,
-    8.90292
-   ],
-   "link": "https://www.peacelink.it/calendario/event.php?id=13610",
-   "online": false
-  },
-  {
-   "id": "aip-1748515",
-   "fonte": "Amicizia Italo-Palestinese",
-   "titolo": "Firenze: presentazione del libro \"Gaza City\" di Ruwaida Amer",
-   "tipo": "",
-   "inizio": "2026-12-09T18:00",
-   "luogo": "Firenze",
-   "citta": "Firenze",
-   "regione": "Toscana",
-   "coord": [
-    43.7698,
-    11.25564
-   ],
-   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1748515/-/firenze-presentazione-del-libro-gaza-city-di-ruwaida-amer"
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc3BRcUtiMm5yZ2h1S0hQZ3hWcjlwSi1RSUVkU2x6Vmg2bXUzLWphYXZUMktYZDQxazBSNkpIWE5WaF9VU0JpVVhnSDFaYUZpdWdDZVktbkVoQmlFWGFCdEtEMGkzblZFSm5XMUd0VXpTRVZlbGtVTnRoZncyOUJQYkpSUGxhRTA1czhzQXVSWEo2cDA3WVRUcUxPMms?oc=5",
+   "altriArticoli": 32
   },
   {
    "id": "gn-amhyV2cb2M9NQ",
@@ -1852,6 +1720,24 @@
    ],
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdUhGQUlvVUMwdjk0N1NwWUV2SEZPcUMtb2V0WDBuX0hCLTlRUFNuRm05d1dfZU40SHhyZWNYLVpaZjJIMmNnR2R6MkNvTm1JNWVnUWFocjZIbDhubVVuclk4cl9LcUgxdlF5eHVESEJQUDh2NmNRdmcyREd5eEgzUldfR0JhZ21kak5fNzhGNlhxdE9hR1gtTGZnZ0FxWEFTUXQ3T19KN25NVGhBaXdXV1JMdlB2a25hRGNwUmpJazI2U3FwMGZnRUl3RF9rQU80cHVZTmFQOGY1OFlfSGZFR1hpQTBMQ0NmMHhn0gHwAUFVX3lxTE9nVEt6eXF4WjFvUnF6ZHlnNWdtMWpTM2dwWWwwV25OUGh1eUFEeEpKZjZMZDRFWGpXMjlFOTBBdl94SXhIaVV1TExnOGRZVTVxaGpOR2NWVzhHekQ0TGVlSlFRWWhBVTNtNTdMYjhHZGlWYlhQbUU5SjBlMkNHM05CcE8wSkVsX2UyMW9nQjgtbEEtNzlsQkQtTEpyLXFHVWdqejNTQUZwT1hwb0dFdF9oQW85ZVl1OE11YmcwQUNNYmNyekpvTG05M2JETGpsWjhBNVcyazFnd3FDbFpIcnRBY2VCVjFpbEtoX1NLTjhrWg?oc=5",
    "altriArticoli": 49
+  },
+  {
+   "id": "gn-bVJYYVdrP29jPTU",
+   "fonte": "Giornali · CGIL",
+   "titolo": "Mezzogiorno, Cgil in piazza a Cosenza: salari inferiori del 31% e occupazione ferma al 51,1%",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-10",
+   "dataIncerta": true,
+   "pubblicato": "2026-12-10T08:00:00.000Z",
+   "luogo": "Cosenza",
+   "citta": "Cosenza",
+   "regione": "Calabria",
+   "coord": [
+    39.59669,
+    16.33306
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZDdYcmd6Ri16YVVTWUpSb1k3cXVydmpnMndiUmxydVFvUFF1UDlwY1VPLUl6UTNQR080b0pHMkhQLWQ4N3htRWF2MjczME83c1JtWjZYVm5IQ1hGSFNIejRBZUNnaDZoSmR2Nm1KS0YwZDZnNnl5R2FRR2dQbFNtYnpqak85MmtrVWxmZE9EdlpGelB2ZFdkSHctV0RUX2lBRWxEU05qQzJWRGg1SUs5V3pfaVpDUjFaalphUHF3QzdFQjY0UXRoYk5fejh3dldkR21WVHc5bVJBTTd0djZFUGhCb0RVam9rVTFCaEVVVXRFS3ZlWjlPX0R0YVRCZzBDMjhwWmRXaWk?oc=5",
+   "altriArticoli": 8
   },
   {
    "id": "gn-YTJoNVdqVT9vYz01",
@@ -2198,13 +2084,13 @@
    "altriArticoli": 10
   },
   {
-   "id": "gn-MFRGRllRUT9vYz01",
-   "fonte": "Giornali · Torino Cronaca",
-   "titolo": "Ivrea, manifestazione in città: sei linee GTT deviate sabato pomeriggio, ecco gli orari",
+   "id": "gn-bTFGT1Rkej9vYz01",
+   "fonte": "Giornali · La Sentinella del Canavese",
+   "titolo": "Ivrea, sabato un nuovo corteo per carovita e salari, lettera aperta e mano tesa ai commercianti",
    "tipo": "Dai giornali",
    "inizio": "2026-12-12",
    "dataIncerta": false,
-   "pubblicato": "2026-12-11T18:06:56.000Z",
+   "pubblicato": "2026-12-12T08:00:00.000Z",
    "luogo": "Ivrea",
    "citta": "Ivrea",
    "regione": "Piemonte",
@@ -2212,7 +2098,8 @@
     45.4518,
     7.89325
    ],
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMmlWYVMycHA4TE5ZZXJjS3kxQTF6RjQ0MzJTaXZ3RWtLajJEaS1ROTFqWmZYWGc2dHFLQWFZVnhQTTVkOHdrXzZaUnNRZFFBV1k2Z1FPMllOVkh4X0V0b0hBNXR3S1pGbnA4MG9uYkpOdll4WFNWZEdLUGRkcTdxbVpZQ09Tb3J5NjUyTVNrWlZBZ1J3ZHRyLVdSdlN4QW5UYmczUjktdVdRcjNVNkI4bTRra0hKRGQtMVJyNFMyYzFjRWw1Z2Juc1BvNDR1NE5tdEZ0TFFYQQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVzlFcUUzT2tkbUk1T2ptQU5ZOWdjOUhFRXYyLWtYSHF2ZzRhdHEyeEMtaDZfMGNJMm9XWm9QM0c4WFBTU2RnVS03a3VzNmJoNUNsT3Y2WW1saUd3M3J3aHZWa09RUE5wZ0MtNmM2RDFjbG8yWENWRGNxTzBVSGhNYVBvM2lrb3NfQWpWeWotUDg1SVExSm1ST2IxTHR3eWpLYWxaZjBJdFNyUk93UnBEVURvMU9kZl9WcTZVN1BCalN1V1dDLUtEQmNBUjgyYm1FOTdz?oc=5",
+   "altriArticoli": 1
   },
   {
    "id": "gn-VmIwZGxadz9vYz01",
@@ -2230,7 +2117,7 @@
     16.33306
    ],
    "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOVGRTRnR2enAwajZUMWZZWHQ0cTdlUk1malJUUkp6RHFIUnMwS0JYX2daa29VbzJpei02SDUzV1BTcjdTQ0RGRkJqQnRONThiTklfd244eFN3UGJudXNGUUVFM3ZscmpEcjZrc0pYYjFpVWx5MklBV2tRcUh1R3NzQTdPOFhyUk0yeDRaRHg0RmN2T25DWFBPVU1FYnRVcWxEUTBPMkpXN3JybmNvWEh0cmFpd19qTXBOVUNZbkREa3R0d0lhOEk3OUtyV3RnWmt1TktGbFpHVHRNX0xwbHpBaU9mNnhDZURLSzJoTTZvSWM1Um0zRDFDcUtLeTZEckpHOXhENjAzYlpBQ2RLeFBPbENiZ05XancyWTB3Vk1yalZ0MTc3dGNYMdIBrgJBVV95cUxNT2F4ZVFkRlBsbE9mOWk5bWlYUjZPSmtQVnllS1pLU1lNMlNtLV9oWGJRT2p1cVZpbF9Qbk9IX0hzTElIdXBFNzduNDBmUjhOZDBVQl9sWU5VRV9PSUJlOGpNWXRsbjJrUDNLTUp4emNFQ29IekxqRU85elNnbDdDRERpUGUxQVJtQTY0YVBuT3MxOWlqRmVrcnd5bHN2X0h6MTQ2NkdWdWE2djkxYjFJVnhZRzVqRmVOVDluUDN6ck94aTZOd3l0NzNUZi1Ia2JYZ2FuZGRsSXBjd3Fod2F3WTgwS0hxRkU1bzQxVWlUb0xDTXRTZ3I0TFZQTG9wcUhGZjJiY2dVbHczNVZRRFFyekRGX2RlaFNieDg3dWRjU0tUc3JYY0tKN2hVb0dlZw?oc=5",
-   "altriArticoli": 4
+   "altriArticoli": 3
   },
   {
    "id": "gn-SlZVR05UP29jPTU",
@@ -2314,7 +2201,7 @@
     8.93386
    ],
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZVMtVlZUZ2xGYVNfQUN2NEF3VTQyMHdHMTFjY2hyazBtaUJZQW9KcU9GdEx5LUl2LTBISGR1Z3ZEYXo5STdfYzY1XzRNUUZkcV9zUlFKVkd1WHhWcXRJd2xEeW5hY1dIYjlXZGFRRHRUM3NmU0k4R2dzWEtlRnpoWVBaY29jTG9HM0ZXWUk4WDcwanF2cWRZdnFEbHRpZVc3TUlyRUkwSUtXM2tCS29XOUViNE9PbHp5LWZmSVBaYVlfcVBhQnBRalNWS1dlT3dxd1l0emo1aHJLa0ZkY0poblROMzg5VGl0UzVxOEtPN3NNcTdRSUHSAfsBQVVfeXFMTUViTHk2Y2ZWMW1WWU4xVi1oM3hUbnk3VGw3c0UxSEEtSnJINjFMV2hVcUpBQUZNLWYyUzBBT1JPTFFvOExsWHd0M1VYV1B5dC04MVkwRHJsVmkxRGtBTEhubllMenF4UzNndHlrMnVVLWtQNDdOYWx6Zjcxc2dIWmFoanFqVzlrLVB3RUJORnBCN25SLVNPdUhsUzRxelRVY0NQdUwweVNaODRxUGkyeGN6U1FTaUxIWUpRTll0a2dWRGhsYzlnN0tNMnd4OU1obHJiV09kZTkwb0ZFenpRYjB1enRKNkxkazh6R1dXSHdMVHVaUDN3OFQ3dk0?oc=5",
-   "altriArticoli": 5
+   "altriArticoli": 4
   },
   {
    "id": "gn-V05IV1Eb2M9NQ",
@@ -2511,7 +2398,7 @@
     11.25564
    ],
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTE5NY2xUQTlVVVRENmhUdFl5S1F2U1B2QmI3YXJEbFdBaE1hWnYzUVNYUWUzNlhNMnM0WmdwQUN3aERBUk9CWC10WVFzSmpIcWlEcDZ5SVRrNE15TGxjcm5mNko0cWpzQkYtaWxua2NTRTBRLVNydVBmMnBCamlEOWVTNWVhNElqVHFZU1d1MndOMDEwOFlGM3FaOTItMlJvdGZIQVdsSXZ4alFvNmFOaVhB?oc=5",
-   "altriArticoli": 13
+   "altriArticoli": 14
   },
   {
    "id": "gn-ZGtoc1p3P29jPTU",
@@ -2663,13 +2550,13 @@
    "online": false
   },
   {
-   "id": "gn-SFJJWTJjP29jPTU",
+   "id": "gn-MUprVFVKcj9vYz01",
    "fonte": "Giornali · Comune di Napoli",
-   "titolo": "Occupazione di suolo pubblico: in arrivo la nuova Web App per la verifica dei dehors tramite QR Code",
+   "titolo": "Occupazione di suolo pubblico, Comune vara App per verifica dehor tramite QR Code",
    "tipo": "Dai giornali",
    "inizio": "2026-12-17",
    "dataIncerta": true,
-   "pubblicato": "2026-12-17T09:44:56.000Z",
+   "pubblicato": "2026-12-17T10:11:00.000Z",
    "luogo": "Napoli",
    "citta": "Napoli",
    "regione": "Campania",
@@ -2677,8 +2564,8 @@
     40.83588,
     14.24877
    ],
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY0pTU1RVRXc4Y2w4NWlfMzBTMUswdzVscFdzUnpvMnZYbHdWTVp4eWlWN2NxQWRpZEVBOXFsdjM1emtjZjJvd1pMVUNfYzhiWTgyUWRnSDIxVXZoVk5FTjd1OGxQYmxwdGU5TDRMWWpBWXFHVzJOTkZVZ3JVNDZwRTZVd3B1c1QtaDBINmctRkhld2R3aUxSN1BHSDdqMDdfZS1KU2JZb21CR3ZZM3lXdGhqN2xyd1BtUWdMTFhRYmpRemduNDI4SWdfVnFHMHRIY2c?oc=5",
-   "altriArticoli": 1
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3JDazFlSnkxMTRNQkVSc25XRVhVOTNLZ3ItWWM1b0lGSklNYXlCU2JTb0E0NWdLNUpMd1hxa3BjOTBEc1IxRVBaLWgtbnZqUkhXS1lpY3RLckRGQ25HRmliWUhQY0VTVE1Xd2NwVUxrWWZaZFktMlRGT1JyLTFDRTZNZWdBTThTbEt1MHlzMEhwNGgzWGE5dFRSd1BpeVhYUWoyNENDTW94X1BDM2puU2dpR1JkTUJr?oc=5",
+   "altriArticoli": 2
   },
   {
    "id": "gn-VUV0ZDNSUj9vYz01",
@@ -2827,6 +2714,23 @@
    "altriArticoli": 1
   },
   {
+   "id": "gn-ZE5Ta1YzP29jPTU",
+   "fonte": "Giornali · ANSA",
+   "titolo": "A Perugia un convegno su Pino Rauti, fuori presidio 'antifascista'",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-18",
+   "dataIncerta": true,
+   "pubblicato": "2026-12-18T21:42:00.000Z",
+   "luogo": "Perugia",
+   "citta": "Perugia",
+   "regione": "Umbria",
+   "coord": [
+    43.10703,
+    12.403
+   ],
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUE9JX01hVEYtRUhEY3VobzlDTkd3bFBRRHBUYjN4R3RjcUdDMUlzWFR1d2huRU9fQUhkSTQteUtrXzVuTV9jY3JDemsyc0JtbWJFa1dJT3BxekRxSVBVbGh1T1VxOXZmNnVGR0dhQVVEWnJGQXJuUENxdG5kTXZ0V3VfWEJrUmUzR1ZacUxiZ0hNQkM0eVNzR2JIa29JM2gxNUpqS2tQWW05bERtc19xd19RMWpfd09NVWxPMXptc2lFeVVJakhzRVNHbXVlTWRmcnp6S19QSXB0VlRrWDBFemNYYWpPUdIB6wFBVV95cUxPdHh5RnAwWFo1aUpwcWtrcjhrejNpN0cwTFI0V2xqMkpHZnhjZlRMb0dfblR0eFh5bmlnVmRiWnFreFhrekp3ZmJ4ZVhpSGVZcWpvUWRNdW96WDhyeTFaRk1ZSGw1Wmhjb0VSM0hkUlpjM2RDUW5pNDVaQVF3WmhxVDkyZkZiWGhROUN4dEstM1hQNVd4bGoxa0dGdEVQVkxZbjg2NldqNkFoYjZ1eHY5eFcwNVVudnJESEtIT2c5Z195bkU1TU9xQXBHSnhnSzhUU3hCOC1NZGJCNW1aZ1V2MmVCekFZZDdNSkV3?oc=5"
+  },
+  {
    "id": "gn-S01IUjYb2M9NQ",
    "fonte": "Giornali · Askanews",
    "titolo": "Daniele Novara: App YouPol in registro? Scuola non è presidio polizia",
@@ -2859,8 +2763,7 @@
     46.32337,
     10.2584
    ],
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUFRuQXdmVkpaNWEwV19mQ2dSTTh4WkxUeUhIeTZlMVJTczRteWpVMzJITnZNNUVHbGMyaW1pbWFMUnN0bE1taDBZSWZGZkFRbGxuUHBydm9UT2h4TnpoX0x6M0otS0p4RlJSUzd1UXN1dFpsSUJ4VzdhdjVtYVc0NjFzWmo2dWYtVTk1YjU1MTlRYXhTenBzblhrNU1lSVZqd3g2dHp6U24tbmpmNjgzM3dyQ0t1VTdycUxiSQ?oc=5",
-   "altriArticoli": 1
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUFRuQXdmVkpaNWEwV19mQ2dSTTh4WkxUeUhIeTZlMVJTczRteWpVMzJITnZNNUVHbGMyaW1pbWFMUnN0bE1taDBZSWZGZkFRbGxuUHBydm9UT2h4TnpoX0x6M0otS0p4RlJSUzd1UXN1dFpsSUJ4VzdhdjVtYVc0NjFzWmo2dWYtVTk1YjU1MTlRYXhTenBzblhrNU1lSVZqd3g2dHp6U24tbmpmNjgzM3dyQ0t1VTdycUxiSQ?oc=5"
   },
   {
    "id": "gn-WFJDUkcwND9vYz01",
@@ -3008,6 +2911,23 @@
     13.85498
    ],
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSlJUZ1dZRWRVb1lhVmI0bUt1VklkWmtuOWNpU2NLTGFNM3pXUHNjYzRkUlBqSndQdTY5Y3lyNmFjTHotMEZiU2JmS2hLbjdlY1hsVnd0a1RPYzNRZWZuai1IQTA0YlZ2R1pJNEhJZ1poN0x4azR0QzhXanV5X2Q3aWtUb3VvV3V4VHZxd3NmVjdpSzB2MmV3NW9LT3JQMnZkeklDRVI0TGMxNEhSX2p6MW5mQlBGeUFKaVpUUlNxNDM5c2JKeUxGbFZ3?oc=5"
+  },
+  {
+   "id": "gn-ZlRFTlob2M9NQ",
+   "fonte": "Giornali · Sestopotere",
+   "titolo": "Automotive, Emilia-Romagna 3^ regione in Italia per occupazione e 1^ per specializzazione manifatturiera",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-19",
+   "dataIncerta": true,
+   "pubblicato": "2026-12-19T14:08:27.000Z",
+   "luogo": "Emilia-Romagna, Italia",
+   "citta": "",
+   "regione": "Emilia-Romagna",
+   "coord": [
+    44.5257,
+    11.03944
+   ],
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcWpmeWZhUng2TjVTUi0zMTlFaS1OeU1yLTloa0d3akFZdU1VUVhueEhTRW95U2ZEeG1fb3lHLU9zSEJ0bWRHTE1Kb21lUDgteG9yMTZDNDNSYm9Ma2NDeEEtNlBnQ1dhQkhyOFozbE55UFFVSzRPdmdZVlItWENLOXZfU2RRclNLWkVSd1g4ZzZjTjlKMUY5cFZ0MlBnVkJIeDAtT0lyYnFJWS1QYTF1Ty1ZRE83UXRpMGZTeVRDYXhfTENZ?oc=5"
   },
   {
    "id": "gn-bU9VNXYb2M9NQ",
@@ -3171,19 +3091,22 @@
    "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1749126/-/firenze-prima-materia-il-progetto-in-libano-si-racconta-nellambito-della-festa-solstizio-popolare"
   },
   {
-   "id": "aip-1749344",
-   "fonte": "Amicizia Italo-Palestinese",
-   "titolo": "Barberino Val d'Elsa (SI): \"Cisgiordania: cosa sta accadendo\" - incontro con attivista di Ta'ayush",
-   "tipo": "",
+   "id": "gn-eWNHMTMb2M9NQ",
+   "fonte": "Giornali · La Provincia di Cremona",
+   "titolo": "Polizia locale in alta uniforme, presidio a piedi nel centro città",
+   "tipo": "Dai giornali",
    "inizio": "2026-12-20",
-   "luogo": "Barberino Val d'Elsa (SI)",
-   "citta": "Barberino Val d'Elsa (SI)",
-   "regione": "Toscana",
+   "dataIncerta": true,
+   "pubblicato": "2026-12-20T16:17:48.000Z",
+   "luogo": "Cremona",
+   "citta": "Cremona",
+   "regione": "Lombardia",
    "coord": [
-    43.54186,
-    11.17142
+    45.22086,
+    10.03704
    ],
-   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1749344/-/barberino-val-delsa-si-cisgiordania-cosa-sta-accadendo-incontro-con-attivista-di-taayush"
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3ZlbG44SThuYWtiN2lDN2NHQUZmRm9pMWxyU1A5dER6ZTExNXBQNThFM2Y5WXY1QnFWeGp2RmxEQ3lJRXNGcHc2Zm1iMjlwMmdZaTkwOVpEdURIcWlQWnVVdFN6a05DMTdoWmRvWnp1VkdHXzZCV0kxRHNaYUQ0b29MRHVvd1V3dFBVQm1pbkVRRjdsZ2E4UVZ0amFvRnFMNlZzTDlFR2dXZnI4dTduREJtRTFsWENycG13?oc=5",
+   "altriArticoli": 1
   },
   {
    "id": "gn-VEZSbVJuYz9vYz01",
@@ -3219,6 +3142,21 @@
     7.68249
    ],
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQU0xDSEsyT3p1SUdVQWN0c0Y5V1ZKdnQ1RG1xeHZOSUFYaW5TRXF2cWZTNy1sOW4wSFlhWEdQWVdWREJjY2ZvQllOaDVQZkJ1ZXVySUtLd2hDeXZiQ2JZOW1PakczUGxMZ1haakNfTlF6aVY0dm5GUENzbXhweThoajUwRjBBSVdGWUN3c3JmbEhQZjBYWnV2NGI1VG1lUjJNbGlTeDBjcGs5YTRkUWpkWWhEUFFIVmNPcy1XOFZzZzVMdGh2R1JrN0F0WnhHdkNORi1KTE9PcGk4MXM4OEtjM2hmRDE?oc=5"
+  },
+  {
+   "id": "aip-1749344",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Barberino Val d'Elsa (SI): \"Cisgiordania: cosa sta accadendo\" - incontro con attivista di Ta'ayush",
+   "tipo": "",
+   "inizio": "2026-12-20T16:00",
+   "luogo": "Barberino Val d'Elsa (SI)",
+   "citta": "Barberino Val d'Elsa (SI)",
+   "regione": "Toscana",
+   "coord": [
+    43.54186,
+    11.17142
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1749344/-/barberino-val-delsa-si-cisgiordania-cosa-sta-accadendo-incontro-con-attivista-di-taayush"
   },
   {
    "id": "aip-1749061",
@@ -3518,6 +3456,23 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORWtYZzhqNEszclNlcTQ1cVM5SThkM0FHSEtpUjIzNkpoZUlfYXRzR3kyWnFJbEJYb0ttbDVCb2pvMDI5bmVFcEM5N1BtV2NiUXF5eFhCeGxyamlURXB3WlBORml4Vm0zVEV0UzNvanRYbzBaRHV2VmxocXVqTkdnX1ZwN3ZRb2s?oc=5"
   },
   {
+   "id": "gn-VVZabFpnP29jPTU",
+   "fonte": "Giornali · CagliariToday",
+   "titolo": "Sciopero ex Carrefour in Sardegna: 350 lavoratori in presidio, braccia incrociate anche a Quartu e San Sperate",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-23",
+   "dataIncerta": true,
+   "pubblicato": "2026-12-23T10:59:09.000Z",
+   "luogo": "Sardegna, Italia",
+   "citta": "",
+   "regione": "Sardegna",
+   "coord": [
+    40.09128,
+    9.03058
+   ],
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGFFVzlnLWVNZExjTV8yMlRjSmtIcF82THBzRTI1dnRPTXpDbjVvcGg3c1ZxMWJxQ3NYTk5sV3VNMEFHZ2c2UlJuLUpKT1ZSbGMydnRhei1BTS1La2JRVUh4NDdXMW1TSmxwMkxpUzJuamVNTEtDV2JEWjkxbnFnTmV4NU14UEZsUVZlZg?oc=5"
+  },
+  {
    "id": "gn-WTFCeFVrMD9vYz01",
    "fonte": "Giornali · Torino Oggi",
    "titolo": "Natale caldo per i supermercati: oggi sciopero e presidio Carrefour, domani tocca a Borello [FOTO]",
@@ -3712,6 +3667,23 @@
     11.25564
    ],
    "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1749618/-/firenze-presidio-per-ricordare-piombo-fuso"
+  },
+  {
+   "id": "gn-RXRaVVEb2M9NQ",
+   "fonte": "Giornali · Ufficio Stampa della Provincia autonoma di Trento",
+   "titolo": "La bussola del lavoro trentino: il 14 gennaio 2027 i dati del 41° Rapporto sull’occupazione",
+   "tipo": "Dai giornali",
+   "inizio": "2027-01-14",
+   "dataIncerta": false,
+   "pubblicato": "2026-12-23T15:25:00.000Z",
+   "luogo": "Trento",
+   "citta": "Trento",
+   "regione": "Trentino-Alto Adige",
+   "coord": [
+    46.10295,
+    11.12974
+   ],
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMTlPLU1EbXJtRk5JYUhxU2IyeDFaX3FfMjNNMGkwLTlhQXFDSFlKTC1QMWZFVF9QdFhiRHdYX21veXc3MXRZNVY2QnZkTjJTOWVjNlZiRmdlWmpMalVqa3NNUTEwQnZCbHkxVDUxcElVVEdjRnlHQXNaWmFrNDdwNzZ2TExrYzREaXRlYmtDTlp3N2hEd2xlLUppdEpyakkwNTB1elMwUEdWLXBzZU8xM0VIdEhkSU9fcVJMOVhfdFF3NnpkMXRDMTMxRDNnU1NEN1hQa012eEtZUQ?oc=5"
   }
  ],
  "geo": {
