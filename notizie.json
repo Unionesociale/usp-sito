@@ -1,6 +1,12 @@
 {
- "aggiornato": "2026-12-25T03:08:27.363Z",
+ "aggiornato": "2026-12-25T10:34:53.543Z",
  "notizie": [
+  {
+   "titolo": "Idf, uccisi tre terroristi di Hamas nei recenti attacchi su Gaza",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/25/idf-uccisi-tre-terroristi-di-hamas-nei-recenti-attacchi-su-gaza_75004e15-e3ac-48ca-ac0d-96af22fb74bd.html",
+   "fonte": "ANSA",
+   "data": "2026-12-25T07:24:52.000Z"
+  },
   {
    "titolo": "Partorire tra raid e sfollamenti: a Gaza nascere è il primo atto di sopravvivenza",
    "link": "https://ilmanifesto.it/partorire-tra-raid-e-sfollamenti-a-gaza-nascere-e-il-primo-atto-di-sopravvivenza",
@@ -1194,12 +1200,6 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZWltQVpIeVhJdDZiRjc3LUhmdy1DSlB2enU1V2JTX1lQYkphMHBkNjRpbmo4Z0xhUy1raDRUUTdYcnBMd0k2ODU2TDRPelRieVBNNC1sb1E1d3NhczE2WU1xSkdZcU5SWi1rcWlkeTZfX05xZHJ5bHV1SURZZ1BIUmJYaEpHZ0dmcXJvVV9neGY2eVQ5RG42SGMwZUhQRnotMWVjQ0pR?oc=5",
    "fonte": "Il Post",
    "data": "2026-11-11T07:11:29.000Z"
-  },
-  {
-   "titolo": "La raccolta delle olive, strumento di pulizia etnica",
-   "link": "https://ilmanifesto.it/la-raccolta-delle-olive-strumento-di-pulizia-etnica",
-   "fonte": "il manifesto",
-   "data": "2026-11-10T23:02:20.000Z"
   }
  ],
  "mobilitazioni": [
@@ -1207,7 +1207,7 @@
    "titolo": "Geenna: no della Cassazione al rimborso dell'indennità di occupazione pagata da Antonio Raso",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQWFVc2xuQTZKYzBkaWx5T25XRjFxeW1ZR3o2YXA2NVFKWmpvMWJkUUx0S3M3bUROczlhV29ldE1kZXIxWUtMQ1JteG9kck0wYU9GaWJGcXB5a0g1OFpiQ19jazc5a1VXRTJkV2NqNkRmbEFYNWtDTlJzOHlEMlN2TjNuRTIwdWNXc1F4aU9za3o2R1pXMDQ2U1Y3V01oVGNRMFVsam1rRFpPZW01b3pIdHRKdGdhWXZWYWhkNWFySnQtMUotUmJfdE1NaGM?oc=5",
    "fonte": "Gazzetta Matin",
-   "data": "2026-12-24T23:21:16.000Z"
+   "data": "2026-12-25T09:02:37.000Z"
   },
   {
    "titolo": "Corteo di Carnevale in una strada cittadina",
@@ -1330,12 +1330,6 @@
    "data": "2026-12-23T15:25:00.000Z"
   },
   {
-   "titolo": "Roma, tentata occupazione a Cinecittà est. Uomo con il kit da scasso bloccato dai condomini",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSEt5RF9CUFhOZVFMRWNzUV9ENENIQmh6VVFsRjJ1NmJZajJpQ016V0JJNWF2a1k5WUozSXBGcjcyN3RVOWpXbE9rRXBlQlV3WG92aENBUk9raVNyRHNvX2Zfcm5Qa3dxczZFYjI4Vjd4Mi1UM2NIWmNYRHNUTjhaUUJ6R1AzLVVRbmNiZjBwYjRsdWNLUUF3NnVsaGltMFd3MTRJZlFlYzMyTGpN?oc=5",
-   "fonte": "RomaToday",
-   "data": "2026-12-23T15:01:00.000Z"
-  },
-  {
    "titolo": "GS ex Carrefour, sciopero nazionale dei lavoratori: nel Torinese annunciato un presidio a Nichelino",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORWtYZzhqNEszclNlcTQ1cVM5SThkM0FHSEtpUjIzNkpoZUlfYXRzR3kyWnFJbEJYb0ttbDVCb2pvMDI5bmVFcEM5N1BtV2NiUXF5eFhCeGxyamlURXB3WlBORml4Vm0zVEV0UzNvanRYbzBaRHV2VmxocXVqTkdnX1ZwN3ZRb2s?oc=5",
    "fonte": "TorinoToday",
@@ -1352,6 +1346,12 @@
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQkNKeTBqTHJITFlENldPNHdtUWFfN3VuMnlFTll6XzQxcVRjNnY5SmtFaldYWm5KMXZCZF9UUTVTd19jdGZpanQ3VnRYamktRVJIS1JnUlQ3bkdRUk5BZVk5dmJhODJVMThEa01wUGxFT2pHR1plMnExWHZrQVE3aWV2YjF3Sm1uODhkaGtsQUJhMmdSdm5DTERnZHZjZ3FzOW9ENFRmVTk2ODI4enNZRFppMDllZjZEekg3OVRJUHZQSWVsQnpOblhESHF4OEswN3hmbjRJRVk3V2R1RVlMQ1c0TWNjaU04ZkpzN1I4dDN5bVplNmhVTg?oc=5",
    "fonte": "Novaradio Città Futura",
    "data": "2026-12-23T14:53:14.000Z"
+  },
+  {
+   "titolo": "Presidio lavoratori settore aereo-aeroportuale 30 dicembre Roma",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNREJnVmtveEwtelJNZHZFdlQ2NF9JbERPOVBydWxuM2s4bUpjN2JSTTNFU0VNOHlJcWpPTDdybGZiUE0zYVBSWkJxbElBT0F3TU40alJOclRDMUVWcXhQbTBLNzR0N3EzUklwSHEwYmVlSl9RLTllMXJuRU55N0llb2NuQVo1UQ?oc=5",
+   "fonte": "CUB",
+   "data": "2026-12-23T14:02:45.000Z"
   },
   {
    "titolo": "RIVALTA - Riapre il Presidio di comunità di Tetti Francesi",
@@ -1516,6 +1516,12 @@
    "data": "2026-12-22T14:08:26.000Z"
   },
   {
+   "titolo": "Manifestazione di interesse per l’organizzazione di corsi di attività motoria per la terza età",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMG1nWURwX0dIaUtxVEFHZHBfM1QzNm1xeTJ4TlNSRGVGLXNDUnlYbmUyQXhtd3dDaEZTeUpQTVFuOGEwbGFaTjZic19DMG9mc2l6OS1sdjhxQWVsczFFc2QyTDdOdVN1djdJcm1oQm1WSl80MGJ0WWhhdHpDVXBfY1dPZVVnQURlQ01zaUhIZ3VmRG5KeGxuaGVHNllYMUdHODl2Wm1QUkhmd01NWVpTNExpUjFSWXRUajRnaUtzSERkY2FDYVNwS2RaeTcxZlFZZU42Vm5KaXp6WXhzNGdPZjdR?oc=5",
+   "fonte": "Comune di Este",
+   "data": "2026-12-22T13:59:46.000Z"
+  },
+  {
    "titolo": "Presidio pro Palestina davanti alla Regione. “La Toscana rompa le relazioni con Israele” \\ VIDEO",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORE83QXZPTWwtVGY1amJlVjZLc3JuTEszamZiZlh3YWVxZTBPMlgxSDhxVS1lLVkzX2xGVmJBRzNvRkJtYUdJb3lrV2k3cS1TdWZJVWwzbW9iZDBIV3lNd29xeENtVS13YjZsNXc2ekVIMEVUTGZmLWpYcVBtVFFmVkNB?oc=5",
    "fonte": "FirenzeToday",
@@ -1624,9 +1630,15 @@
    "data": "2026-12-22T09:10:22.000Z"
   },
   {
-   "titolo": "Presidio lavoratori settore aereo-aeroportuale 30 dicembre Roma",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNREJnVmtveEwtelJNZHZFdlQ2NF9JbERPOVBydWxuM2s4bUpjN2JSTTNFU0VNOHlJcWpPTDdybGZiUE0zYVBSWkJxbElBT0F3TU40alJOclRDMUVWcXhQbTBLNzR0N3EzUklwSHEwYmVlSl9RLTllMXJuRU55N0llb2NuQVo1UQ?oc=5",
-   "fonte": "CUB",
+   "titolo": "Carrefour, 23 dicembre giornata di sciopero e presidio a Nichelino",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMl94aGhMNnlWMXRrU3ZqWmVhNXFBUjhJU2g0SS1WTms3YjJzTXJVY0JiQ2xkcG5td1Bkdmd1X2Zhc3pOaHlER3hhdWpzZnZNTVdGbC1xZzQ4UmNqQVpva0xhTlZLRXhsVWJSbG9zV2RITGxQazN3SjdNUER1RXRMbW1yYkk5RzNnQVJSWk9rZ0J5NktsWDA3ZE14MWRZTU5TOHBlcTBIWm5nbE9iRXpYU0kzb21XSzRlZmxRMVp1TGNwcnYzLXFrVncxUDEzUmJoSEl1d1JNVFUyWlRRRWZrYXhlZTFjYlFkM3JLSHl3NnAzLTjSAfgBQVVfeXFMT0tVLXpQMVFURXo5VGN2dzgzemJ0blR3ZE1hTGZTWWhuVDlKWWF6c0ZDUGp1ZzV0VzVPVDFVNUtnVWQ5cWlJQ04zb3Z4VTBxVnBrcUd0bWhnbVN6N0tIWWZ6SHU1YnRhVjJYcDlWckxRX1JPN2pCbzF2dkRDTHVVOTNGaTgxWkxkQWVYTjN4WTFoUTFDd2NXSXJoMXFnZUdQbGRNZjVvUzg1eHRlSE1sV19Ga25Rc1RZLWN2QVpfdGNDc0dRZGdOckJ0b0VBYnBqSnpIWThMTTctUVloelFoaVBfaVdiaFRpd2hleVpMdVNFZ1dzQ3JMMUM?oc=5",
+   "fonte": "RaiNews",
+   "data": "2026-12-22T08:26:23.000Z"
+  },
+  {
+   "titolo": "Roma, tentata occupazione a Cinecittà est. Uomo con il kit da scasso bloccato dai condomini",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSEt5RF9CUFhOZVFMRWNzUV9ENENIQmh6VVFsRjJ1NmJZajJpQ016V0JJNWF2a1k5WUozSXBGcjcyN3RVOWpXbE9rRXBlQlV3WG92aENBUk9raVNyRHNvX2Zfcm5Qa3dxczZFYjI4Vjd4Mi1UM2NIWmNYRHNUTjhaUUJ6R1AzLVVRbmNiZjBwYjRsdWNLUUF3NnVsaGltMFd3MTRJZlFlYzMyTGpN?oc=5",
+   "fonte": "RomaToday",
    "data": "2026-12-22T08:00:00.000Z"
   },
   {
@@ -1646,12 +1658,6 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVWpWOGxoemswZ1Y1YmdCRGhET1k2RmlPaTZyclppQTliaXUyRjBiZjNYRm92cHRnQV8zNjRqeGROd2dSb0lyQWlCd1g0M0ZiWkVvOVg1UlhWbG5ERkN2WDNyeFp3X25mYlA4UjJXQzdDdW1TUExYUDFadThFZ3FTSzMyNVdLbVhOd2ZvUmhUbUJSb2RUeFJwUFI0cVhXbjQ?oc=5",
    "fonte": "Collettiva",
    "data": "2026-12-22T06:39:23.000Z"
-  },
-  {
-   "titolo": "Carrefour, 23 dicembre giornata di sciopero e presidio a Nichelino",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMl94aGhMNnlWMXRrU3ZqWmVhNXFBUjhJU2g0SS1WTms3YjJzTXJVY0JiQ2xkcG5td1Bkdmd1X2Zhc3pOaHlER3hhdWpzZnZNTVdGbC1xZzQ4UmNqQVpva0xhTlZLRXhsVWJSbG9zV2RITGxQazN3SjdNUER1RXRMbW1yYkk5RzNnQVJSWk9rZ0J5NktsWDA3ZE14MWRZTU5TOHBlcTBIWm5nbE9iRXpYU0kzb21XSzRlZmxRMVp1TGNwcnYzLXFrVncxUDEzUmJoSEl1d1JNVFUyWlRRRWZrYXhlZTFjYlFkM3JLSHl3NnAzLTjSAfgBQVVfeXFMT0tVLXpQMVFURXo5VGN2dzgzemJ0blR3ZE1hTGZTWWhuVDlKWWF6c0ZDUGp1ZzV0VzVPVDFVNUtnVWQ5cWlJQ04zb3Z4VTBxVnBrcUd0bWhnbVN6N0tIWWZ6SHU1YnRhVjJYcDlWckxRX1JPN2pCbzF2dkRDTHVVOTNGaTgxWkxkQWVYTjN4WTFoUTFDd2NXSXJoMXFnZUdQbGRNZjVvUzg1eHRlSE1sV19Ga25Rc1RZLWN2QVpfdGNDc0dRZGdOckJ0b0VBYnBqSnpIWThMTTctUVloelFoaVBfaVdiaFRpd2hleVpMdVNFZ1dzQ3JMMUM?oc=5",
-   "fonte": "RaiNews",
-   "data": "2026-12-22T06:15:00.000Z"
   },
   {
    "titolo": "Hp Composites, presidio davanti ai cancelli",
@@ -1676,12 +1682,6 @@
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQVp1MWdkaV9YRHRVaU85eWxHWFVJVUJVY2RoVUNTWWJlNjNLal9HWWZ6VmZ0VmlNYXkwTmtDNzhXVnFZV1VtUlpEVHhGSEpxdXZETUI5OUpKYktJYl9XczlfaG9nRnJ0ajYzRzBKWDd2OUtHbkJvLUVDYTFTS2NaMFZpOGVqVjlmRGc?oc=5",
    "fonte": "Collettiva",
    "data": "2026-12-21T21:00:47.000Z"
-  },
-  {
-   "titolo": "Pfas, presidio dei movimenti per chiedere la bonifica urgente dell’ex Miteni",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcGY3SjFFNTJiS25TRWw1d0psczlWQUJSMTdxWVczNHhrU0d2WE12X2k2a3dfZmtwQ2lvZ01GZXQ1b2w1QldKQVRmeEJEd3hpYUc2ZmR1WDl5aVJXOHFxZm9PSGZ0WG1SMVM2NzBOWU9vSEpyV0Uzemltc25TM2hoTFVfY1VUTmlVemh3Wl9ZN0Noa3dXTF9pRFZTZFhucnRvTXBqNEV4MmZUUQ?oc=5",
-   "fonte": "VEZ.news",
-   "data": "2026-12-21T19:14:19.000Z"
   }
  ],
  "eventi": [
@@ -1737,7 +1737,7 @@
     12.48293
    ],
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVGJMSC02WGRKVlQyMmdRQXczRUFzOTRBV25kY2UtMzk4YlpxQTFHOG4tR1EzbHMtdDZ4eFdJb240VFUtR2xkMGpMVS1vQk1Ubm05Z2R5Y09IQXI4LXExOTZDWWdIVURSWmJlMGxRYVdBWWI4TTkyazhiN3pjTGxyOFRLVlpMNmY2SFl3RkFYT1FjS1FCRlFnSF9FLWFOLVphbjdpcHZUcDN4U3V4QVVpTWFfUF8wSXo4bFVGVVNPY1BWdGtfOEUwVGNiOU12Z0xGWVlmMGVBT3EyR3NC0gHiAUFVX3lxTFBkYTl1aFZBdnpyR2hEYS13TEMtdUpIdmNIRXJ6Mm9hbnpqVFVFSmk0VzlodWRzdW4zeVB3c1VPOGdkTndMTnJCbzBkR20xVDZqb1I0SjcwVHdsV21MVG9Gd2ZXUFIxcEZZd29mVE5hVktKWTc0TGppWnRqd3ZPSFRmUjhQeDYzSW9ELWJiYjlONElKQ0g4dWMzTnlDWWdyazJJM0FJZ2N2TXRGazQ1RUo5VldNSnlTZEdiQlFITTdYOERWSE5zYzhobV9ZQlVvX0NuXzc5cWJNYkNWSnJWc2gyeXc?oc=5",
-   "altriArticoli": 27
+   "altriArticoli": 28
   },
   {
    "id": "gn-cHplRkJVP29jPTU",
@@ -1774,6 +1774,36 @@
    ],
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMnlJVW1SRXI3QjNwUXlmNDdCSHhvTjd3VkVOZU0yY1FMaF9oOGRyWVFhRndVR0hqVFB3OUpPTFo3ejNWdzdKbTcwSlhhQnY5ZHJjazB6ZnNEX3J1WWV4Z3hrSW5adm5NM1VPTi1lTV9uNGdpNklGcmdFOWJySVY0eHN0aVlTZ2ZuQ0xrTDR2RF84bkhqdzdmTG9KRWEtMlpIR2VDS2V5NG9HZW5LcFlmQ2NaQzNtUkRxTjE3b19NLWdwRHdFOFFHcDFaOFd0bVA3R1BaazFzZi1hQ3M1RmRV?oc=5",
    "altriArticoli": 1
+  },
+  {
+   "id": "aip-1748513",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Grassina (FI): incontro con Andrey X - testimonianza dalla Cisgiordania occupata",
+   "tipo": "",
+   "inizio": "2026-12-11T18:00",
+   "luogo": "Grassina (FI)",
+   "citta": "Grassina (FI)",
+   "regione": "Toscana",
+   "coord": [
+    43.72354,
+    11.29345
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1748513/-/grassina-fi-incontro-con-andrey-x-testimonianza-dalla-cisgiordania-occupata"
+  },
+  {
+   "id": "aip-1748757",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Firenze: \"Una Tavola per la Palestina\"",
+   "tipo": "",
+   "inizio": "2026-12-11T19:30",
+   "luogo": "Firenze",
+   "citta": "Firenze",
+   "regione": "Toscana",
+   "coord": [
+    43.7698,
+    11.25564
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1748757/-/firenze-una-tavola-per-la-palestina"
   },
   {
    "id": "gn-ek5qWXcb2M9NQ",
@@ -1826,7 +1856,7 @@
     9.18963
    ],
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85UGVUNFRlZjE5THROOGdQUXprMGVFckxDNFdYc3NCMUIzZF9XNkpTb29UbTVzWVAyT0pyWnZIczBzVklKN09OMGhodXp6d21Teklyd1dKWHEwMDV2OGt2OHpNZzlnY2xnZGg4d2tQLWwyamp6UUdJb1lIdlNIM00?oc=5",
-   "altriArticoli": 10
+   "altriArticoli": 9
   },
   {
    "id": "gn-bTFGT1Rkej9vYz01",
@@ -2054,6 +2084,81 @@
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVzhsb2dmLXhhTXNrR3MycjRaa1g4UVhWZUlIOTl1Zmw0dmVob19rZFVMbkZzU09OYlNORXlscW9EOWRtSm9pUW9wSGZBcmdDOHoxU2d3MzFKNEZXVnp2MXE4QXpzUFc5V0FZVjIySjRuLUVoSk91ejU4VVlfcl8tUEMtY2E0dTUzOVdpSTlaVDNDQXlETVhGR2F5VGpsY05uTGdrcTdSenFJNWgtWGx4YUpjM2Fvc05Cc2tZb1lYR0VJbTVXNnBtVFpsQkZCQWdDTGdCM0k1d2NZTUR1aXVqeUFyZFhzTlNNWGo3ZXVYOU02R2fSAfgBQVVfeXFMTVBHcTZ6WTZpQVlZbnhtbWlqc3AxYmp4andYYUU1WDE5eGx5OXMxS3BoR3dBMHJpNndJTnpzZjAyc2NMQURVSGhUM2RxRE9yRWRNbjltWWdwNlowb2h0aWNDZUFTWkFES0RvSWtFeVN3aGtQckNLeDVlV3JDNjJBcVEzR1R4OXpwc2ZaVXRDSll1bEVNam5UNWR2cGZZUzdhVkVNR3dXd2ZEcG9MbzBzbDBIMHdJQi1TXzhSQ0R3TGxULXZaZGR5OUhXV3lrd3VQWGJCLUFfbVdyd1Zua3VqWUFBa1VjYk9mYkVxR1pRTFc0V1Y2aldxODE?oc=5"
   },
   {
+   "id": "aip-1748606",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Firenze: \"REHABILITATION IS RESISTANCE: QUANDO LA CURA DIVENTA LOTTA\"",
+   "tipo": "",
+   "inizio": "2026-12-13T14:00",
+   "luogo": "Firenze",
+   "citta": "Firenze",
+   "regione": "Toscana",
+   "coord": [
+    43.7698,
+    11.25564
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1748606/-/firenze-rehabilitation-is-resistance-quando-la-cura-diventa-lotta"
+  },
+  {
+   "id": "aip-1747118",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Firenze: \"La guerra degli ulivi\" - testimonianze dalla cisgiordania",
+   "tipo": "",
+   "inizio": "2026-12-13T16:00",
+   "luogo": "Firenze",
+   "citta": "Firenze",
+   "regione": "Toscana",
+   "coord": [
+    43.7698,
+    11.25564
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1747118/-/firenze-la-guerra-degli-ulivi-testimonianze-dalla-cisgiordania"
+  },
+  {
+   "id": "aip-1748548",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Campi Bisenzio (FI): presentazione del libro \"Anatomia di una colonizzazione\" con l'autrice Chiara Cruciati",
+   "tipo": "",
+   "inizio": "2026-12-13T17:30",
+   "luogo": "Campi Bisenzio (FI)",
+   "citta": "Campi Bisenzio (FI)",
+   "regione": "Toscana",
+   "coord": [
+    43.82163,
+    11.13668
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1748548/-/campi-bisenzio-fi-presentazione-del-libro-anatomia-di-una-colonizzazione-con-lautrice-chiara-cruciati"
+  },
+  {
+   "id": "aip-1748179",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Cecina (LI): \"Un ponte di solidarietà\" - approfondimento sul patto di amicizia Cecina - Assira (Palestina) e cena di raccolta fondi",
+   "tipo": "",
+   "inizio": "2026-12-13T18:00",
+   "luogo": "Cecina (LI)",
+   "citta": "Cecina (LI)",
+   "regione": "Toscana",
+   "coord": [
+    43.31134,
+    10.51734
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1748179/-/cecina-li-un-ponte-di-solidarieta-approfondimento-sul-patto-di-amicizia-cecina-assira-palestina-e-cena-di-raccolta-fondi"
+  },
+  {
+   "id": "aip-1746556",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Scandicci (FI): \"Non c'è pace senza giustizia\" - incontro con l'attivista Guy",
+   "tipo": "",
+   "inizio": "2026-12-13T20:30",
+   "luogo": "Scandicci (FI)",
+   "citta": "Scandicci (FI)",
+   "regione": "Toscana",
+   "coord": [
+    43.75671,
+    11.18476
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1746556/-/scandicci-fi-non-ce-pace-senza-giustizia-incontro-con-lattivista-guy"
+  },
+  {
    "id": "gn-T2FWaEIb2M9NQ",
    "fonte": "Giornali · usb.it",
    "titolo": "Manifestazione a Firenze. ✊🏾Per la casa, i salari e la libertà di lottare.",
@@ -2069,7 +2174,7 @@
     11.25564
    ],
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTE5NY2xUQTlVVVRENmhUdFl5S1F2U1B2QmI3YXJEbFdBaE1hWnYzUVNYUWUzNlhNMnM0WmdwQUN3aERBUk9CWC10WVFzSmpIcWlEcDZ5SVRrNE15TGxjcm5mNko0cWpzQkYtaWxua2NTRTBRLVNydVBmMnBCamlEOWVTNWVhNElqVHFZU1d1MndOMDEwOFlGM3FaOTItMlJvdGZIQVdsSXZ4alFvNmFOaVhB?oc=5",
-   "altriArticoli": 14
+   "altriArticoli": 11
   },
   {
    "id": "gn-ZHNkek5oP29jPTU",
@@ -2140,6 +2245,21 @@
    "online": false
   },
   {
+   "id": "aip-1749091",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Lastra a Signa (FI): \"Oltre le macerie: le vite sospese di Libano e Palestina\" - incontro e cena",
+   "tipo": "",
+   "inizio": "2026-12-15T18:00",
+   "luogo": "Lastra a Signa (FI)",
+   "citta": "Lastra a Signa (FI)",
+   "regione": "Toscana",
+   "coord": [
+    43.77099,
+    11.10722
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1749091/-/lastra-a-signa-fi-oltre-le-macerie-le-vite-sospese-di-libano-e-palestina-incontro-e-cena"
+  },
+  {
    "id": "pl-13630",
    "fonte": "PeaceLink",
    "titolo": "L'Italia delle stragi: da Piazza Fontana a Capaci e via D'Amelio",
@@ -2173,13 +2293,13 @@
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSE04TWxrajlNSG9sd3MzR1RNMEkxSGFQUUJVd2Ytd0R1ME1rNE5SQ2gtRk5kTWR1Z05qS3pIWGRyM2toc19YbEhOWFBHd3FGV0RvLUN6YnRKN3l6U1p4X1JkazhZeEhpdHlmX1FFOUc5S1BreTVOQndqbk1QemN0M3IyTHktVkp0S2dTdHJ4c2RIa3Z6Q1cyRURxdWhNUExKUFZwZW0xUFUxcm55T3l2WXd0VThNcXNCbHVXaWlQT3l3QU92Z0poYmJ5NEtLeWJldy1z?oc=5"
   },
   {
-   "id": "gn-MFZhV0hjP29jPTU",
+   "id": "gn-R0pzV1Eb2M9NQ",
    "fonte": "Giornali · CISL Scuola",
    "titolo": "Il 16 dicembre presidio unitario a Roma a sostegno del diritto costituzionale alla buona Formazione Professionale",
    "tipo": "Dai giornali",
    "inizio": "2026-12-16",
    "dataIncerta": false,
-   "pubblicato": "2026-12-10T12:59:00.000Z",
+   "pubblicato": "2026-12-10T13:23:29.000Z",
    "luogo": "Roma",
    "citta": "Roma",
    "regione": "Lazio",
@@ -2187,7 +2307,8 @@
     41.89332,
     12.48293
    ],
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQTJKbV9oWExJY2lQbzJ5V0F6NmtyMEc3YkFyZmsxa3lKTm5ITmg4cUtVUkQtSTljV21CcUxJcF83VWRHMTBQX2RMS3g2QmlMQ3RzdDFVdjVGZ0dEc2dNQl9UZ1RFNDlDbDZtTGZWZVRoNm5fdjZrc3dVYUV5X1RlLXBqLWQ2WDlGSS1WbWtuS0N1dGxKejBzVFRRb2hDdHJQRHNkV1RhWWs1bWFXYmJHQndpa3BtNHI1aFh6NVNlYlFLZ1VXcWJoWGFhNXhwVlBnZi04XzVOYnV2M3o5MVhJUkp4X0lBaTFmU2hoYUdzZXZhR0VaWHc?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOFQzcnpIaHlLX2VETVNEdmsxYXFkUVRfRGZRaWFKdGlJbnhsV3dLZzRaaU52RVBEX0pYTUpiWGU3U25jUGFZOTIxT0VjeURIQ2dZYXYwOXYzSmhQTXlBV0RwSW5HU3pGalA3NXg1Yk4zQTFfQ3pmMjZiNExPenZYZjhiTDI3YkJieWFqMGxyTU9ieVhxUjJBSlJoQUc0dDJrREFocTQ3eE9xaG9LYWVZY1NzTVExVW1lZjVtRXVCaC1UcVM2aThYZGY1T2N3QTRWZUk4ejN5a1FLMnJYOGVWaGJsWQ?oc=5",
+   "altriArticoli": 1
   },
   {
    "id": "pl-13636",
@@ -2255,6 +2376,21 @@
    ],
    "link": "https://www.peacelink.it/calendario/event.php?id=13448",
    "online": false
+  },
+  {
+   "id": "aip-1749098",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Campobasso: presidio nazionale al tribunale",
+   "tipo": "",
+   "inizio": "2026-12-17T09:30",
+   "luogo": "Campobasso",
+   "citta": "Campobasso",
+   "regione": "Molise",
+   "coord": [
+    41.71726,
+    14.82623
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1749098/-/campobasso-presidio-nazionale-al-tribunale"
   },
   {
    "id": "pl-13631",
@@ -2490,6 +2626,36 @@
    "online": false
   },
   {
+   "id": "aip-1749093",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Firenze: CANCELLATO CAUSA MALTEMPO (raccolta firme per la campagna \"Basta complicità\")",
+   "tipo": "",
+   "inizio": "2026-12-18T18:00",
+   "luogo": "Firenze",
+   "citta": "Firenze",
+   "regione": "Toscana",
+   "coord": [
+    43.7698,
+    11.25564
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1749093/-/firenze-cancellato-causa-maltempo-raccolta-firme-per-la-campagna-basta-complicita"
+  },
+  {
+   "id": "aip-1749090",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Marina di Carrara (MS): Dibattito su Gaza e cena",
+   "tipo": "",
+   "inizio": "2026-12-18T18:00",
+   "luogo": "Marina di Carrara (MS)",
+   "citta": "Marina di Carrara (MS)",
+   "regione": "Toscana",
+   "coord": [
+    44.03767,
+    10.0455
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1749090/-/marina-di-carrara-ms-dibattito-su-gaza-e-cena"
+  },
+  {
    "id": "gn-VXhHYkZaMz9vYz01",
    "fonte": "Giornali · | Regione Abruzzo",
    "titolo": "Quaglieri, Premio Silone presidio dell’identità abruzzese e della libertà di pensiero",
@@ -2505,6 +2671,23 @@
     13.85498
    ],
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSlJUZ1dZRWRVb1lhVmI0bUt1VklkWmtuOWNpU2NLTGFNM3pXUHNjYzRkUlBqSndQdTY5Y3lyNmFjTHotMEZiU2JmS2hLbjdlY1hsVnd0a1RPYzNRZWZuai1IQTA0YlZ2R1pJNEhJZ1poN0x4azR0QzhXanV5X2Q3aWtUb3VvV3V4VHZxd3NmVjdpSzB2MmV3NW9LT3JQMnZkeklDRVI0TGMxNEhSX2p6MW5mQlBGeUFKaVpUUlNxNDM5c2JKeUxGbFZ3?oc=5"
+  },
+  {
+   "id": "gn-ZlRFTlob2M9NQ",
+   "fonte": "Giornali · Sestopotere",
+   "titolo": "Automotive, Emilia-Romagna 3^ regione in Italia per occupazione e 1^ per specializzazione manifatturiera",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-19",
+   "dataIncerta": true,
+   "pubblicato": "2026-12-19T14:08:27.000Z",
+   "luogo": "Emilia-Romagna, Italia",
+   "citta": "",
+   "regione": "Emilia-Romagna",
+   "coord": [
+    44.5257,
+    11.03944
+   ],
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcWpmeWZhUng2TjVTUi0zMTlFaS1OeU1yLTloa0d3akFZdU1VUVhueEhTRW95U2ZEeG1fb3lHLU9zSEJ0bWRHTE1Kb21lUDgteG9yMTZDNDNSYm9Ma2NDeEEtNlBnQ1dhQkhyOFozbE55UFFVSzRPdmdZVlItWENLOXZfU2RRclNLWkVSd1g4ZzZjTjlKMUY5cFZ0MlBnVkJIeDAtT0lyYnFJWS1QYTF1Ty1ZRE83UXRpMGZTeVRDYXhfTENZ?oc=5"
   },
   {
    "id": "gn-bU9VNXYb2M9NQ",
@@ -2577,6 +2760,36 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN2ZZRXVYeHZVMGtpX0FuM1RXUzNiMV9aUFhWVy1ZbkZDcF9kaHdKMHcteTlFdTN4UDlOeGtZY213dE5NYU9ZbnVZdzZGakJOVVJHUEYwVE4yRWZKRDRpdGVMWHV4QnE3MTBPX1FJS1ZFWW0xTk56VnN2SDNYS2k0c0lMUEl6V3dLQTlmVmtXbFNOamZoTGZEakJmOGdBVk1oUFliNzVNSjh1RzhIM3Nvdnhn?oc=5"
   },
   {
+   "id": "aip-1747697",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Ribolla (GR): \"Olivicoltori perla Palestina\" - contro l'agrivoltaico sionista",
+   "tipo": "",
+   "inizio": "2026-12-19T10:30",
+   "luogo": "Ribolla (GR)",
+   "citta": "Ribolla (GR)",
+   "regione": "Toscana",
+   "coord": [
+    42.9687,
+    11.03485
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1747697/-/ribolla-gr-olivicoltori-perla-palestina-contro-lagrivoltaico-sionista"
+  },
+  {
+   "id": "aip-1749094",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Firenze: \"Santa Croce\" - visita guidata di \"Tour Guides for Palestine\"",
+   "tipo": "",
+   "inizio": "2026-12-19T11:00",
+   "luogo": "Firenze",
+   "citta": "Firenze",
+   "regione": "Toscana",
+   "coord": [
+    43.7698,
+    11.25564
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1749094/-/firenze-santa-croce-visita-guidata-di-tour-guides-for-palestine"
+  },
+  {
    "id": "pl-13624",
    "fonte": "PeaceLink",
    "titolo": "Cerimonia di premiazione del Premio Letterario del Zocco, edizione 2026",
@@ -2591,6 +2804,51 @@
    ],
    "link": "https://www.peacelink.it/calendario/event.php?id=13624",
    "online": false
+  },
+  {
+   "id": "aip-1749343",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Massa: Inaugurazione sede \"Gaza Fuorifuoco\"",
+   "tipo": "",
+   "inizio": "2026-12-19T16:00",
+   "luogo": "Massa",
+   "citta": "Massa",
+   "regione": "Toscana",
+   "coord": [
+    44.03593,
+    10.13955
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1749343/-/massa-inaugurazione-sede-gaza-fuorifuoco"
+  },
+  {
+   "id": "aip-1749315",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Colle Val d'Elsa (SI): \"Come funziona la propaganda del governo israeliano\" - incontro con attivista di Ta'ayush",
+   "tipo": "",
+   "inizio": "2026-12-19T16:30",
+   "luogo": "Colle Val d'Elsa (SI)",
+   "citta": "Colle Val d'Elsa (SI)",
+   "regione": "Toscana",
+   "coord": [
+    43.42264,
+    11.12639
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1749315/-/colle-val-delsa-si-come-funziona-la-propaganda-del-governo-israeliano-incontro-con-attivista-di-taayush"
+  },
+  {
+   "id": "aip-1749126",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Firenze: \"Prima Materia: il progetto in Libano si racconta\" - nell'ambito della festa \"Solstizio popolare\"",
+   "tipo": "",
+   "inizio": "2026-12-19T21:10",
+   "luogo": "Firenze",
+   "citta": "Firenze",
+   "regione": "Toscana",
+   "coord": [
+    43.7698,
+    11.25564
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1749126/-/firenze-prima-materia-il-progetto-in-libano-si-racconta-nellambito-della-festa-solstizio-popolare"
   },
   {
    "id": "gn-eWNHMTMb2M9NQ",
@@ -2611,6 +2869,24 @@
    "altriArticoli": 1
   },
   {
+   "id": "gn-VEZSbVJuYz9vYz01",
+   "fonte": "Giornali · Greenreport.it",
+   "titolo": "Livorno, studenti sospesi per l’occupazione delle scuole? Legambiente non ci sta",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-20",
+   "dataIncerta": true,
+   "pubblicato": "2026-12-20T11:55:58.000Z",
+   "luogo": "Livorno",
+   "citta": "Livorno",
+   "regione": "Toscana",
+   "coord": [
+    42.79024,
+    10.34022
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaHRnZnFoYUxpWWxTdHAzMXFrRFdBaWNTam5zUHphVlBWbHZtMXN1cnRjVGZJMnoyWG9abG9pWEkxVFVkNHRRSmNPWGh3cmlmTWdSeXl2VS02RWlSMTRILW9Ya3IxWElvR0ROeUFWeHlYeXNVdnB0UWNKNllBM25mVUtzMEZ3bW1IYlB1TUc3M1pBR1E5VnNKdllGekp4UE9WVnJGZXJTeWFfWlJpZmlBNVhzMmZBTFRmRnc?oc=5",
+   "altriArticoli": 1
+  },
+  {
    "id": "gn-MmhtUkRFP29jPTU",
    "fonte": "Giornali · Torino Cronaca",
    "titolo": "San Mauro, domenica cambiano i percorsi di 61 e 3107 per una manifestazione: tutte le deviazioni",
@@ -2626,6 +2902,51 @@
     7.68249
    ],
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQU0xDSEsyT3p1SUdVQWN0c0Y5V1ZKdnQ1RG1xeHZOSUFYaW5TRXF2cWZTNy1sOW4wSFlhWEdQWVdWREJjY2ZvQllOaDVQZkJ1ZXVySUtLd2hDeXZiQ2JZOW1PakczUGxMZ1haakNfTlF6aVY0dm5GUENzbXhweThoajUwRjBBSVdGWUN3c3JmbEhQZjBYWnV2NGI1VG1lUjJNbGlTeDBjcGs5YTRkUWpkWWhEUFFIVmNPcy1XOFZzZzVMdGh2R1JrN0F0WnhHdkNORi1KTE9PcGk4MXM4OEtjM2hmRDE?oc=5"
+  },
+  {
+   "id": "aip-1749344",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Barberino Val d'Elsa (SI): \"Cisgiordania: cosa sta accadendo\" - incontro con attivista di Ta'ayush",
+   "tipo": "",
+   "inizio": "2026-12-20T16:00",
+   "luogo": "Barberino Val d'Elsa (SI)",
+   "citta": "Barberino Val d'Elsa (SI)",
+   "regione": "Toscana",
+   "coord": [
+    43.54186,
+    11.17142
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1749344/-/barberino-val-delsa-si-cisgiordania-cosa-sta-accadendo-incontro-con-attivista-di-taayush"
+  },
+  {
+   "id": "aip-1749061",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Firenze: \"Le famiglie palestinesi accolte a Firenze\" - nell'ambito della festa \"Solstizio popolare\"- testimonianze",
+   "tipo": "",
+   "inizio": "2026-12-20T16:30",
+   "luogo": "Firenze",
+   "citta": "Firenze",
+   "regione": "Toscana",
+   "coord": [
+    43.7698,
+    11.25564
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1749061/-/firenze-le-famiglie-palestinesi-accolte-a-firenze-nellambito-della-festa-solstizio-popolare-testimonianze"
+  },
+  {
+   "id": "aip-1749092",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Vicopisano (PI): visione condivisa di \"Naza\" e dibattito",
+   "tipo": "",
+   "inizio": "2026-12-20T17:30",
+   "luogo": "Vicopisano (PI)",
+   "citta": "Vicopisano (PI)",
+   "regione": "Toscana",
+   "coord": [
+    43.69983,
+    10.58469
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1749092/-/vicopisano-pi-visione-condivisa-di-naza-e-dibattito"
   },
   {
    "id": "gn-amxtUkdjP29jPTU",
@@ -2662,6 +2983,23 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbVhHeEpTZlVEVGs0SHR6Sl8yUmRZQlN4YzZqallMYlYzdGxyYm1wbTc4MS1BNk0xZ2pNNGpUZXNzOGRyMTJNOG9XSmQ4ZjFuMTZuc09kT3dvOF9QZkRvRDNjVnB1NWo2YXR0ZjRxSU1sRWZ4SU9CUFNlOE1sVkZpNmg3dXBCbVR4N2hwV1gwQmlUMjJJS2lEYjNBaXI4Rl9hUm0tR1pUR1hsbDN5RVJ5RXU2Sm5nZjJQY2NnZQ?oc=5"
   },
   {
+   "id": "gn-RmN6WXcb2M9NQ",
+   "fonte": "Giornali · Borderline24.com",
+   "titolo": "Lavoro in Puglia, occupazione in crescita dell'1,7%: quasi il doppio della media nazionale. Ma cala la manifattura",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-21",
+   "dataIncerta": true,
+   "pubblicato": "2026-12-21T13:25:00.000Z",
+   "luogo": "Puglia, Italia",
+   "citta": "",
+   "regione": "Puglia",
+   "coord": [
+    40.98425,
+    16.621
+   ],
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTkRfMDMzRVhaWVNDNUxia3hZaDRtZUNscWxlQU0zd1NpLXFjT193UzdEZDVaODlBUkJHOVRfTlY2SEJpNHdyNnRndGRCQnZUZmk4X1QwWEN5cFJRd0hVZmtEN1dHLXRJUHZnY3BsbXRRNUs1LVlTYWszS3Zldm94eGRUVFJMMThyT21yRjFWN3dNaDBOVElEOG9nRDIyRURxMUMwNndMck1HYTlsUUZMSkM1VUpUdy1td0lWZEdTdm50VDhkNk1sYTZZd01hMXY1RlE2WUk5SmJOTnNEWnBqNFczYw?oc=5"
+  },
+  {
    "id": "gn-V0V5TVVZP29jPTU",
    "fonte": "Giornali · Altreconomia",
    "titolo": "A Mondovì la stazione ferroviaria ha perso il suo storico presidio sociale",
@@ -2677,23 +3015,6 @@
     7.80793
    ],
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNnhILVk0WFZna3J5UHFVSUphZ1AtYVZmSURWOEYteWtuNTFQZFNadVkxNzYxVEVnakdzVFljZW53SFRpM1VjNE1zOFlmVHRBMTdBMWhjSkNqMjN0WWtjbWNrZmpRWW1pc01OaWtQbzVucjZ4WXdXS3pUd3pjMVAxZ0VNaDFKY01MUG5NYjh2ZFcwcGhrQmNtbWEyMUY?oc=5"
-  },
-  {
-   "id": "gn-MlY1YTBoMz9vYz01",
-   "fonte": "Giornali · Il Fatto Quotidiano",
-   "titolo": "Livorno, sospensioni dopo l'occupazione: il sindaco difende gli studenti",
-   "tipo": "Dai giornali",
-   "inizio": "2026-12-21",
-   "dataIncerta": true,
-   "pubblicato": "2026-12-21T07:04:06.000Z",
-   "luogo": "Livorno",
-   "citta": "Livorno",
-   "regione": "Toscana",
-   "coord": [
-    42.79024,
-    10.34022
-   ],
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTGktSW5adFIzSkswcTFIWFVBckUxZkMtYVVOZEFJNFc1anhUbGpWRThJc24zVTNxR3FjTXRXZUYzeUtKVHM0SzVNZUJYMnplMjE4N0EtYlZlN3Z0ZkVGRWw0ZkxPZFpqSVdYalhyV0dia1BYZkpOYS1uTmNhVlc5d3MtaWJFNU9VdWZrOVI3NmFMeUFVZVlsV3lXblcycWxDT2V5a0h3?oc=5"
   },
   {
    "id": "pl-13640",
@@ -2846,6 +3167,21 @@
    ],
    "link": "https://www.peacelink.it/calendario/event.php?id=13642",
    "online": false
+  },
+  {
+   "id": "aip-1749646",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Firenze: presidio di fronte al palazzo della Regione Toscana",
+   "tipo": "",
+   "inizio": "2026-12-22T11:00",
+   "luogo": "Firenze",
+   "citta": "Firenze",
+   "regione": "Toscana",
+   "coord": [
+    43.7698,
+    11.25564
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1749646/-/firenze-presidio-di-fronte-al-palazzo-della-regione-toscana"
   },
   {
    "id": "pl-13641",
@@ -3002,6 +3338,21 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRVZoME1jYXNKQnVVV3dIVTk4N2trVWFBX2hHYWJMbUFSNEY5elFkNkhyNmthM3p6ZHJUeG05bzNJWmVDOEwzUHB6Um1rZHBZUE9FNFVVME5XVEdtZzYxQ3dvRU91bkZYVEJhdERaLV90Vk1zRW9yNDQzWmZ0dzlQd1pCR0xlTU9tb0QzRlhMYUZSOXczVG00ZDRzd9IBoAFBVV95cUxPSEdJRWctQW9IcDRISXNzdGo3dml2LUx3Q09UR1ZSbTItWEphZ3QtQk42V3VwRjU5Z0VvbTFVcU9HUWFWQXRoWE1vZHJhVk0wbFNJdmVRSnNnNDdicHVTM05MZkI2aU1PeFlLYVFta0JPcjBzUXBJS3BrVnM3RFJNNllQUUFnWnNJSkllSU5PUllKQzBsX0NBckd6SDZvNFNV?oc=5"
   },
   {
+   "id": "aip-1749089",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Firenze: \"Sulle note di pietra\" - visita guidata di \"Tour Guides for Palestine\"",
+   "tipo": "",
+   "inizio": "2026-12-27T15:00",
+   "luogo": "Firenze",
+   "citta": "Firenze",
+   "regione": "Toscana",
+   "coord": [
+    43.7698,
+    11.25564
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1749089/-/firenze-sulle-note-di-pietra-visita-guidata-di-tour-guides-for-palestine"
+  },
+  {
    "id": "pl-13634",
    "fonte": "PeaceLink",
    "titolo": "Provinciale 21: Quando il Fantastico Incontra la Realtà",
@@ -3024,7 +3375,7 @@
    "tipo": "Dai giornali",
    "inizio": "2026-12-30",
    "dataIncerta": false,
-   "pubblicato": "2026-12-22T08:00:00.000Z",
+   "pubblicato": "2026-12-23T14:02:45.000Z",
    "luogo": "Roma",
    "citta": "Roma",
    "regione": "Lazio",
@@ -3081,6 +3432,21 @@
     12.48293
    ],
    "link": "https://www.invictapalestina.org/archives/55281"
+  },
+  {
+   "id": "aip-1749618",
+   "fonte": "Amicizia Italo-Palestinese",
+   "titolo": "Firenze: presidio per ricordare \"Piombo Fuso\"",
+   "tipo": "",
+   "inizio": "2027-01-07T15:00",
+   "luogo": "Firenze",
+   "citta": "Firenze",
+   "regione": "Toscana",
+   "coord": [
+    43.7698,
+    11.25564
+   ],
+   "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1749618/-/firenze-presidio-per-ricordare-piombo-fuso"
   },
   {
    "id": "gn-RXRaVVEb2M9NQ",
