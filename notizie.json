@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T23:39:59.663Z",
+ "aggiornato": "2026-12-30T06:29:34.864Z",
  "notizie": [
   {
    "titolo": "Gaza, 235 bambini palestinesi uccisi nell’anno della «tregua»",
@@ -1204,16 +1204,58 @@
  ],
  "mobilitazioni": [
   {
+   "titolo": "Trento scende in piazza per Cuba: oggi pomeriggio la manifestazione contro l’attacco degli Stati Uniti",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVVpSMmt0Nl9NeHlsOVJSd09mZTBZOEpueVYybUZ1MjZNN0xCMmJHUVV5QzhQYXVqNGxDb1M4OENyVjJaREpLRmRfVDEtbDRfNWhoc3pMSnRyaUpZaEpZdUd0SkhfWXoxbW9CUnBoSUVkTE5kT2gyREtmTG92dU5qYk9DcXB0UFdnZTY3bGJ4NmtiSlpuOUhYNnAwM2ZkVm0yczdub0V4bDZmLUMtX096YUUwNmZ5aFYzLWdPaTdaaDBTdGNyWExNeXNjVVY5dk1HaXRWVnRB?oc=5",
+   "fonte": "Il T Quotidiano",
+   "data": "2026-12-30T06:00:44.000Z"
+  },
+  {
+   "titolo": "Attacco Usa a Cuba, tra fuochi e idranti manifestazione davanti alla caserma Ederle",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNdnpYZDgzYnRTa3pPVmcxaVRVTTVVcnlzY3FPdnFlWDh2M1M1RGlNODJqWmtYQmJiQUVudF8zVUVTcGV1VDRVODI0VDdaVEw2bnRvQW9vRUVSZkdobTh4ckN3VEVnb3JaU0ViUm9McTB6Wl9lQzU3YVdaNFlZcmNfV3R1c0ljRHRyRGVnM3B5M1VmeGxhRWRsU2ZGbFhkVEl4SXVQTlZjVm5DMUlJR0R2MHR1eDVOZ2tOTHdpemg3Y2FEcWdsMkYyLXJkQ1NwMjZQVzJFREhOeWdnOUxLT0doRXdZY2hVZmVXcFFIRy1GaDNtSFBwdElGMlJLMnVwcTctQ0HSAYcCQVVfeXFMTWFRcUp0bm5xckFscDUwckdtYzlPb1hPNkxlM05ZTmEwMXk0SnJQaFBURFpmMGplWTRKc1docUpCdUNlVmZEU0xoczZIZHJjaUNNRUQtTHJwV1U2WWYtWUtyRmNRUlp2VWJ1dUdkbk9paUtiTWxGazRTOUZXU190UkJwYzR2WnZDeTBud2pvUlNjQk9MSnVLd05ZUUFiOU1oTThUQWlfSW1LWE1lY1h0MTJuRHNycmlhbkU3XzFfenhiWUhFRU5QM3JSWkdDdHpQQmo5NHAzVkhSeEc3UTFCVG5WNEZlNDJ4MXpJWUFidDl2d0RUWG5JajgzdkhqUlJJTnVQMTdvNTA?oc=5",
+   "fonte": "RaiNews",
+   "data": "2026-12-30T05:49:00.000Z"
+  },
+  {
+   "titolo": "Presidio contro l’attacco americano. Duello in piazza con le donne cubane",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc2dacjlrckFZN295dlpnRjFTRHhGWDNlak95Qkp0RUxXZExuU2ZzNXFZYmZnTW9jbnoyUTNES0ZYRE11bm41OGk3OXZiY1pVcUgtY2hlekV6M21pRmp6c1VyVFYxYXRkSHZJRkUyMEszVXREZGYyeGVxN1NXdHpfSTA1T1ZwY3VyM3NJaWJlaElEajd1Tzc4NHNhRk93a1V3WUE?oc=5",
+   "fonte": "Il Resto del Carlino",
+   "data": "2026-12-30T05:40:13.000Z"
+  },
+  {
+   "titolo": "Mercoledì pomeriggio a Chiavari il presidio a sostegno di Cuba",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONnI1Wk5jay1vWFlqSTBRTGZVU2pQWTdFODdPQmw5VHgyMU0xSHBnNWlwWXZEaWFyTDJjOTRaSEVQU3J3c1AtLWpGRUNtVHNQVG9QSGx1aktIX2VoNVpsbEJ6T1QxdWpnRW1WRkFQV1VOQThObWp6R1lWRzJnYkE2VXFJb3NnY004eWNjVkNwZDU5b3RvNlZWN3NzYm1VY1VXYmY1WHV5OW5semdoN3pGYlZR?oc=5",
+   "fonte": "Il Secolo XIX",
+   "data": "2026-12-30T04:00:00.000Z"
+  },
+  {
+   "titolo": "UDINE | CUBA IN PIAZZA DOPO L’ATTACCO DI TRUMP: MERCOLEDI’ MANIFESTAZIONE A UDINE",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaVZsMkpNdW1wUkJNZ2NDM1Eyal9lcFdsUGFLaWt3VXBtOHdZSXlVZVZBRXBEb2FuNHVqMG9MU0NXMFBvQ0poaFRfRkNyVXJYaUVacTJPTWVfWEx5dGFRemtId1dnSHA0WG1zWlp5NGFYVU03NTNHcmpnVFdKZFZYamNFN04yTjlNMXZoaVJIOV94T3plaHQ1X3ROUVE2a0hTOC13SWVZQmNEQWpJMU9vT2ZRTXTSAbQBQVVfeXFMTWlWbDJKTXVtcFJCTWdjQzNRMmpfZXBXbFBhS2lrd1VwbTh3WUl5VWVWQUVwRG9hbjR1ajBvTFNDVzBQb0NKaGhUX0ZDclVyWGlFWnEyT01lX1hMeXRhUXprSHdXZ0hwNFhtc1paeTRhWFVNNzUzR3JqZ1RXSmRWWGpjRTdOMk45TTF2aGlSSDlfeE96ZWh0NV90TlFRNmtIUzgtd0llWUJjREFqSTFPb09mUU10?oc=5",
+   "fonte": "TV 12 | Medianordest",
+   "data": "2026-12-29T22:10:56.000Z"
+  },
+  {
    "titolo": "Vicenza, corteo per Cuba: tensione davanti alla base Usa, la polizia aziona gli idranti",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUlBoODRQVlNUV1lYTmNYVUxtRDhlWlNyM29ZR3dMQnJ3Qmc2cVZlZmJKeC1TaElhbHF1VkZia2JfdlViZnl3SU1vUFNNV2NSamJvQ1k1S0lLdXMtaHRBenZ6Nkl3TXU1ZEpod1JFajVoN3ZIZDFLV0l3a3ZocURkZ3ZsRVBXcVQ4SllVaXR2dkpTSkhoVzgwZVNYRmFveHBFODNJQXR2MXBTYk5TUFhyT3EyWDBxUWNlb1J4N2E4T0lPckU4cS1XSnFoU0w1SjFDZU1QNkVfd9IB3AFBVV95cUxOU2lMMlM4SWIySjFrN3JvU0J4dEpBTjJydG1rU2hyX0VydUpyWUdrTmZXdzQtdEh5TEFULTJuUnlGVG5manFZNlJvSVJqcmZZWVFsLTVpNjRlWm1Qc0tWaVdzdjAtSjVWb1BhYmRIU3dMSGYwWFhVQlRvZ2FXWExTX2QxSFhtMjNheXlEN214QUlPZks0S2s5Qk5oYjJ6Z2JxSnNYU0xzQXdWSXFkc3ZYUE9DRTVSaUFuN0wyQVVNNGJJSS13M1J2b182OUgzcTdGY2liYmw3d1JxTWpt?oc=5",
    "fonte": "Il Giornale di Vicenza",
    "data": "2026-12-29T21:44:29.000Z"
   },
   {
-   "titolo": "Vicenza, tensione al corteo pro-Cuba: fuochi d'artificio sparati sulla base Usa di Ederle | Video",
+   "titolo": "Vicenza, tensione al corteo pro-Cuba: fuochi d'artificio sparati sulla base Usa di Ederle",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWE5DQ1NYYmU0dktuamZuZUgySEcxcmc5SEdWZjZwY2g2clV6NEFhbW9XZzNTM2FmODl4YkxxelVQLURqcXA1Z05WVDRGQzFnN0M2UjlTOXBQSTIwLUVvZktzUGlTZlJzWUZRaWQ4cWhSWmM5MV9NaDQ3ZkZiYjBVaDRmSE9fWkwyZlI1b2pJWjltYXhOV1h2dEtQNW5YUmh3ejVIeWJvWmxnaUhC0gFmQVVfeXFMTzBWZHlyMFRqc2dhWktXY01NQ1VSQzc5T3N6bzg1NVAwQkN3Z1NTb0x4VEl6SWVMYmxBWFNDYjgwcU1paXNHejBjSDhERFo4SGdqOXlkLXA1SHNIYzg5cllPY2NoU253?oc=5",
    "fonte": "Tgcom24",
-   "data": "2026-12-29T20:34:00.000Z"
+   "data": "2026-12-29T20:42:00.000Z"
+  },
+  {
+   "titolo": "Il presidio per Cuba e il caso della “protesta nella protesta”",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMV9SRDBVZW00c2ZDY05RRml5QnRnbnBtY25rOFA4V0Y2eHpVQkhEbDVVM1lXdWZySGVvMkN1UHJGblc5YVFqVUxJRzVjcGgxRXFiZ0g0RC1nSC1yQ2ZFRTJ6MFFUYk1qOWlKYkY5MXYzMzZiQ1pqTnlFRHl1RG85S2F5aUJlQmUzYTdGdUVLNVVpd2E1ME83aUF5TW5qcjBDRW1zWmxUT1MxZ0hiSDFvLTRxQTBILUNZ?oc=5",
+   "fonte": "Il Biellese",
+   "data": "2026-12-29T20:28:25.000Z"
+  },
+  {
+   "titolo": "Losanna: 200-300 persone a manifestazione per Cuba",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQlNjNjltNHJmSzVrdEVJZjA0THNDMjRJV0RTaUtiV2ZQVzBvbGhYTTJTSGlFY2dCZHYyUENxdmxiOHlOcnVwQWlYbDRpLVhuWjlnaG5FaU83SVgzbmpHRGwxeUVwM1pxaENTcU9jdnBMVENpalgyUjMzc2lmSldERGJIbVZtQ19LUkZsODJKXzNVcmVDLUE?oc=5",
+   "fonte": "TVS tvsvizzera.it",
+   "data": "2026-12-29T20:25:00.000Z"
   },
   {
    "titolo": "Idranti e fuochi d'artificio: tensioni al corteo per Cuba a Vicenza",
@@ -1240,16 +1282,16 @@
    "data": "2026-12-29T19:02:00.000Z"
   },
   {
+   "titolo": "Biella in piazza per Cuba: presidio contro l’intervento statunitense",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcDF5azJnY1JfSTJRdHJ0MlJkZXNTY2QyM3V6eWNZS1F3TXc1U0YwVG5CZnNjOS1fOXdNemZjQ1hRb0J2TnpocFVxaXNpblZaRWdGaW5maGxoQVRzZXRYY1NZd0E3bUswMk94c25UN3dGZ1VUdFpkNHAxeGtSRkMxZlNORnhNTFk0STVnaDQ4LUxyZEJUaXNVSXlTMHNFSlVYdXVJX1RGZy1pdkcx?oc=5",
+   "fonte": "La Provincia di Biella",
+   "data": "2026-12-29T19:00:38.000Z"
+  },
+  {
    "titolo": "'Manos fuera de Cuba', in corteo sotto le luminarie dell'Aquila",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdmFkNTVwb0lsOEJ1MlZRNi10UHZHcEtxQUhDelV4V0t4cU9QZHozOVVXTldvTmh4UGhsN2sxd1VxakQ4d0dINXZOajhlRHFCZkhaclI1VlY0Nm5iQVFJM1hQYWVxMVk2SENfTGs2Z3VSVXlmcXRib2JHWUl2WkRBNkYtODZmNS12emVFMEFKRGhTYm1NNWlQWUo2LUl3SWV5MzdiY1VyNUJFTE9XX0xDR3dYdE1OUlFnckQ5dGx5M2REQkR3M3VLU21sNzNLQ3BEd1AybVRiVE5NZEU0a2tPUGV30gHnAUFVX3lxTE5nQlJKMjZUZlhYRGh1U0dHU3VXNkphUk5GM1FfcWZNTWlQWVlFSjdTd3B2dDlzVWU4RVpoSzlsc3pZdzQ2UkFCTEppYWRfMUhEYjRLNHpCdWZvM2p4ZG1vVWN2dGctS1k5dWV5MWJQMDhsV0JLV3VXSk91ZEdLTkZzbmhuTXkwdV9ZWFBERUNibzJUbnFjQzYweFhxc3RVNThHMDhXdHJXdXRZeDVKLXJrbVpMS3JyWkJ6UjN4M0VCUEtuNmNlN1l4NmlJMUQyOWFkTWlFNlBieWs2Z05oQ1RYWS1MRkI1UQ?oc=5",
    "fonte": "ANSA",
    "data": "2026-12-29T19:00:00.000Z"
-  },
-  {
-   "titolo": "Biella in piazza per Cuba: presidio contro l’intervento statunitense",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcDF5azJnY1JfSTJRdHJ0MlJkZXNTY2QyM3V6eWNZS1F3TXc1U0YwVG5CZnNjOS1fOXdNemZjQ1hRb0J2TnpocFVxaXNpblZaRWdGaW5maGxoQVRzZXRYY1NZd0E3bUswMk94c25UN3dGZ1VUdFpkNHAxeGtSRkMxZlNORnhNTFk0STVnaDQ4LUxyZEJUaXNVSXlTMHNFSlVYdXVJX1RGZy1pdkcx?oc=5",
-   "fonte": "La Provincia di Biella",
-   "data": "2026-12-29T18:59:51.000Z"
   },
   {
    "titolo": "A Tempio manifestazione pro-Cuba: in piazza insegnanti, studenti e volontari",
@@ -1280,6 +1322,12 @@
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPR1cwa3YwbFM4aEdCY2RnYnpnb1A0alZObTdwcGR5V05feV8zRmNvYU1HSmIwN1VrZ284WVdwQ2w2V3ZOenNBcEtmaEVDVlBWTXlNbXBDcmQyMVNtbHR1SjJVVW5ubDlEQ3ZRaTA2YzczTE1mNGJlS1F1b1pUbEwyRklpdnduUFpyaDZ2SzI5NzkwMDI5aFVSUmxONDNoNGJXNkZFN1VOQTZGbGU5bmVCVG42MUhmUkFkQlRKV0ZQYVo4bnhUNzN6M2UxQTRoQWJTcXpmSjdmbmVURHNkX2RERFlZdmxFazlSVDJ1Q01nTFplRXNLQ2lPWnc5RlZvdVltSmhMbUkwbUVYeWs?oc=5",
    "fonte": "Newsbiella.it",
    "data": "2026-12-29T17:00:00.000Z"
+  },
+  {
+   "titolo": "Presidio pro Cuba in piazza Ranzoni a Intra",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR1Q2UUgtNTFhQllvdnVhRW5IMWJrMk5rdGNJWmNZTVlFX2hiZl9JQ3N5UUZ4eXZuUVBqQVVrc0hIVXh2TGhHcXRrZDl2VjBzUU9BMXQxdmRHUUVJYVk2dkNTbzRXaEdZWXI2S2hTc055QlRxOXJpcmRDMktHbWltUzZRT1ZFMzg?oc=5",
+   "fonte": "VCO Azzurra TV",
+   "data": "2026-12-29T16:26:00.000Z"
   },
   {
    "titolo": "Presidio pro Cuba in piazza Ranzoni a Intra",
@@ -1504,12 +1552,6 @@
    "data": "2026-12-29T04:03:27.000Z"
   },
   {
-   "titolo": "Attacco Usa a Cuba, mercoledì presidio in piazza Duomo a Crema",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb2t2VUNsYXp5V2hxdDRKLUhsSWNXbW5ZdFBEa01tX0UtVFhDRVlhVnppWGRzVW90Qmc3ZDI1cjNsZUNqRlRfYll2T2c3QlNzYjFsd29nOG9TaUUwMkZzSDF1eVVFMG0wM3BkRzZodll6bEhHLV83ZmZJOXltTUpLS1Q1VVNoeWtYRXBQVGIzM1JsZy1MQzRkRFQycW9zVkU?oc=5",
-   "fonte": "Cremaoggi",
-   "data": "2026-12-28T23:02:51.000Z"
-  },
-  {
    "titolo": "Presidio per Cuba in piazza a Cagliari",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSmIwaFRBNHhYdUh2YWlzdDVTNHpDWnE3a29UQlRRUFFiTkdaZGdsajdQT19NSTZVd3hXN1RpUkxRb09QNlpnb3Y5bXZpQmw4YVpoejBFS0dDZ1FCQ1VGLTMteUZSb1RpT0VuNU5Da2lNM2RWV0dfUG9WN3NJdFNNNUVMRC1jcS1wVm1xaUViTFUxRWNQX2VyZHhfQTFMOHZ4VDRQbmxpZWtIUUxTSUlrS1FmV0t4UV9Fb0FscWEwNnlna2xMRW9sSGNfbGwxME9UdXF0VVdwUdIB3AFBVV95cUxOOXo4MDFqdjlJTElXR0hTak94T1pfY3U2V1JKMmI5MUpMQUQycU1WamJIR0VkOU5rX2JuenpUTFA5cDNxczdKSmE2T211Q3JHclRxaE1FTm1DUWxWN3JPRzBpdDBJeDZkZG9wNDQ3ZmJlWnNkM09EMmJ2QTY5YmxzMXNnMGtNZFNnMFVSSDBmQndDMDhGOGZXZWhYNEhwbkNISHowYk42NXRGT2JkSlRac3ZuVkpGTFFXQVJydjViQ1UxakQwVDdmUEs0a1FQR1Ixd1NxNGx6ekdNcl92?oc=5",
    "fonte": "ANSA",
@@ -1640,48 +1682,6 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sNmpIR3loV2RydGlFcEJueUZZOGw0NWFaV3pqRTl0SlZCekpSZVQwR2V2SjRZYmhjWUZ2NWYwTHRnWlVPUGd5SEVKWGhfTUVRSnd6OTl4WnVsRXdZeGU4enc5MmNCQjBxMkJVOUZmdXd2VzQ?oc=5",
    "fonte": "TRC Modena",
    "data": "2026-12-28T18:34:34.000Z"
-  },
-  {
-   "titolo": "Milano, in mille al corteo per Cuba: \"Giù le mani dall'isola\"",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSHo2WG50TC0wdV9EaTBQa2F3Q0hmOXpweEZ5cjAtbFJZY2s2RXBkX3YwZVpocGQyZVZsODhQXzM2bmpqU2J2TzFQazU2N2lzZlBRMy1NakVVeW1oMnlVdmZLRU5FMUMwajNRNjU5am5DYW9BZzk1SGs4dHNtVC1EdkNMZEZiM2pfRXJuSFN1ejlDTjI1bmwyU0dSYTdHOUpib1kzNzhNd0pHVVhTU1NHcVFFa1V5NkNKSndyM2lR0gFmQVVfeXFMTm5UamVQSmI5Zk1aRVBwRGMxaGwyb0lvRVUzMDBkS3JxN0lkbEZ4dnFVMElQaFF1bTZoUlpxbE5ySGNUcWlMdDFkZlhsN2JIY3V1MHctaXphZ3BoVjJQQ2IzMlljenZ3?oc=5",
-   "fonte": "Tgcom24",
-   "data": "2026-12-28T18:32:57.000Z"
-  },
-  {
-   "titolo": "Viterbo, USB in piazza contro i bombardamenti su Cuba: manifestazione il 29 dicembre",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcF9wX21TN0ZvVnJ3TlUzRU1BNUJyei1hUjVyZ2dMUlpnRzZDajVFV0lFanhwdW9qVTJDZ05TTHNOejMxZC0wamN4Mzl1RDBnd2lzbFlydHliVHBJSF96YmswVmlFaTlvUEt5SUx5Q05Ia1dGQV9CUFgxajlZTU9uLTZETWpNSW9FU2w3SDk4ckRxTE5hSmc1Ri1PYnVmZmItSjZrS05HMjZveFRzaDJUYld3RE9rX1BKanJZ?oc=5",
-   "fonte": "NewTuscia",
-   "data": "2026-12-28T18:26:09.000Z"
-  },
-  {
-   "titolo": "Ivrea, presidio in piazza a sostegno di Cuba",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWm1HWGxqemNwQ1BEQUZDdTcyMXFRQ0s1V0Rfa195UnItQ2NLcEhQaGZlRWF0NWpVUXpMV1Zud1dULXFVcThRdHVaQ0VWbTk4Z1VhbEd1bmhxbVNkT3BVR1ZxZFljcTRQLWtsYWNRUW9NX0xOM0tWbUdoUEJKR0FPSU9LVUo2Ym03bVVTN1BNcTBDQ1hkUzUyT3o5WVMwYkE?oc=5",
-   "fonte": "La Sentinella del Canavese",
-   "data": "2026-12-28T18:23:32.000Z"
-  },
-  {
-   "titolo": "Presidio per Cuba davanti al municipio di Ivrea",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ3V1cS1fZ2NQckRRTUdBSHdIczVWTXVHNGRtY0lkZUlIbnUtV3RqUmR1S3IwUkhvTWM4NmZ2RE5qa3dNb0Y5VVE4Xzg5OFZzY1BYSi1FbDZ1X19yelFZNzFaT3dqcUxPakI4OHg5RDQ0NFM2aHR4UjZwUk9XaTk3SlcxNXBjSVU?oc=5",
-   "fonte": "QC Quotidiano del Canavese",
-   "data": "2026-12-28T18:21:24.000Z"
-  },
-  {
-   "titolo": "Al presidio di Torino un esule cubano difende l’azione di Trump",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbEpFMElGdDdrN0xvMXhkdlRtSWhFQ3Q3djRtVnFRb19QNkJTdTFuelJ3UnB5X1VtSnFYUmIwV2lvTTBmQWRUbEhhUzg4bDlqUjRZUmJMZU1ISUoxdUJnSmVBLWFUQ2NCTlQ3VDlsSDcwcmgwTV9WNU40YkkxWGFnRVhCcmhzZGEwQk9fYVNlUWE5N0JxRjdhU3FaV3Y0N0ZXS1NlMXVyR0VaYVhETldiQ1ZmUmhWVVNxZDZBRjhMSDhsSktaQVl6eVBjMjFGUVVqbFRTYjhocF9xZU5hTWJScXRlMkE2N0daV1dOOTE1dUp1WjNmR1NITA?oc=5",
-   "fonte": "ANSA",
-   "data": "2026-12-28T18:21:00.000Z"
-  },
-  {
-   "titolo": "In 500 in piazza Castello a Torino per Cuba, tensione con i contestatori: presidio contro l'attacco degli Stati Uniti",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcnB0UDNqNHVhc2I4dmtsOWdxbkNoS0VtOUh5WU1PSWdVWjZPT3QwNUtXOEFzTHJjQ2Z1SHFHSjNmXzBkVWx3OEExR1BCRHVvQ2RMRDB3bkEtTVVUSEN6MnN2T1pOX0VTT2J4cGN4aFlrcmh1d0NIbDJ3ck5IVW5tOWJud0pYdVRHclUyUXpqSjFud0JkcThPZDF3?oc=5",
-   "fonte": "Quotidiano Piemontese",
-   "data": "2026-12-28T18:14:50.000Z"
-  },
-  {
-   "titolo": "Il presidio Pro Cuba a Brescia dopo l'attacco degli Stati Uniti",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORkFnQm9TS1RqbDZzTXg3NG5GblhJcUVZUi1ac0htV0JON1hCS3g4NGxudTZFRGpWWEgyd24yZ3dxeGFXVDNjZ1VoUHJYcWdTcmp5LVBSSzlhT0ZBNUVRWjM5LTYyRXFzZEkzelktWXg3UV9kcjNnNS1vS056c2VsYTdwTUx2R094cmZVS3RRMjBYaW9UaHZrbi1WbXkxcDRnaUR5akg4T25ZXzk4QWJkWHJR?oc=5",
-   "fonte": "Giornale di Brescia",
-   "data": "2026-12-28T18:12:24.000Z"
   }
  ],
  "eventi": [
@@ -1736,8 +1736,7 @@
     39.0566,
     16.52499
    ],
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSEN1dFlZTk5xWGcwNmVjclQ2NU83a2JTRnJSWFg3RV8zcE41UFlyWThzX2RIbmZnVUpBVWRES19mV3ItcnJoekl6czlhTVkwZWZrcTlQUHI3dVc2RGV4RW5oa0hCdTZWa2JiM0lTbkMtQTktOVFYLTBsYWxJUEFJOWQxdHJZU25ZbDBHd3MzZm5OTDFxcVcxeEpjMlhoa0U5eUhwOVlGZnp0RW1rRlE?oc=5",
-   "altriArticoli": 1
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSEN1dFlZTk5xWGcwNmVjclQ2NU83a2JTRnJSWFg3RV8zcE41UFlyWThzX2RIbmZnVUpBVWRES19mV3ItcnJoekl6czlhTVkwZWZrcTlQUHI3dVc2RGV4RW5oa0hCdTZWa2JiM0lTbkMtQTktOVFYLTBsYWxJUEFJOWQxdHJZU25ZbDBHd3MzZm5OTDFxcVcxeEpjMlhoa0U5eUhwOVlGZnp0RW1rRlE?oc=5"
   },
   {
    "id": "pl-13636",
@@ -1754,6 +1753,23 @@
    ],
    "link": "https://www.peacelink.it/calendario/event.php?id=13636",
    "online": false
+  },
+  {
+   "id": "gn-UlhobWF3P29jPTU",
+   "fonte": "Giornali · Comune di Pistoia",
+   "titolo": "Polizia Locale: torna il presidio a piedi nel centro storico",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-17",
+   "dataIncerta": true,
+   "pubblicato": "2026-12-17T16:41:36.000Z",
+   "luogo": "Pistoia",
+   "citta": "Pistoia",
+   "regione": "Toscana",
+   "coord": [
+    43.9741,
+    10.86871
+   ],
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeVp2NDZ0ZnBOallCYVNKNGV4V01KcW1VN3h1NDRvWE50VE1ZRlI4c3pxMk95eHE5NFY0UEt6NnEtSWVNd2ZQQ2JCUmtScjVaUkxyVlRjUkdXSzd0Y2VKQTlOMm1sQnJHRGdrN1BMbG84OVZkT29MTXVHNTZ6X0xEUlh5ODFQc2VidTJrclpzVncxNUk2S2hFVzBUQlU5eGxJMEJXRXhmaw?oc=5"
   },
   {
    "id": "gn-YTFobVdRP29jPTU",
@@ -2463,24 +2479,6 @@
    "altriArticoli": 5
   },
   {
-   "id": "gn-V1pyYW5Kaz9vYz01",
-   "fonte": "Giornali · BergamoNews",
-   "titolo": "Lavoro, a Bergamo occupazione ancora in crescita: più uomini tra i neo assunti, in calo le dimissioni",
-   "tipo": "Dai giornali",
-   "inizio": "2026-12-22",
-   "dataIncerta": true,
-   "pubblicato": "2026-12-22T05:11:00.000Z",
-   "luogo": "Bergamo",
-   "citta": "Bergamo",
-   "regione": "Lombardia",
-   "coord": [
-    45.75666,
-    9.75422
-   ],
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLVB1TExhVXcxWUtadmxYcHNSVzZ5azg4X2FGVTREdXctS1BzQzVyMEN2S1E0a2U0QlQ1aWVfZDlBRFVjUS1UR1NpdU9obXQweTJPdlRuN2lBU1NTaFVNMTBMZzJCM1ZjZ2p4UXRPcEc5d0JTa2Nfay01TmJPZXNWT1hodXpxc0lneXVzRmVJTUdXZE8zb2Z4cnlzUHN3NU80RjAzZk04ZTR4ZWVDcUZtdmw5aU5rMXlVaDFMZ1piVWVnMVdmT0xTbHJta1VoY0lPRzVPY0JtdWZranJk?oc=5",
-   "altriArticoli": 2
-  },
-  {
    "id": "pl-13642",
    "fonte": "PeaceLink",
    "titolo": "Sit-in 22 Dicembre",
@@ -2612,6 +2610,24 @@
    ],
    "link": "https://www.peacelink.it/calendario/event.php?id=13644",
    "online": false
+  },
+  {
+   "id": "gn-R1pOYkhGbz9vYz01",
+   "fonte": "Giornali · L'Eco di Bergamo",
+   "titolo": "Almenno, Babbi Natale in corteo per Liam e Theo",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-24",
+   "dataIncerta": true,
+   "pubblicato": "2026-12-24T18:29:49.000Z",
+   "luogo": "Bergamo",
+   "citta": "Bergamo",
+   "regione": "Lombardia",
+   "coord": [
+    45.75666,
+    9.75422
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRi1UNDJiV1cyTzFJWGZnRlM4OHB5OTlCT0pTbmY5MjVRVlNyTVE4bVhfTDVNZjJRdUNMakN4OXV2dWxIUGtseGpkTEdLUlYya1BPaS1udUZJLTdhMW8yRjVFRWlZZGFZa2NUODVEbjlhMHJEMzdTRzQwV2hfdnJ2bXZXR2ZVRlBxaGZSajVrcUJHNWdoa2p5VFhWaTdRN0EzRmJkeTRfTmRRUG9QaldZNUllVGZNbHFo?oc=5",
+   "altriArticoli": 1
   },
   {
    "id": "gn-RFp2TkZOVj9vYz01",
@@ -3057,8 +3073,8 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNklTdER3MWowTnpYZlFoSDR1ZFV2LTBiOHEzV2Job0VQbTJTX3B3ODBxejNmemdhbWppSy1GTlQ1N1pMZVZzVG5DMXV4Zk00ZTFuQXQ2dDFNSzNUUF91SDhibWRLMjNJVUM3cU5BdUVzYnVvaEJ1WGtITVdnV3pkdXFXaURhNk81VFA3MkF0aGxSMVp0T2thUjZ1aEhwbTBsd1RXalNaLW8tNVZIam9UbWx1MEJGQ3JuYnh0Wk1iUGdLRUNJM3c?oc=5"
   },
   {
-   "id": "gn-VkEwTUEb2M9NQ",
-   "fonte": "Giornali · RomagnaNotizie",
+   "id": "gn-dHJUbVZuP29jPTU",
+   "fonte": "Giornali · Ravenna Notizie",
    "titolo": "In piazza per Cuba: a Ravenna manifestazione in piazza del Popolo alle 17",
    "tipo": "Dai giornali",
    "inizio": "2026-12-28",
@@ -3071,7 +3087,7 @@
     44.36406,
     12.05901
    ],
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWEdHcWRJb1pPS010ZzN4MS1RanFWLVA3ZkVzMmY2OWZsenowc1VYME0tSkpDaUlHTXozdGRpODdzU2ItSVlnbHNwcWtMbUhSd1l4Q2o5ZmhtdmpBQXdQdE1IbHpDRFlFNkM5NnhBRm1xU3lOLXl2ajZmLThaNHJqY2VjYkUxRU05R3IzSWlqbVE4U1VQY1B2OS0wdXlNWmNDQ19MUkJDRmNobEREV01UbC1lbmpLWDd1U3M5TVA0MA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc3VMckhrd1d5djZDOWF4QjhLWTJrczF5VTJHRjRnaFh4b1JRREZZc3g1cGhZR1QzUFE5aFdPYm9fNDBoc0Uybml4MmlzOFI3TUczNlBmemFITnhpdzJQVE9VcFF5eDlOdUswVDNZZlVtQmxHWmlzeVQyaVdJWHdjeTVLU0lQS011RkJMX3NYdWEtUDE4OXBUN29KenZtM01WcGpVMldjenFrZm9IdTVZZUVyX1hMWjFiZWtrTmVn?oc=5",
    "altriArticoli": 2
   },
   {
@@ -3299,23 +3315,6 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeDZHTVdhSm5KdmFsMl9Ja2tUcEtoRkYwZG5OcGtwZXdHaVEzdlVMbzF5OWgyUkkzU0VfazZMcG1oUnkySmZSb3RLQmx0QXpwZ3FIc19TZGJVS1ZkbndSd3JkTm80N0tTa20xdmg5QXk4a096OXF2SUJON2Y1bjRGcml4ejhqRGVJVU5wT1h3?oc=5"
   },
   {
-   "id": "gn-MlpqUVVFP29jPTU",
-   "fonte": "Giornali · MetroCT",
-   "titolo": "Catania in piazza per Cuba, presidio di solidarietà davanti alla Prefettura",
-   "tipo": "Dai giornali",
-   "inizio": "2026-12-29",
-   "dataIncerta": true,
-   "pubblicato": "2026-12-29T15:25:59.000Z",
-   "luogo": "Catania",
-   "citta": "Catania",
-   "regione": "Sicilia",
-   "coord": [
-    37.50236,
-    15.08737
-   ],
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTW1PaFc1ci1LeV9keUY3NjJpVXd3TDhmYlp4RlhKNUlza2ZLM0hrck42RHdTaVhZRUJua3BYR1ktVUVoMnllUGl4bmdrNlNpVnV2S29Qd2UyRExGYzRrd2tRSHZWb3VKMjdCNlBDLW5ocFZCaWtpR3ZGaUFhVVAyWTFEVndBWTc0SUNjQlppQ3FlT3VYbDhHQ1A2aGg2Zkk0d1JTTmpuLWFPU2ZjQUE?oc=5"
-  },
-  {
    "id": "gn-NE9UTmlTQT9vYz01",
    "fonte": "Giornali · ChietiToday",
    "titolo": "Chieti in piazza per Cuba, presidio davanti alla prefettura contro l'attacco degli Stati Uniti",
@@ -3346,6 +3345,23 @@
     11.25564
    ],
    "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1750313/-/firenze-parteggio-la-lotta-contro-il-sionismo-e-giusta"
+  },
+  {
+   "id": "gn-V1ZuUkIb2M9NQ",
+   "fonte": "Giornali · Il T Quotidiano",
+   "titolo": "Trento scende in piazza per Cuba: oggi pomeriggio la manifestazione contro l’attacco degli Stati Uniti",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-30",
+   "dataIncerta": false,
+   "pubblicato": "2026-12-30T06:00:44.000Z",
+   "luogo": "Trento",
+   "citta": "Trento",
+   "regione": "Trentino-Alto Adige",
+   "coord": [
+    46.10295,
+    11.12974
+   ],
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVVpSMmt0Nl9NeHlsOVJSd09mZTBZOEpueVYybUZ1MjZNN0xCMmJHUVV5QzhQYXVqNGxDb1M4OENyVjJaREpLRmRfVDEtbDRfNWhoc3pMSnRyaUpZaEpZdUd0SkhfWXoxbW9CUnBoSUVkTE5kT2gyREtmTG92dU5qYk9DcXB0UFdnZTY3bGJ4NmtiSlpuOUhYNnAwM2ZkVm0yczdub0V4bDZmLUMtX096YUUwNmZ5aFYzLWdPaTdaaDBTdGNyWExNeXNjVVY5dk1HaXRWVnRB?oc=5"
   },
   {
    "id": "gn-NVlrdEZRUT9vYz01",
