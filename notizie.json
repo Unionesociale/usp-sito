@@ -1,6 +1,18 @@
 {
- "aggiornato": "2027-01-01T00:37:08.830Z",
+ "aggiornato": "2027-01-01T08:21:23.993Z",
  "notizie": [
+  {
+   "titolo": "Gaza, 10 morti nei raid israeliani",
+   "link": "https://www.lindipendente.online/2027/01/01/gaza-10-morti-nei-raid-israeliani/?utm_source=rss&utm_medium=rss&utm_campaign=gaza-10-morti-nei-raid-israeliani",
+   "fonte": "L'Indipendente",
+   "data": "2027-01-01T08:11:45.000Z"
+  },
+  {
+   "titolo": "Media: 'Almeno 10 morti in raid israeliani su Gaza dall'alba di oggi'",
+   "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2027/01/01/media-almeno-10-morti-in-raid-israeliani-su-gaza-dallalba-di-oggi_425b4970-450d-4d8d-9a56-2fc716c52ed6.html",
+   "fonte": "ANSA",
+   "data": "2027-01-01T07:16:08.000Z"
+  },
   {
    "titolo": "Nel Regno Unito sei attivisti pro Palestina stanno facendo lo sciopero della fame",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE92ejA4NHV6OXlDSkFPUXVPbnNUSkVhbllPWWpYb0UxYkJlRGdMM19fSVdEbXFtOEFOdG1BTTloVnAyOElKTTJQbFBNNE9qd1czQmJWQW9zam1KeFF2WWNSYmRuZw?oc=5",
@@ -1188,21 +1200,27 @@
    "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/11/18/media-due-morti-in-attacchi-di-droni-israeliani-a-gaza_df2ae62e-f5bf-4f94-b11c-a402d1e60dd8.html",
    "fonte": "ANSA",
    "data": "2026-11-18T10:05:41.000Z"
-  },
-  {
-   "titolo": "Germania e Regno unito apri pista. Attivisti arrestati per «free Palestine»",
-   "link": "https://ilmanifesto.it/germania-e-regno-unito-apri-pista-attivisti-arrestati-per-free-palestine",
-   "fonte": "il manifesto",
-   "data": "2026-11-17T23:03:37.000Z"
-  },
-  {
-   "titolo": "Mamdani scioglie il corpo di polizia che ha represso i campus pro-Palestina",
-   "link": "https://ilmanifesto.it/mamdani-scioglie-il-corpo-di-polizia-che-ha-represso-i-campus-pro-palestina",
-   "fonte": "il manifesto",
-   "data": "2026-11-17T23:02:52.000Z"
   }
  ],
  "mobilitazioni": [
+  {
+   "titolo": "L’ex commissaria prefettizia Rosalba Scialla è indagata per l’occupazione abusiva del Sedil Dominova di Sorrento",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaS1Scnlha1BJbnI0bkRfN2VFa2VRWllTWjNIcnlyUlVaVE9BWFpOaVkxcDRURnBrRmN6Wl9BOWZFWHdjR1NOdjlSUnRSNTk5X0d4eEpFbWRLam1EQ1U0U3p6TGo0V1ppbDhDSFM1V18xLVZzVGptR3hpN3FNUkEtUlQwUUN3YU5reURsYkRYalR3RGo5UnJrbm5Zc05yeThCV1UyZ1IyVFBOcjFjbmQyejNhUzNxZk1pendDM0JOblFEa2s2dlU3eUJPR2lfUkd6OWZrS0QteFcxOXJ0aHJUbElxZThuR1BJZ3VlZXNkZw?oc=5",
+   "fonte": "Il Fatto Quotidiano",
+   "data": "2027-01-01T08:02:21.000Z"
+  },
+  {
+   "titolo": "Capodanno per la pace: a Modena corteo contro la guerra",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdXNmaWp0dnV3M3ZSLVkybGZXY3FfVGxGVzJkMzZHWEFqUjJ5ZXdfWlNWRnpRZHRzT1hrRXRJMURmUjRPNHdENGxQUDlURjcyN0Z4dklJMzB5czNMNHZZREJQTDBGVVBRUmtxblhVSjlCN3FCNnFkUjlYbEhKYnlVSXNQQkZ0bjVvd3c?oc=5",
+   "fonte": "ModenaToday",
+   "data": "2027-01-01T05:24:13.000Z"
+  },
+  {
+   "titolo": "I dati sull'occupazione potrebbero dare una scossa ai titoli Usa all'inizio del 2027",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3Mk1kNUI5X0YzT3dUV2ZHZV9oMkQtZEJVTHJESGZiaHhaRlVUdmotTURHVmVLeHNRdVFDMzNOLUZsYXozeHZCRVJpaXhmRUJpU3p2R1ZuMTlxX1NqaXhablpqOTUxWlJLWUtJS3oxYjJOVkZYU2VB?oc=5",
+   "fonte": "TradingView",
+   "data": "2026-12-31T21:53:07.000Z"
+  },
   {
    "titolo": "Bocciofila occupata da Askatasuna, i Tamango devono esibirsi ma la questura li diffida",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU0MxNkpHVXNHTURCTTFMb0N5TWxkcDlyZ3YyZ2RvLUpHamtSaXk5Ykh5dkd6bWhUcFdMcWxZT3N2ZlJjSndHeEZBdHYyNy1RT2J0cUM1RmxkUFlQR29mWU9vZHFiclMza0x3N3phcFhfckcwUm04SnFuZEpVdkozV242Q3JRRklhcDRTYkNyelRTMXV0SE1LLWtieDY2akxJSlR0eDVwdW9DeFZLcURybXBHb3ZRUXRVbVRlSnJHbXc1Y0RmSXp4am5wc0p0elNWMzN5RQ?oc=5",
@@ -1226,6 +1244,12 @@
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT0pOeGswcFZYWFloYTI5MUJnWDFrR3JCNUZJTjRxTDRDMWwxbVZTOWRScFQ4SFM3dnpwNENSOTNnei13QkUycW9QbmtRZ0NvMHp1aE00aXZfZG95Rk00Wmp1STBISWFlV2kxNWF4MEpXM1N4QVJJaldNQTFRSVpLRGJRUE5qSXk0QjBjZlNFYVhqbFE3QlhWNmxyUVhFSFQyZ2NVbThhOEJFSFk3TXJQaGRJTGd4Nlh4MElMTkJLb2VGVk0?oc=5",
    "fonte": "Radio Radicale",
    "data": "2026-12-31T14:45:00.000Z"
+  },
+  {
+   "titolo": "Confconsumatori ha partecipato alla manifestazione degli alluvionati toscani indetta dai comitati",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObkhqRXRhVDVCUGdWZHZPMjhuUW9GX0FfdGNxTGhaQUZKb1d4ZGh6VE1NdXltaHRhX1MtYnh5cjJDQUJOYm9iUlU0emtHQmVSODRseGpqcFBTZW1iU3RKeUxVelg1Z2ZkaktIMVNaMGMxT2IxYS1GR1NRbGM4Sjc4dFg4VTF0cjNsOVpuX0tybTRHUVlHUnB6OC1HZXR1YTFSaTZSTw?oc=5",
+   "fonte": "Confconsumatori APS",
+   "data": "2026-12-31T14:35:40.000Z"
   },
   {
    "titolo": "Cuba, il 1 gennaio a Genova nuovo presidio \"contro l'aggressione e i soprusi degli Usa\"",
@@ -1256,12 +1280,6 @@
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYU5Sai1OeS1kVm1SS0R6ZDRNYlNiYzg3NElhOU4tM3Foa1AxLUFDNllvREN5cjlDYXQ1MDhPVl80b1ZRMFVuM0JGbWE1Z01GeS00MnpvT2hreEFhMEd6d09rVW9jVTRSUGVncVJRMklSLVZvRG9tQ1dteGdBN0FMcW02T202Vy1IYklFeU55dzZCVFJVaEhDcUdIdGdxQ1ZZRGs0Z1dhVFo1ZzBBeHFRcDNtQlZfQmxHNklOOW1CZWpBeHN4VUxPYXFBOVTSAdIBQVVfeXFMT2tYSFp3cW0wc2VGeWt6bFFkanV6ejhVdDN3NTZDWjJlV2JpTHhfM1phYzNRQ3puQ3NpNk9sZTV5a3l0NFRZeWpReDBfWTRmakk0bFZzWEdLLV9nLTdYOHlGanlKU05nZWViVVZmdXpsbDZ2NEdnOEhjODhvV3JkSkJMZ3FELUp0Wnc0Q2NaTFAxSGtTbkpNdGFSRFUyTEhRSktDV3hlQ3RiOUhrbXpKWmw4MkxWdjhBU0RFVlJxcjM5U1M4YTNJTFRGRm1ZYmlBdElB?oc=5",
    "fonte": "RaiNews",
    "data": "2026-12-31T12:47:00.000Z"
-  },
-  {
-   "titolo": "Capodanno per la pace: a Modena corteo contro la guerra",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdXNmaWp0dnV3M3ZSLVkybGZXY3FfVGxGVzJkMzZHWEFqUjJ5ZXdfWlNWRnpRZHRzT1hrRXRJMURmUjRPNHdENGxQUDlURjcyN0Z4dklJMzB5czNMNHZZREJQTDBGVVBRUmtxblhVSjlCN3FCNnFkUjlYbEhKYnlVSXNQQkZ0bjVvd3c?oc=5",
-   "fonte": "ModenaToday",
-   "data": "2026-12-31T12:05:56.000Z"
   },
   {
    "titolo": "Viva la Befana, il corteo religioso-folcloristico a Roma",
@@ -1405,7 +1423,7 @@
    "titolo": "\"Giù le mani da Cuba\". Il 1° gennaio ad Orvieto un presidio per condannare l'attacco di Trump",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSWZBbU1rXzlyRDZ3VTlKLTJLTTdfOVJKeEwtMFRCZFFPM05vRkd1TEdsb2xKVFhkS21EOGtoSnJIbXdvdjJTUGNQbVVrd3otQjRqQ0FsOXd6SkhjZXZ3LWR3VmJxM1EwS3NTZFZ5djZDdzlMNHZWZW5Mb2I2ZGY3SVFkaDYwYVJNZl9seFdvRkhFYUtsMHBRRGFRYlhtY1pieTdyYy1kUS1hb2tLVGN1d1Q2QUxrSzdWU0NvbVVkdkFNdw?oc=5",
    "fonte": "Articolo21",
-   "data": "2026-12-30T19:20:30.000Z"
+   "data": "2026-12-30T19:11:18.000Z"
   },
   {
    "titolo": "\"Una sorella è stata uccisa”: centinaia al presidio per Lethicia Willians",
@@ -1570,6 +1588,18 @@
    "data": "2026-12-30T11:28:48.000Z"
   },
   {
+   "titolo": "Raccolta di farmaci e presidio in piazza: anche Saronno si mobilita per Cuba con la rete 4 Passi di Pace",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNUNYMVNsZVgzTEsxMmdNZnQwQU8xaDVsQ1hSeTBoZnlydVcwVHpmNkdIeUF3ODRGYVNDZWlTY0dJcHQwYUppRlZVSUtncmZRejNKbk56dWtUUldwQXdWVEx5N1N3bkxKU2pQU2xNbmF4aUdrMlY0aDNhdW9DTjVUbnBTTFpJZUNueGFjeHd4TkVZYzJvYnBzRWoxNWR6U3RZR0I1VW9UUWN2UzFlVkxNdDhmMG43OC01Q0h4bi1MQWRUUHp0TnM5RjMzdlAxUWNTcmRZRHJvWWp4RFV0M1BJ?oc=5",
+   "fonte": "VareseNews",
+   "data": "2026-12-30T10:52:22.000Z"
+  },
+  {
+   "titolo": "Friuli Venezia Giulia, occupazione in crescita ma salari reali in calo",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZldlZC1mcFQ0djBtdzI5YnJ1NXZMZERicWtwMktobVZIbjhZQWt2QUJ4UUpVOVRlTElUekhJcDVRSW1WNll2cnh2d3dPRkZWdHVSQUxjRm5hcVJzam1MQUV3OU5UblFlX0UtUkIwMEhnQXhWNk9qTHpfcmlmNzV6YngzeEJIVmJyQXhWNF9mUFYwdmxQQmh2elYtVGVuWjQyNGRPVzduM09ISEFYYzBQVVVFMkFSYUp5?oc=5",
+   "fonte": "Corriere dell'Economia",
+   "data": "2026-12-30T10:31:00.000Z"
+  },
+  {
    "titolo": "Napoli, protesta degli allevatori bufalini: corteo funebre per la mozzarella",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Tbkx6WlpidzJXeTh5TWxqb1ZiU3JfUlM2R281QUFsQnc5aEJhaFlsUDRlbnRKQjZwamNXM09hdzB3b0RlN19GLTdrZjEtZE5ZQk9zenpfa05UNzhEQnFmMV9tMmdlQkVuMC11OUV5bw?oc=5",
    "fonte": "Radio Marte",
@@ -1580,12 +1610,6 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2NycUxjVWtBQzMxT1M0TGFSSzBSNXNBcUhhRDNZcmRfNmhYUHJOaHk3YmJfWHE2VTJWWDFPUDFvUVVBQm1nWTMwV3AtZWtuZFNxM2hfSVJOSk1LOGZqTEQ2Z0hXTmVLSmM0QWkyUGM5VDB1VzdGM0tWQ2M5ZXBGZUxfdWdEdmFBeE5qdHRLWmxhTnE0Q2FaelpHYkR2Z01zQ04wOQ?oc=5",
    "fonte": "Gazzetta d'Alba",
    "data": "2026-12-30T10:03:50.000Z"
-  },
-  {
-   "titolo": "“Giù le mani da Cuba”, in tanti al presidio di Biella con appelli alla pace ma non mancano proteste e contestazioni FOTO e VIDEO",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPR1cwa3YwbFM4aEdCY2RnYnpnb1A0alZObTdwcGR5V05feV8zRmNvYU1HSmIwN1VrZ284WVdwQ2w2V3ZOenNBcEtmaEVDVlBWTXlNbXBDcmQyMVNtbHR1SjJVVW5ubDlEQ3ZRaTA2YzczTE1mNGJlS1F1b1pUbEwyRklpdnduUFpyaDZ2SzI5NzkwMDI5aFVSUmxONDNoNGJXNkZFN1VOQTZGbGU5bmVCVG42MUhmUkFkQlRKV0ZQYVo4bnhUNzN6M2UxQTRoQWJTcXpmSjdmbmVURHNkX2RERFlZdmxFazlSVDJ1Q01nTFplRXNLQ2lPWnc5RlZvdVltSmhMbUkwbUVYeWs?oc=5",
-   "fonte": "Newsbiella.it",
-   "data": "2026-12-30T09:55:48.000Z"
   },
   {
    "titolo": "Liberato un appartamento pubblico occupato abusivamente a Torino Regio Parco, cambiata la porta",
@@ -1658,30 +1682,6 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONnI1Wk5jay1vWFlqSTBRTGZVU2pQWTdFODdPQmw5VHgyMU0xSHBnNWlwWXZEaWFyTDJjOTRaSEVQU3J3c1AtLWpGRUNtVHNQVG9QSGx1aktIX2VoNVpsbEJ6T1QxdWpnRW1WRkFQV1VOQThObWp6R1lWRzJnYkE2VXFJb3NnY004eWNjVkNwZDU5b3RvNlZWN3NzYm1VY1VXYmY1WHV5OW5semdoN3pGYlZR?oc=5",
    "fonte": "Il Secolo XIX",
    "data": "2026-12-30T04:00:00.000Z"
-  },
-  {
-   "titolo": "Raccolta di farmaci e presidio in piazza: anche Saronno si mobilita per Cuba con la rete 4 Passi di Pace",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNUNYMVNsZVgzTEsxMmdNZnQwQU8xaDVsQ1hSeTBoZnlydVcwVHpmNkdIeUF3ODRGYVNDZWlTY0dJcHQwYUppRlZVSUtncmZRejNKbk56dWtUUldwQXdWVEx5N1N3bkxKU2pQU2xNbmF4aUdrMlY0aDNhdW9DTjVUbnBTTFpJZUNueGFjeHd4TkVZYzJvYnBzRWoxNWR6U3RZR0I1VW9UUWN2UzFlVkxNdDhmMG43OC01Q0h4bi1MQWRUUHp0TnM5RjMzdlAxUWNTcmRZRHJvWWp4RFV0M1BJ?oc=5",
-   "fonte": "VareseNews",
-   "data": "2026-12-30T02:45:18.000Z"
-  },
-  {
-   "titolo": "UDINE | CUBA IN PIAZZA DOPO L’ATTACCO DI TRUMP: MERCOLEDI’ MANIFESTAZIONE A UDINE",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaVZsMkpNdW1wUkJNZ2NDM1Eyal9lcFdsUGFLaWt3VXBtOHdZSXlVZVZBRXBEb2FuNHVqMG9MU0NXMFBvQ0poaFRfRkNyVXJYaUVacTJPTWVfWEx5dGFRemtId1dnSHA0WG1zWlp5NGFYVU03NTNHcmpnVFdKZFZYamNFN04yTjlNMXZoaVJIOV94T3plaHQ1X3ROUVE2a0hTOC13SWVZQmNEQWpJMU9vT2ZRTXTSAbQBQVVfeXFMTWlWbDJKTXVtcFJCTWdjQzNRMmpfZXBXbFBhS2lrd1VwbTh3WUl5VWVWQUVwRG9hbjR1ajBvTFNDVzBQb0NKaGhUX0ZDclVyWGlFWnEyT01lX1hMeXRhUXprSHdXZ0hwNFhtc1paeTRhWFVNNzUzR3JqZ1RXSmRWWGpjRTdOMk45TTF2aGlSSDlfeE96ZWh0NV90TlFRNmtIUzgtd0llWUJjREFqSTFPb09mUU10?oc=5",
-   "fonte": "TV 12 | Medianordest",
-   "data": "2026-12-29T22:10:56.000Z"
-  },
-  {
-   "titolo": "Vicenza, corteo per Cuba: tensione davanti alla base Usa, la polizia aziona gli idranti",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUlBoODRQVlNUV1lYTmNYVUxtRDhlWlNyM29ZR3dMQnJ3Qmc2cVZlZmJKeC1TaElhbHF1VkZia2JfdlViZnl3SU1vUFNNV2NSamJvQ1k1S0lLdXMtaHRBenZ6Nkl3TXU1ZEpod1JFajVoN3ZIZDFLV0l3a3ZocURkZ3ZsRVBXcVQ4SllVaXR2dkpTSkhoVzgwZVNYRmFveHBFODNJQXR2MXBTYk5TUFhyT3EyWDBxUWNlb1J4N2E4T0lPckU4cS1XSnFoU0w1SjFDZU1QNkVfd9IB3AFBVV95cUxOU2lMMlM4SWIySjFrN3JvU0J4dEpBTjJydG1rU2hyX0VydUpyWUdrTmZXdzQtdEh5TEFULTJuUnlGVG5manFZNlJvSVJqcmZZWVFsLTVpNjRlWm1Qc0tWaVdzdjAtSjVWb1BhYmRIU3dMSGYwWFhVQlRvZ2FXWExTX2QxSFhtMjNheXlEN214QUlPZks0S2s5Qk5oYjJ6Z2JxSnNYU0xzQXdWSXFkc3ZYUE9DRTVSaUFuN0wyQVVNNGJJSS13M1J2b182OUgzcTdGY2liYmw3d1JxTWpt?oc=5",
-   "fonte": "Il Giornale di Vicenza",
-   "data": "2026-12-29T21:44:29.000Z"
-  },
-  {
-   "titolo": "Vicenza, tensione al corteo pro-Cuba: fuochi d'artificio sparati sulla base Usa di Ederle",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWE5DQ1NYYmU0dktuamZuZUgySEcxcmc5SEdWZjZwY2g2clV6NEFhbW9XZzNTM2FmODl4YkxxelVQLURqcXA1Z05WVDRGQzFnN0M2UjlTOXBQSTIwLUVvZktzUGlTZlJzWUZRaWQ4cWhSWmM5MV9NaDQ3ZkZiYjBVaDRmSE9fWkwyZlI1b2pJWjltYXhOV1h2dEtQNW5YUmh3ejVIeWJvWmxnaUhC0gFmQVVfeXFMTzBWZHlyMFRqc2dhWktXY01NQ1VSQzc5T3N6bzg1NVAwQkN3Z1NTb0x4VEl6SWVMYmxBWFNDYjgwcU1paXNHejBjSDhERFo4SGdqOXlkLXA1SHNIYzg5cllPY2NoU253?oc=5",
-   "fonte": "Tgcom24",
-   "data": "2026-12-29T20:42:00.000Z"
   }
  ],
  "eventi": [
@@ -1718,7 +1718,24 @@
     7.68249
    ],
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVFByOXZpZDlRRkJWdnRzSXkybE8wWWtNOUhyZ1pSUXVNMHY2emNNc0g3MjBHdU82Ylp4VFF5MWJMcktxUUlvaW8xU3dBZElZWW05MVFqMXpBUjMyUEtrOWNSam9qNjhZU2tWS1NRZ3FTSHM2cGFETXVOUVJQMFltNXRuSkpVRGoyRWE1bWpGYlQ0NzdJakpFQVNQUTZJdDYzSlA5NHBFNDIwVVVWZUJNX1BmXzBncnVwUDkxbXdhR1BIM1lEVmNKcE9yQ3FnVjdhT0pHZnNLUmhxQzZnNFJNdFZlX0tmNm15bWdNR1RjWUpFd9IBb0FVX3lxTFBDSllxVWZzS2o1TjZtVU0xSGg5ZFVGRkZfeEVhQXd1UG9MYjd3ZU5zZVZUajhmeUIzTmx3UGZSeXNtTnBza1JQUkZ5a2lCRUV4U01IX0lTSFEwZUdfLTFwZGVFVnFKLWo5N0dKUkt1cw?oc=5",
-   "altriArticoli": 44
+   "altriArticoli": 45
+  },
+  {
+   "id": "gn-WFJDUkcwND9vYz01",
+   "fonte": "Giornali · Comune di Lecce",
+   "titolo": "Avviso di manifestazione di interesse per l'acquisizione di proposte di iniziative e attività culturali e sociali da svolgersi nella biblioteca civica OgniBene",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-18",
+   "dataIncerta": true,
+   "pubblicato": "2026-12-18T13:39:03.000Z",
+   "luogo": "Lecce",
+   "citta": "Lecce",
+   "regione": "Puglia",
+   "coord": [
+    40.15222,
+    18.22606
+   ],
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQa0pqSWtNWHgzbGxYaVJ2U2RoSEc3dHJTZnE1VUNJRmkwWnhSYWtBNWRIQk1fUXBsb0s4UkUzY3RyLUJYYzBIaExhbEY5SzVZaHVlWTF1M3JVTnkzQ3lOWGVBdlplcW5qUzVpd0d6TFNLWmJHMHdTZDV3ek1nQThySmpLR3U5Q3VidUE3UDcwUWdDNUMzanZITVZTUjJIOHY5QmVJTUx6bk9LNFc2a3lBblhvdGhteHZrblVINFVTM09LdE1uN2h3eGNaY2xKdGFab05HQU1RaUJWNjUzNVpXWlVCUHMwLTRydGJqbDNNS1pQVVJEaG9PWWlNcDdPRE96Rk42TmdnNXR2bm13WGtaY2VMWFhkb3Y1dkVmX1MyT3V6R2VkSDZOZmVIQkx5bkFrLVdhRzAtMFM3QXRCRG04?oc=5"
   },
   {
    "id": "gn-elZKTVdkQj9vYz01",
@@ -1771,7 +1788,7 @@
     7.68249
    ],
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DNzZHdlAtOEVUbW1zMDQ0aGdicFg4X0hyeVgyU2dnTS14d3lONVVTMDlZSGdVRFE0MlVuVml6V0RtUUdmRmlSSHhvUTV6R2dpY19iX0tUa1VUR3YyS2Zhb1l2QnQtZXRKUFdadEZYc0w3VlJNeWpWcQ?oc=5",
-   "altriArticoli": 1
+   "altriArticoli": 2
   },
   {
    "id": "gn-eWNVeGlTUT9vYz01",
@@ -1792,22 +1809,22 @@
    "altriArticoli": 1
   },
   {
-   "id": "gn-bkZEVkhOTj9vYz01",
-   "fonte": "Giornali · La Stampa",
-   "titolo": "Tre arresti per l’assalto al Foot Locker di via Roma durante il corteo contro il carovita",
+   "id": "gn-ak5VZFIb2M9NQ",
+   "fonte": "Giornali · Giornale di Brescia",
+   "titolo": "Depuratore del Garda, presidio dei comitati davanti al Broletto",
    "tipo": "Dai giornali",
    "inizio": "2026-12-18",
    "dataIncerta": true,
    "pubblicato": "2026-12-18T08:00:00.000Z",
-   "luogo": "Roma",
-   "citta": "Roma",
-   "regione": "Lazio",
+   "luogo": "Brescia",
+   "citta": "Brescia",
+   "regione": "Lombardia",
    "coord": [
-    41.89332,
-    12.48293
+    45.77958,
+    10.42587
    ],
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOGxDMlJ4OE5EUml3MWxLOWthU1QzRjhYRWNnUDc4eV9UUHN4NGtBUzFIUlUyUGU5anJCWlpQOVVFTldidm5MVFlVM2Q0WkhvcU4xamFBdGtncUVLS21lWGVNN3haOHRhZHlCRHlZSGtrQVZqSXlCWnU1UjdmS0pldUlpN1Q4X2hQc0s4SUNGMG1nN2MxeXkzUnBZaXZVYXlxUFNYWkxDM0NsZnFDVHNN?oc=5",
-   "altriArticoli": 5
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVUV6cG9ieGJLZmQyblpvSnU4bXlfeE93Nmg2NTMtMnZCNHo1VS0yU2hKVTV4RGt6bkRzN3lJQVBiaXdrTWQ5RjJkNnlNVUtzdllLbmdpMHBWdW1iRl9GQ0YwbFZCaF95eE1VMV8zYkplMFFDZ0hNNzFjdzNoRUlkdXpaa2RYaFdydERWVjlWbDE4LWpsbEc5SkZ2aGR6S011V2MxOHhJbFFXaUk5QXdjNUdR?oc=5",
+   "altriArticoli": 1
   },
   {
    "id": "pl-13637",
@@ -2142,6 +2159,42 @@
    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNOFdvdC1XMzZwX2NFdFFmTjVsUmNmSlVnMUkza2UtQS1nX3plcWNGOTlxdWFpcEd6NzhlcEtkeGRfcmNLYS16cTRjaUFGTDVXb2hMdWxOaVViRG41a2d3X2x1QXAxekE5ZjZhcmtNTy1jMENjNUdwYVhjUnp2UG41YjBCOEtqNVZLeEZubWFicnNlbVk4OXJYVnVFTkVDMWhhRGxraWxyVm1PcVpHa0ptRWdfaXAxcWRTWXZBejA3VUlUcE1DdlNXd1RyOVJvMmJ1dXBpSWNPRzA5bkczQzFxR3FuYlNEUTRSSnVRWHdpb2Ixc3lucGZ2Skg1Q1BIRlBQNTk4Y1ZKak5TVzBZRC05TVBR?oc=5"
   },
   {
+   "id": "gn-ZFVSeWF3P29jPTU",
+   "fonte": "Giornali · La Provincia di Cremona",
+   "titolo": "Cerchi un'occupazione? Ecco le opportunità della settimana",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-22",
+   "dataIncerta": true,
+   "pubblicato": "2026-12-22T10:21:00.000Z",
+   "luogo": "Cremona",
+   "citta": "Cremona",
+   "regione": "Lombardia",
+   "coord": [
+    45.22086,
+    10.03704
+   ],
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWW5WMTlKQUVZdzY5Slo1UDBFX1E1ZzBUM2xRbTJRUlZUQTFYUDBrOGJ0cnBXd0EtRXJ5dlQwVV9ILUpUdEFnRFNIbDhvZ28zTGxYdUNHaVdXTnBSOWFkYUVWbENQNXVzV3ZST05jbUxXNjdZZ1F1bmtmSktzekhOaWwtdnplcFJVcFBoeXNtV0xiaXg1Q2lVZWpwcnVubk1WNTBuMDN4NXpTbElodURyaw?oc=5",
+   "altriArticoli": 1
+  },
+  {
+   "id": "gn-U1dGZk5RP29jPTU",
+   "fonte": "Giornali · Il Secolo XIX",
+   "titolo": "Appalti ferroviari, stipendi e tredicesime in ritardo: presidio dei lavoratori Gam a Genova",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-22",
+   "dataIncerta": true,
+   "pubblicato": "2026-12-22T09:28:00.000Z",
+   "luogo": "Genova",
+   "citta": "Genova",
+   "regione": "Liguria",
+   "coord": [
+    44.40726,
+    8.93386
+   ],
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU1FDM3FFRnZTWUo5WVozdE5nSl9kU2E2MENxWU9sS3Fwdkk5TEVMS3ZaNlZTQ1NuNjZGcTNBcE1qeXdkdlZBdktBTVdmaHFWUkFlak90NDdmS2xmdzhtWHBBNl9qcVZDbFQtV2VUcm95NnNZR0xFOTY3ellYSU94T1FnVFN1bkNiNnduYm1WYkw3VjJydzB4MEZwRDd1WEVYNmtDNEl3UGlxZG5feXQ5eTRady15bjlscEo1QVJGeFVSRDlON0pudUxGTEtyZ2E2SWFfNQ?oc=5",
+   "altriArticoli": 2
+  },
+  {
    "id": "gn-UFVtbG1PUT9vYz01",
    "fonte": "Giornali · La Gazzetta del Mezzogiorno",
    "titolo": "Brindisi, Babbo Natale porta i doni a 50 bambini. Oggi il corteo di barche illuminate nel porto",
@@ -2174,6 +2227,24 @@
     14.84398
    ],
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWTdkWWxrNThtd0tjMzl6OXkyaXI4a29Vbm9SZlJTQlZRWjZhZTJfNndjWEd6azBaVDJ0WnFyY2JKX3JWQVBRcFlZVVBFclFDTEJGdTUwMGVGbXI3NEZHYXNTbEtPdkcwWjhHWjJBLUJpUHJOejY1dW54b0dhc0dmLU8zS09SSnhVRzRibm1kMWZsN1pCQUZ3NnJIbEY1TjJibFF6b0hQXzlfdjF0ZzlUZHFWMExHanU1b2VBZDJTcW1HeXA4SDE5RjNpRnFyMWllS2REOTBqOFJjZw?oc=5"
+  },
+  {
+   "id": "gn-TXlUR3BOP29jPTU",
+   "fonte": "Giornali · RomaToday",
+   "titolo": "Roma, tentata occupazione a Cinecittà est. Uomo con il kit da scasso bloccato dai condomini",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-22",
+   "dataIncerta": true,
+   "pubblicato": "2026-12-22T08:00:00.000Z",
+   "luogo": "Roma",
+   "citta": "Roma",
+   "regione": "Lazio",
+   "coord": [
+    41.89332,
+    12.48293
+   ],
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSEt5RF9CUFhOZVFMRWNzUV9ENENIQmh6VVFsRjJ1NmJZajJpQ016V0JJNWF2a1k5WUozSXBGcjcyN3RVOWpXbE9rRXBlQlV3WG92aENBUk9raVNyRHNvX2Zfcm5Qa3dxczZFYjI4Vjd4Mi1UM2NIWmNYRHNUTjhaUUJ6R1AzLVVRbmNiZjBwYjRsdWNLUUF3NnVsaGltMFd3MTRJZlFlYzMyTGpN?oc=5",
+   "altriArticoli": 3
   },
   {
    "id": "pl-13642",
@@ -2394,13 +2465,13 @@
    "link": "https://www.amiciziaitalo-palestinese.org/calendario-attivita/dettaglievento/1750097/-/firenze-festa-delle-donne-palestinesi"
   },
   {
-   "id": "gn-Wmpaa2Mwaz9vYz01",
-   "fonte": "Giornali · ANSA",
-   "titolo": "Movimento Pro-Palestina, al corteo a Milano c’e’ anche l'attivista Youssef Siher",
+   "id": "gn-dk0yRkIb2M9NQ",
+   "fonte": "Giornali · Open",
+   "titolo": "Milano, al corteo pro-Pal spunta anche Youssef Siher: «Ogni notte in carcere dimostra che siamo sulla strada giusta» - Il video",
    "tipo": "Dai giornali",
    "inizio": "2026-12-27",
    "dataIncerta": true,
-   "pubblicato": "2026-12-27T19:19:00.000Z",
+   "pubblicato": "2026-12-27T21:10:54.000Z",
    "luogo": "Milano",
    "citta": "Milano",
    "regione": "Lombardia",
@@ -2408,7 +2479,7 @@
     45.46419,
     9.18963
    ],
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOazVMN2xJbXV2azBsU0ZFWV9BYzhWSTAyelRKMFNhVjVaLXphV1p0Y1cyZFlFdlpweWViVy1OazJuVnlzS2VTdS0yamFpVHU2YlprdzQ1VzhiMWZ3ZVktZDk3V1J5ZG5aX2FwcUtxaVY3cC1TZk53eHBvd3QtSEN3QzF0cmZaN2Y5S2lnSXpHaXRBUjUzd21VY1pQZFRndWZqRnY0a1RrQUdVeHF1cWZKckZ0bXpvbUJsel9yaDFJajgzVGZNdWVWVl9PNk9vZnJCT0poLXM4MWxTQ2E4TjNRbHN3ZlJVcG1SNWdtblk3Yy1ERWVEU25KM25uSWU5anNyUWNBUE81ZjZkc0k?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZUNmMmpzcnhSSnd2SjBiVW1xVEMycjZ6V3BqeW95ajNjckhaVE05SWdpTDlNUld0Zl9xWThUbDJ2c2FnZzluSjcwSFo0Tl9WVXRrTnF1anZxeDIwaHVkZlh1eEFMQkNrc0xmOEpDaXM2OWdzbzBzMW4wWk80TDUyTEoyWWx5MEIySTlvM2FB?oc=5",
    "altriArticoli": 18
   },
   {
@@ -2508,7 +2579,7 @@
     11.34263
    ],
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcUdsQmt1eWVMdWU3LUpYUFUyelBtUHNyZDY3RTZNRmt2NUZ0YkVFSDRxRTB5c2ZwRzV5aXFzc0g1RHdUTU5TaWRHaEZiendObS1ld1YxdHNCOEUyMXFCZGMwQmQ5T0dpNXJvVEpuRVRzVGRYYlJ3dUZwZGFIODV4T2Nqcw?oc=5",
-   "altriArticoli": 5
+   "altriArticoli": 4
   },
   {
    "id": "gn-T1RFMW9hdz9vYz01",
@@ -2525,8 +2596,7 @@
     45.39141,
     11.80585
    ],
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcE9uYW5kVWFJVUxxTVRfaXBEX24wampsUlk1S2Mwd2UzXzEwVDQyVzd3U19Oa29nbGt0S0hXNmNibkNtcS1aWGRzaEZHR1hGMnhENUdjMjQwUjJJQ0xxTDU1TjJhUHhFTTNBU3cyaW0zS1I2UnFHZmhBampvcndTWXp0RXlReUFuNDZ0THNUbTlkSTU2Qkc5ZXVjMWlLYzhMVVdNVmVvV0VNZVJ1SzFhWGVTeXdSRm9NMUphMTJqOUhFMmZQY1Y4QXlJQlRURnNIa3QwT2hKOEhPNE5mWTRuZUM1VjB5Q2oxVGg0TW85ZXZRb3BZc2Nr0gH8AUFVX3lxTE85Uk9ZVVlONTBlZWgtNldoeHJfXzZ4MDdYUEk5RS13TjFMM0JrV0NYSjItc2VTTHVpcWtKeG42VFd5eXNra25kcnhMbUxsUnZ3ZVMwZC10bklRU3QyeW4tUGFkNGVZRkNyaUhXR2V4ZXpId1NXZU9HOTdQTGFBRm1RMW5KMnlsT3JBdDAwWURtUkVfWlluWW14dFlBcHYyR1c0UEN4MkJndEV5SmZhRkNqY0RXdTlqNi1LTU1ZZzBSaDItVzZVUWtkVnNJSHVGZzlxaDIyWEhHbnpOcGlhNV9SVlF1VnJJUjFtd1JoZVM1TGthSFIzdXJOTE1oaw?oc=5",
-   "altriArticoli": 1
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcE9uYW5kVWFJVUxxTVRfaXBEX24wampsUlk1S2Mwd2UzXzEwVDQyVzd3U19Oa29nbGt0S0hXNmNibkNtcS1aWGRzaEZHR1hGMnhENUdjMjQwUjJJQ0xxTDU1TjJhUHhFTTNBU3cyaW0zS1I2UnFHZmhBampvcndTWXp0RXlReUFuNDZ0THNUbTlkSTU2Qkc5ZXVjMWlLYzhMVVdNVmVvV0VNZVJ1SzFhWGVTeXdSRm9NMUphMTJqOUhFMmZQY1Y4QXlJQlRURnNIa3QwT2hKOEhPNE5mWTRuZUM1VjB5Q2oxVGg0TW85ZXZRb3BZc2Nr0gH8AUFVX3lxTE85Uk9ZVVlONTBlZWgtNldoeHJfXzZ4MDdYUEk5RS13TjFMM0JrV0NYSjItc2VTTHVpcWtKeG42VFd5eXNra25kcnhMbUxsUnZ3ZVMwZC10bklRU3QyeW4tUGFkNGVZRkNyaUhXR2V4ZXpId1NXZU9HOTdQTGFBRm1RMW5KMnlsT3JBdDAwWURtUkVfWlluWW14dFlBcHYyR1c0UEN4MkJndEV5SmZhRkNqY0RXdTlqNi1LTU1ZZzBSaDItVzZVUWtkVnNJSHVGZzlxaDIyWEhHbnpOcGlhNV9SVlF1VnJJUjFtd1JoZVM1TGthSFIzdXJOTE1oaw?oc=5"
   },
   {
    "id": "gn-bmwzYTBVP29jPTU",
@@ -2545,41 +2615,6 @@
    ],
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR01ZU0JuWWswb2ZFZndBR0tSemJmSHVhYlZydzJfU0JXYWNuc1pBcHczN205cllybkNidC1lRlFma3FiUDVkeFkxb084aXhJQkJKT3REQWxnM2VINFBpSThrQ09QUVVyRUI0R1JPdUdSUDZkTkJHMGt3OFdhMV9relBzTGVGZkVpVHVGS0J4dHJBbHN4MUxSVjV3cWZBLTY0YXJCOGtnLTJ0OGFRc3hCcEVkRUI2Z2VqRHVGelpPRUdJT2w2UWN4dFB0VmJZNldWSFRaT1lncF9fX1ZsSkHSAeMBQVVfeXFMUFN4dWxTS29zUHhBYjJHOE1NQ1NKS0EzZWtBRHRrZ3J3M0ZOV3hnZXhVSUtreVNOWUN6NVdNb29NQmJHOGE2TzA0MEpYOEpNRWFzckprX3M2S2lUMVkyaUhfcnJ5R0g0VDRmdjZZd2FjeFB3bkQzOHpvaGU3Ty1ZSnk5clRZcWloV1oyWmZNS05VQjFuM1BnQmd0aFhYcmp0NGFNSUEyMlRqQjkySWF5VFhSR1BxaU1SZ1kydVFhVndMcWJhVWRETjM4MHhnRG5vZWJkd2RYR284SEwyVXcyenl3a0U?oc=5",
    "altriArticoli": 5
-  },
-  {
-   "id": "gn-V1ZNd1lrRT9vYz01",
-   "fonte": "Giornali · La Sentinella del Canavese",
-   "titolo": "Ivrea, presidio in piazza a sostegno di Cuba",
-   "tipo": "Dai giornali",
-   "inizio": "2026-12-28",
-   "dataIncerta": true,
-   "pubblicato": "2026-12-28T18:23:32.000Z",
-   "luogo": "Ivrea",
-   "citta": "Ivrea",
-   "regione": "Piemonte",
-   "coord": [
-    45.4518,
-    7.89325
-   ],
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWm1HWGxqemNwQ1BEQUZDdTcyMXFRQ0s1V0Rfa195UnItQ2NLcEhQaGZlRWF0NWpVUXpMV1Zud1dULXFVcThRdHVaQ0VWbTk4Z1VhbEd1bmhxbVNkT3BVR1ZxZFljcTRQLWtsYWNRUW9NX0xOM0tWbUdoUEJKR0FPSU9LVUo2Ym03bVVTN1BNcTBDQ1hkUzUyT3o5WVMwYkE?oc=5"
-  },
-  {
-   "id": "gn-blQwdzJjdz9vYz01",
-   "fonte": "Giornali · Il Sole 24 ORE",
-   "titolo": "A Genova manifestazione contro l'attacco Usa a Cuba",
-   "tipo": "Dai giornali",
-   "inizio": "2026-12-28",
-   "dataIncerta": true,
-   "pubblicato": "2026-12-28T17:34:49.000Z",
-   "luogo": "Genova",
-   "citta": "Genova",
-   "regione": "Liguria",
-   "coord": [
-    44.40726,
-    8.93386
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTzBiU1hUSUFTNGM3bmZoSEROejNVQ0ZzRjBya01aTFZkUzcxWUVFT3lTeTdfMUFlcTVZcGdyOWlNNW83NHlORnZlTXRuel9Tb3Q4bzk3UTVPaHFrR1FTZWhWYld0QXNsVUM5R19GcXVIVjRDUlNSdEROX2ZfWDgwaGNMLTVXOEhnVk1wbUFhR1hiTkFJbWR6akxiM045eDZBMnpsWDl0cW1XcG9CRWpnT0w2cw?oc=5",
-   "altriArticoli": 2
   },
   {
    "id": "gn-eFdNMHBaP29jPTU",
@@ -2721,6 +2756,24 @@
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45c2o4a1oxNnI5bWV3cm1USmpiODA1OHVBa25pRzZjNHZLRDRWU3ppTWprX3RmSmZrV18zQXdmR29VaHNqdzV1YjgxV3RSeHBJekhSNFF5bVRHN0xmV21JYWJlcUxBeEN6VmNsR3FxQXY0WVRCcTVULXptSUZPQQ?oc=5"
   },
   {
+   "id": "gn-WjNWc09EWT9vYz01",
+   "fonte": "Giornali · Il Secolo XIX",
+   "titolo": "Anche Imperia in piazza per Cuba, corteo e presidio",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-28",
+   "dataIncerta": true,
+   "pubblicato": "2026-12-28T15:53:00.000Z",
+   "luogo": "Imperia",
+   "citta": "Imperia",
+   "regione": "Liguria",
+   "coord": [
+    43.95838,
+    7.86674
+   ],
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPemxFTjB3V1FrN29pRzM0Y0JTSjVodmxnS0dRcmxWRTAxaEVjbXpsS3dDSXE3QUp1Z2ZZMUxRVWNIdUZPc3BCeWtjcVBxU3NMNVlITUFUdGZmY0pfX3FLbDk5eUQ2WFM3SmtkeVBwZVpNVEJaOThTdVdrMFU3V09jZ3VsODY?oc=5",
+   "altriArticoli": 1
+  },
+  {
    "id": "gn-V0RCcFdYTT9vYz01",
    "fonte": "Giornali · ArezzoNotizie",
    "titolo": "Cgil in piazza contro l'attacco Usa a Cuba: oggi il presidio anche ad Arezzo",
@@ -2755,29 +2808,12 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNklTdER3MWowTnpYZlFoSDR1ZFV2LTBiOHEzV2Job0VQbTJTX3B3ODBxejNmemdhbWppSy1GTlQ1N1pMZVZzVG5DMXV4Zk00ZTFuQXQ2dDFNSzNUUF91SDhibWRLMjNJVUM3cU5BdUVzYnVvaEJ1WGtITVdnV3pkdXFXaURhNk81VFA3MkF0aGxSMVp0T2thUjZ1aEhwbTBsd1RXalNaLW8tNVZIam9UbWx1MEJGQ3JuYnh0Wk1iUGdLRUNJM3c?oc=5"
   },
   {
-   "id": "gn-NXJjRkUb2M9NQ",
-   "fonte": "Giornali · Bresciaoggi",
-   "titolo": "Brescia, in San Faustino ieri la manifestazione di solidarietà a Cuba",
+   "id": "gn-YWxWaVZRP29jPTU",
+   "fonte": "Giornali · La Provincia di Como",
+   "titolo": "Attacco degli Stati Uniti a Cuba: presidio in piazza Vittoria a Como alle 17",
    "tipo": "Dai giornali",
    "inizio": "2026-12-28",
    "dataIncerta": true,
-   "pubblicato": "2026-12-28T15:18:10.000Z",
-   "luogo": "Brescia",
-   "citta": "Brescia",
-   "regione": "Lombardia",
-   "coord": [
-    45.77958,
-    10.42587
-   ],
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQjBtdG9YLW9FaWM0VWU4QnJRemJaNm5JSURhOS1hRERMTURYWnVaQ1ZRTE5hWjBMMVA1RVp4YlM0ZXM5elZZSDJuLWM2eEpZdWNRRTJuMzl2dnNubExhRkljS0JaZWxsM0hQQmJPV3pwRl9aQlJwNXhSS3NIU3gyR05WUzhQWm9waEROeVZlV1N3S05vQzRQbVhrdGUzYkROMGZMcU00WG9CRnZoOWViSkFRWU5QMTJISFRFRzVQY1dZRDFuelZsckZrcE1JdDBRVGxWUjRYVGNWUlBu0gHiAUFVX3lxTE9xM1NuRkkzWkIxNW1OY1BhMlhPNjlmWnNkUm1WOTU2NWpDclhhMGRxZFNjUkNBYmdPd01fU194aWliQlFYT1I1amUxSHJHRVZnallMSVl6aVc3YmhuVHhjVjBNV29tSF9qWlVBcU9MeDFZQnp1d2J2UXc4S0RfaWRrMEpOMlI5b1NBXzBKRlFWR21EUEQwUEduVFQ1eEZBZmJVOXg0RWFTUmhJdFhCTkp1RWhaRk5JZ0NoeUZSVGpza3NkV2UxQnd1ajhMTUd4Tnh0dEhsTkZ4YVhXYURvYk5rcFE?oc=5"
-  },
-  {
-   "id": "gn-YWxWaVZRP29jPTU",
-   "fonte": "Giornali · La Provincia di Como",
-   "titolo": "Attacco degli Stati Uniti a Cuba: oggi presidio in piazza Vittoria a Como",
-   "tipo": "Dai giornali",
-   "inizio": "2026-12-28",
-   "dataIncerta": false,
    "pubblicato": "2026-12-28T15:10:45.000Z",
    "luogo": "Como",
    "citta": "Como",
@@ -2892,24 +2928,6 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRUU0QTdmSUhndXEyVG9OMF81bkhwdWxPdU0xbVhwN0xtNXBVRTZUSFZCUl8zZF9aVFp3SUtWQlhmdWJTQjZtVGRxN1U3SFhXSk5HWm1EWjAtSDVFVlpQQ2VmTS1OQ2N5aGx5RFUtWVQ5Z21MbjVaTWsyZ0lqS2hkdEFsOWlwMjFVWm1ibGRubU9ibkhfVzFZRWVqV3FwX3VGaXc?oc=5"
   },
   {
-   "id": "gn-amRwWVEb2M9NQ",
-   "fonte": "Giornali · Pisanews",
-   "titolo": "Cuba, i Giovani Democratici di Pisa aderiscono al presidio in Piazza XX Settembre",
-   "tipo": "Dai giornali",
-   "inizio": "2026-12-28",
-   "dataIncerta": true,
-   "pubblicato": "2026-12-28T12:04:00.000Z",
-   "luogo": "Pisa",
-   "citta": "Pisa",
-   "regione": "Toscana",
-   "coord": [
-    43.47147,
-    10.67979
-   ],
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQzVTcjBSMkFmOXlINi1PMThzN3BUc2tHUFl4YjdSNmJVcnF4VUZsR3dzNGhhMnBya2JOQjM3SUZuS0I2eEVQMURsQVJqd0g1VVcya2xvNmF2dVVfeWpwTE4waVVPUzV3TE1FN3Vsc1oyUkVzNS0yQzZZekVfR2l2a21McHg0bktHbEtOZjN4OGZUdGNOMlQ0dVBqZHB1UzlENjdpYQ?oc=5",
-   "altriArticoli": 1
-  },
-  {
    "id": "gn-VzVXZHcb2M9NQ",
    "fonte": "Giornali · Il Giorno",
    "titolo": "Oggi presidio sotto il consolato Usa a Milano dopo l’attacco militare di Trump a Cuba",
@@ -2925,6 +2943,23 @@
     9.18963
    ],
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcUQxWFRXYWViQVNpd193bWFja3NtcjUzdkVOTDBCa0szbm96cXdEYnA1ZEhZTDE2aFE2OFhVc0VlOFYzZXU5UWFTYldkSy01SG1oT0huc0puRVRQMmdNdjdNRlRqY1RJdFpaODBpS25oNDFNTEtvWl9rei1scmRJSFZhUDZDZ2JGTGstclF5TW5Wdw?oc=5"
+  },
+  {
+   "id": "gn-Tk9MVE5SP29jPTU",
+   "fonte": "Giornali · PisaToday",
+   "titolo": "Bombardamento Usa a Cuba, scatta il presidio a Pisa",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-28",
+   "dataIncerta": true,
+   "pubblicato": "2026-12-28T10:38:52.000Z",
+   "luogo": "Pisa",
+   "citta": "Pisa",
+   "regione": "Toscana",
+   "coord": [
+    43.47147,
+    10.67979
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdE9jSnpMc3BZd3Jka1gwekp4b2pLMU0zdTV1OVJrWjIzRXJ3Ul9WSHNHdS0tLUhfb3RWU1FQYXpONmZxSmVNTEFKVFJNRjVDNm1jMnR3WGFVWUlYR3R3ek12ajdNTWZ3WGlSaExTU1dOazhBRENDLUtScXJhejJzZkFjcGdtNkJHWTJSdWNGQ2tJNE9SdjZWRjY3M3podXNOLTNR?oc=5"
   },
   {
    "id": "gn-MTZTekEb2M9NQ",
@@ -2944,24 +2979,6 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQnhhOUl6MjlnVy1abzFEX1VDRTFMQU1Tek5YWDN5SG1Zb213OTBELXFUeE9oR2tLRkpGanNDcExTbEdDUjlsWHdCNUJ5VFpjSWZvYkZtTExFSTF0SDNKTDNXMGhnbkhfUmhrUUU2MnZWdW8tSjlZSnA3a0xlRHgyRHdXN3VqVnZITzc3cEIzOWViRDgycG50a3NBRk9DcUptT0HSAacBQVVfeXFMUF9nTkNocEY5WWhaTWZVREJYUl95YlJ3SkVEejBxVjI2NHlWdlVKa1lPZkRPdjQxVGpueU9la25zT2IxazFSRDRkeEZ4T1JBSHFXdjhOTlFhN25LUVh1RGF4VmVpVDY3Q3FfcWcxV3U0SHZhWHlYWEdSelpFcDR1WlE0RUZjUWZmdE5HUkJQdHRxQ3RXaVdyY3hXamJIM3lVb21ULU16SzA?oc=5"
   },
   {
-   "id": "gn-MWR5VVEb2M9NQ",
-   "fonte": "Giornali · La Provincia di Cremona",
-   "titolo": "Nuovo presidio pro Cuba, Burgazzi: «Ma non ci vergogniamo nemmeno un po’?»",
-   "tipo": "Dai giornali",
-   "inizio": "2026-12-29",
-   "dataIncerta": true,
-   "pubblicato": "2026-12-29T19:19:29.000Z",
-   "luogo": "Cremona",
-   "citta": "Cremona",
-   "regione": "Lombardia",
-   "coord": [
-    45.22086,
-    10.03704
-   ],
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXc2X2ExQUd1RC1qbUd2Nk1XNmJobWZMamhwbTQzTTgtT2pBZ0tHbC1WNEtBdFJ4YlZ5ZzJGa2tRQ3NYbXhDa2RUVmNxYVRmWW00cWxnUGRMZENucm11NkFROUlieEgtVkRWbkJkd2ZvaHBHcnJxMGdYVHBtdmlzMWVodHhGazRrcHF3OWNyZ1NPRzBCUkJvVjBoRUs2ZDBzbTJpeGpfM2x0UnRHcnJ2VU1aWkxmQjFsbDdNV1dyUQ?oc=5",
-   "altriArticoli": 1
-  },
-  {
    "id": "gn-WkthRVJSP29jPTU",
    "fonte": "Giornali · ANSA",
    "titolo": "Biella, presidio di solidarietà per il popolo cubano",
@@ -2977,7 +2994,7 @@
     8.08691
    ],
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQejZyQnZwOGx0cTNqZVZFWjh2X3lyTURQcGxLUmRfVlVmVGE4UG5kVnZRTFotV3pON2QzMnNieGI3eXlUV3JyVzZzQ0l2ckpJbXNkaVdQSWdDbS1zd1ZkZDlQNlp5R1lwbTR4bEtaRGZHQ0tqUV9McVM5YTRZa0lSM08xSW1ZbTlfUC1MMmZ5cnZCMVBzVUVsYjU4RFdCc3oxMkxmVmZlOURWeEhVd3pxM3dUYU1BbzVzaGFJVHNUc0J4dDVPbVJqNm5PRTFBWktiUlh2a2hRRDbSAd4BQVVfeXFMTlNSc080R0w2em9QbEJsYWxrdURwNVV0WVdtQ0FKVUxKZnFPRGxyRkREd21tbWJBbFM5SndpWmlYSXVRVC14MFlWdllXR2pFQk1FYkJMbGxsajNIWFk2bnJEM1JzYjJEZWlBcWktbGMzUFRRTVhGRXdsYUlOOXRvcGRVbU9DTWtLSnV0a01oVTVqVDY5OTc4bkNweHpvN2NKQ3RKbFNJZkp2a05fenpsU0FsMGtsYnBqTkhJWFg0RXN1UWJwR2lIR1YyWUVWV0xjcUI2SGRVQXlXcnZKaERR?oc=5",
-   "altriArticoli": 1
+   "altriArticoli": 2
   },
   {
    "id": "gn-VWpaZlVRP29jPTU",
@@ -3013,6 +3030,23 @@
    ],
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdzNxWTNleUJiYk1lWHR1YmU1NmMzWmpEMWg0akstX3A0enRLMmg3eXpKcFFWeElmYkNVNkg4b193bFBiaklQRXRQVGhqT3VZbGNzZE55eFdwandwSjVWYnFsZFgybWpxbEhCdUtvYmhCaXBhcjdub1JQY1RSSTNuNDJsYVB4Q0RzV0NNWjJoaUNQbWtHSDhwZ0xoaUVLaGhWdjRBQ0x4YUxDMzlTN1NqMnRhRzVlLU1pckxyN290TFQ3OHBVZlNYTURUTVZhN1Y5bHpUVEZQWXY4VE50UGdtSg?oc=5",
    "altriArticoli": 1
+  },
+  {
+   "id": "gn-MUhVM00b2M9NQ",
+   "fonte": "Giornali · Toscana Notizie",
+   "titolo": "Vernio, 170mila euro per “salvare” la Pieve. Manetti: “Un presidio storico millenario”",
+   "tipo": "Dai giornali",
+   "inizio": "2026-12-29",
+   "dataIncerta": true,
+   "pubblicato": "2026-12-29T15:09:00.000Z",
+   "luogo": "Toscana, Italia",
+   "citta": "",
+   "regione": "Toscana",
+   "coord": [
+    43.45865,
+    11.13892
+   ],
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORWdwSmVFTnRqV2lJU19SRnpNLWp1ZTFOejAxNWdvNmstem85dmE1QzNZa001YUdRUXY0SENhcmh5V0VrRlJSTnplN2Zhb0RnM0dCYlZYc3Q0VHZIQ0swaENjVkhiOEdXUW9Ca1VDZnhCOVFlRENOY3d0U0VUNmp1aUN0cHFwSmZEZ25Gdl9OTDg5N3dWM1ZkLVJFUEtOT2tGblQ1Nm5rV0tBU2FFdVl1dU1HU3M?oc=5"
   },
   {
    "id": "gn-TVVkTlFRP29jPTU",
@@ -3064,7 +3098,8 @@
     44.36406,
     12.05901
    ],
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOEpqc25UUlNLNHZtNHVsdzk5QkJtT0VDdWpRM2lKUm13VEVUN1FvVm5JSGt4RnRXQXZZTExUdGpIY1FNWmdDNFhnY3NfTl9LZV9VOGdFcDJSUlNmQWdFMW9MNWV5UVlURlZPbDJWMS0wV1pTZGtORWJMR3hReW13bWtwbEoxLVRmS3lJWTFUTm9sdw?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOEpqc25UUlNLNHZtNHVsdzk5QkJtT0VDdWpRM2lKUm13VEVUN1FvVm5JSGt4RnRXQXZZTExUdGpIY1FNWmdDNFhnY3NfTl9LZV9VOGdFcDJSUlNmQWdFMW9MNWV5UVlURlZPbDJWMS0wV1pTZGtORWJMR3hReW13bWtwbEoxLVRmS3lJWTFUTm9sdw?oc=5",
+   "altriArticoli": 1
   },
   {
    "id": "aip-1750313",
@@ -3098,23 +3133,6 @@
    ],
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcDBEYU1EOW9MZWtCVldVVlF2dVNmMXJ6YlZQQkkxdnM3RzVOblZ6TzlCdG5Xbmw4QzNNMi1fRmtGVEFNejhuWDJ4d2JkcDIyRG9aQ2FPdmI2Z1NLMWZEY1lKTk1Kb29qdGYxWTB2eGJMZFVpU3BlYVRNclo4Umg3ZWNmWW1YQ2ZnbzkzTHRB?oc=5",
    "altriArticoli": 2
-  },
-  {
-   "id": "gn-UzFUYVU0P29jPTU",
-   "fonte": "Giornali · Riviera24",
-   "titolo": "Imperia, presidio a sostegno di Cuba in piazza De Amicis",
-   "tipo": "Dai giornali",
-   "inizio": "2026-12-30",
-   "dataIncerta": true,
-   "pubblicato": "2026-12-30T17:25:00.000Z",
-   "luogo": "Imperia",
-   "citta": "Imperia",
-   "regione": "Liguria",
-   "coord": [
-    43.95838,
-    7.86674
-   ],
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN0h4bHNzcmZ6QjlXLVk5RG8xekRqYmpGSXN6LUU0U25nM1BKdWhPVUNvUVlHUW8yem9TUVVhQmFPWloybnM2eERvaVN6ektmRE83WkRNOWV0cHk2eko4b1RsdlRnVlRNQXRDSDBfUVRLZXFua3ZCQWI3cm9scUJZSHdidkExVHB1NVlaOXFtSUl0YnRST2w0eS1TaU4?oc=5"
   },
   {
    "id": "gn-bEp6VXcb2M9NQ",
@@ -3152,21 +3170,21 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQnpHT0YyTUNkcmZzQTlQWVFhTjlqRUJVMExFd0p4aUxBOUpTWnhSU1FxamlkYnUxWHNtRi0yZmJOLTlYd3B5QkxlNEo5R1RHdUlvVkVEbUFIeWNERHY5am56d2VCbHNmek90SGhBS0FOUXBWYV9kX3B2SGNDS204a3NteHdzMm14Rkk0YjNB?oc=5"
   },
   {
-   "id": "gn-UkxXalpRP29jPTU",
-   "fonte": "Giornali · Comune di Caltanissetta",
-   "titolo": "Efficientamento energetico nelle scuole: avviata la manifestazione di interesse per interventi con il Conto Termico 3.0",
+   "id": "gn-a0ZTWVVwNT9vYz01",
+   "fonte": "Giornali · Corriere dell'Economia",
+   "titolo": "Friuli Venezia Giulia, occupazione in crescita ma salari reali in calo",
    "tipo": "Dai giornali",
    "inizio": "2026-12-30",
    "dataIncerta": true,
-   "pubblicato": "2026-12-30T11:31:53.000Z",
-   "luogo": "Caltanissetta",
-   "citta": "Caltanissetta",
-   "regione": "Sicilia",
+   "pubblicato": "2026-12-30T10:31:00.000Z",
+   "luogo": "Venezia",
+   "citta": "Venezia",
+   "regione": "Veneto",
    "coord": [
-    37.49026,
-    14.06328
+    45.43719,
+    12.33459
    ],
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOM1g5UmMzNnBIUXN5d2xKWkJoSTAzT3RmeWxaRTl0VHFSRGh2R3lRYXBubXZhRFZZMlpFUFNQeENWNW5LQTJFX3lKZDFMMHI2WlpuMEhXSWk0S1NINjFHc2VkaDJFLWJyR096Y0ZvQkRUbkdrWXhrdnAwbVVnTlpDV3pXaUE2cjJsWHJ2S2syWEJsV1E1SkhnRUdhYnRISmdpcmxMam9CazRnMlBOZUs5bm1lUXBVbGVKVTRHbi1mYlpOa2FHSTE4N1pjRlpMMm01dlZNQVN5VTJORUZOenNGLTVMNGFvU2xvWkxjY3A1enRLWjZQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZldlZC1mcFQ0djBtdzI5YnJ1NXZMZERicWtwMktobVZIbjhZQWt2QUJ4UUpVOVRlTElUekhJcDVRSW1WNll2cnh2d3dPRkZWdHVSQUxjRm5hcVJzam1MQUV3OU5UblFlX0UtUkIwMEhnQXhWNk9qTHpfcmlmNzV6YngzeEJIVmJyQXhWNF9mUFYwdmxQQmh2elYtVGVuWjQyNGRPVzduM09ISEFYYzBQVVVFMkFSYUp5?oc=5"
   },
   {
    "id": "gn-NVlrdEZRUT9vYz01",
@@ -3236,21 +3254,21 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR0Y0VFk4d2xnQ2tHRUlWOG5NRHlkMTZQUjRRTHE2U1dwaVRGOXNSeFg4ZUZoem5zVFpWTWZ1c01vY1JyYmxMd2Rra3pSbi1CS0lfT0xlblZ0cEp0UHdJdzlJWHZ6R1dTMnNfUG1WOUNmcUhjR0ltcXg1Y3BqaTliYS16R2JTMHVodlZYLWdsNy1CLVk?oc=5"
   },
   {
-   "id": "gn-alZ2ZDNjP29jPTU",
-   "fonte": "Giornali · ModenaToday",
-   "titolo": "Capodanno per la pace: a Modena corteo contro la guerra",
+   "id": "gn-eFNUbTgb2M9NQ",
+   "fonte": "Giornali · Radio Lombardia",
+   "titolo": "\"Pace in tutte le terre\", la manifestazione della Comunità di Sant'Egidio il giorno di Capodanno",
    "tipo": "Dai giornali",
    "inizio": "2026-12-31",
    "dataIncerta": true,
-   "pubblicato": "2026-12-31T12:05:56.000Z",
-   "luogo": "Modena",
-   "citta": "Modena",
-   "regione": "Emilia-Romagna",
+   "pubblicato": "2026-12-31T08:41:33.000Z",
+   "luogo": "Lombardia, Italia",
+   "citta": "",
+   "regione": "Lombardia",
    "coord": [
-    44.53847,
-    10.93596
+    45.57037,
+    9.77325
    ],
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdXNmaWp0dnV3M3ZSLVkybGZXY3FfVGxGVzJkMzZHWEFqUjJ5ZXdfWlNWRnpRZHRzT1hrRXRJMURmUjRPNHdENGxQUDlURjcyN0Z4dklJMzB5czNMNHZZREJQTDBGVVBRUmtxblhVSjlCN3FCNnFkUjlYbEhKYnlVSXNQQkZ0bjVvd3c?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSzJna1h0X0tWc0hHc2RXNHFpMGZHc3h0TlhxeE81ZkVINTlETVRLVE9QN3RzTEQ0aVVjcGxQNHVYNXN5SndEbl9YN3Q3WjRVZ0djcGFQeENWSDRxT1ZYRHozWThkd285NFZ5SHpwZXZsRlZwa2N3WV9GOHFIUDJTZ0dIS1NuOUdGdTVudmJVS2d0bzdWbEFSZDl0QV9MNGhzNUlnWnJqQ002S2Z3YlY4ZXBoQlBUR3ZtTFFsZW1KenYzLW01Z3kwVW9jNkxSTm8?oc=5"
   },
   {
    "id": "gn-MDR3T1Eb2M9NQ",
@@ -3303,6 +3321,23 @@
    "online": false
   },
   {
+   "id": "gn-alZ2ZDNjP29jPTU",
+   "fonte": "Giornali · ModenaToday",
+   "titolo": "Capodanno per la pace: a Modena corteo contro la guerra",
+   "tipo": "Dai giornali",
+   "inizio": "2027-01-01",
+   "dataIncerta": true,
+   "pubblicato": "2027-01-01T05:24:13.000Z",
+   "luogo": "Modena",
+   "citta": "Modena",
+   "regione": "Emilia-Romagna",
+   "coord": [
+    44.53847,
+    10.93596
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdXNmaWp0dnV3M3ZSLVkybGZXY3FfVGxGVzJkMzZHWEFqUjJ5ZXdfWlNWRnpRZHRzT1hrRXRJMURmUjRPNHdENGxQUDlURjcyN0Z4dklJMzB5czNMNHZZREJQTDBGVVBRUmtxblhVSjlCN3FCNnFkUjlYbEhKYnlVSXNQQkZ0bjVvd3c?oc=5"
+  },
+  {
    "id": "gn-WnlXR056P29jPTU",
    "fonte": "Giornali · GenovaToday",
    "titolo": "Cuba, il 1 gennaio a Genova nuovo presidio \"contro l'aggressione e i soprusi degli Usa\"",
@@ -3351,23 +3386,6 @@
    ],
    "link": "https://www.peacelink.it/calendario/event.php?id=13643",
    "online": false
-  },
-  {
-   "id": "gn-WHBVZG5jP29jPTU",
-   "fonte": "Giornali · VCO Azzurra TV",
-   "titolo": "Sabato 2 gennaio a Verbania manifestazione unitaria e pacifica per Cuba",
-   "tipo": "Dai giornali",
-   "inizio": "2027-01-02",
-   "dataIncerta": false,
-   "pubblicato": "2026-12-31T06:03:00.000Z",
-   "luogo": "Verbania",
-   "citta": "Verbania",
-   "regione": "Piemonte",
-   "coord": [
-    45.93441,
-    8.55801
-   ],
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRjZSaW5Oc1pJUTFWQkRmdGxxeVBxVWpydDhHWUJocW9fOG1VSGxZY19wLWFVT3MzNEVQQkhGSWg2QVNFQkczdFhUSkVfUlhrZHQtUzhZWk1BaVVqLXhLTFV6Q0xUcXBPeTk3VWwwbFVJdGpFNU03OVRRa2h0NUlZM1pqSEg0bVYtekdnbW1TVS1sbXU0MG5JMTNOc3BpX0lMSV80ZFQ1OFFlTDY2QVltdjl3bXpUdnc?oc=5"
   },
   {
    "id": "inv-roma61",
